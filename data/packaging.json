@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "source": "file 06 §13.1 / data/CHG062/AUM2_Global_Packaging_Catalog_V1_CHG062.csv; packing space AUM2-CHG-089",
+  "piecesPerPack": 100,
+  "packWeightG": 500,
+  "pieceWeightG": 5,
+  "piecesPerKgEq": 100,
+  "options": [
+    {
+      "resourceId": "packaging_box_foam_t1",
+      "category": "box",
+      "tier": 1,
+      "displayNameTh": "กล่องโฟม",
+      "packPriceThb": 50,
+      "costPerPieceThb": 0.5,
+      "preferenceBonus": 0
+    },
+    {
+      "resourceId": "packaging_box_clear_plastic_t2",
+      "category": "box",
+      "tier": 2,
+      "displayNameTh": "กล่องพลาสติกใส",
+      "packPriceThb": 80,
+      "costPerPieceThb": 0.8,
+      "preferenceBonus": 1
+    },
+    {
+      "resourceId": "packaging_box_kraft_t3",
+      "category": "box",
+      "tier": 3,
+      "displayNameTh": "กล่องกระดาษคราฟต์",
+      "packPriceThb": 120,
+      "costPerPieceThb": 1.2,
+      "preferenceBonus": 2
+    },
+    {
+      "resourceId": "packaging_box_bagasse_t4",
+      "category": "box",
+      "tier": 4,
+      "displayNameTh": "กล่องชานอ้อยรักษ์โลก",
+      "packPriceThb": 200,
+      "costPerPieceThb": 2,
+      "preferenceBonus": 3
+    },
+    {
+      "resourceId": "packaging_cup_thin_plastic_t1",
+      "category": "cup",
+      "tier": 1,
+      "displayNameTh": "แก้วพลาสติกบาง",
+      "packPriceThb": 50,
+      "costPerPieceThb": 0.5,
+      "preferenceBonus": 0
+    },
+    {
+      "resourceId": "packaging_cup_rigid_plastic_t2",
+      "category": "cup",
+      "tier": 2,
+      "displayNameTh": "แก้วพลาสติกแข็ง",
+      "packPriceThb": 80,
+      "costPerPieceThb": 0.8,
+      "preferenceBonus": 1
+    },
+    {
+      "resourceId": "packaging_cup_coated_paper_t3",
+      "category": "cup",
+      "tier": 3,
+      "displayNameTh": "แก้วกระดาษเคลือบ",
+      "packPriceThb": 120,
+      "costPerPieceThb": 1.2,
+      "preferenceBonus": 2
+    },
+    {
+      "resourceId": "packaging_cup_pla_t4",
+      "category": "cup",
+      "tier": 4,
+      "displayNameTh": "แก้วรักษ์โลก PLA",
+      "packPriceThb": 200,
+      "costPerPieceThb": 2.0,
+      "preferenceBonus": 3
+    },
+    {
+      "resourceId": "packaging_bag_thin_plastic_t1",
+      "category": "bag",
+      "tier": 1,
+      "displayNameTh": "ถุงพลาสติกบาง",
+      "packPriceThb": 30,
+      "costPerPieceThb": 0.3,
+      "preferenceBonus": 0
+    },
+    {
+      "resourceId": "packaging_bag_thick_plastic_t2",
+      "category": "bag",
+      "tier": 2,
+      "displayNameTh": "ถุงพลาสติกหนา",
+      "packPriceThb": 50,
+      "costPerPieceThb": 0.5,
+      "preferenceBonus": 1
+    },
+    {
+      "resourceId": "packaging_bag_kraft_paper_t3",
+      "category": "bag",
+      "tier": 3,
+      "displayNameTh": "ถุงกระดาษคราฟต์",
+      "packPriceThb": 100,
+      "costPerPieceThb": 1,
+      "preferenceBonus": 2
+    },
+    {
+      "resourceId": "packaging_bag_art_print_t4",
+      "category": "bag",
+      "tier": 4,
+      "displayNameTh": "ถุงกระดาษอาร์ตพิมพ์ลาย",
+      "packPriceThb": 180,
+      "costPerPieceThb": 1.8,
+      "preferenceBonus": 3
+    }
+  ]
+}

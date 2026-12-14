@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "category": "dairy_coconut_milk",
+  "nameTh": "นม ครีม และกะทิ",
+  "source": "file 06 §14 (pork-shop Balance AUM2-CHG-048, names CHG-046; meat catalog CHG-045) and §19 (CHG-062 options); options added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/), crispy pork and mineral water from Aum 2026-12-06",
+  "options": [
+    {
+      "optionId": "fresh_milk",
+      "parentIngredientId": "milk_base",
+      "displayNameTh": "นมสด",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 35,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 5
+    },
+    {
+      "optionId": "coffee_barista_milk",
+      "parentIngredientId": "milk_base",
+      "displayNameTh": "นมสดเต็มมันเนย",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 65,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 3
+    },
+    {
+      "optionId": "coffee_selected_farm_milk",
+      "parentIngredientId": "milk_base",
+      "displayNameTh": "นมสดออร์แกนิก",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 90,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 3
+    },
+    {
+      "optionId": "cream_cheese_basic",
+      "parentIngredientId": "cream_cheese",
+      "displayNameTh": "ครีมชีส",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 350,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "whipping_cream_basic",
+      "parentIngredientId": "whipped_cream",
+      "displayNameTh": "วิปครีม",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 180,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "north_coconut_milk_basic",
+      "parentIngredientId": "coconut_milk",
+      "displayNameTh": "กะทิ",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 65,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "north_coconut_milk_selected",
+      "parentIngredientId": "coconut_milk",
+      "displayNameTh": "กะทิคั้นสด",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 90,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "north_coconut_cream",
+      "parentIngredientId": "coconut_milk",
+      "displayNameTh": "หัวกะทิ",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 125,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_evaporated_milk",
+      "parentIngredientId": "evaporated_milk",
+      "displayNameTh": "นมข้นจืด",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 62,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_sweetened_condensed_milk",
+      "parentIngredientId": "sweetened_condensed_milk",
+      "displayNameTh": "นมข้นหวาน",
+      "storageClass": "fresh",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 95,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "yogurt_plain",
+      "parentIngredientId": "yogurt",
+      "displayNameTh": "โยเกิร์ตธรรมชาติ",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 110,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 3
+    },
+    {
+      "optionId": "yogurt_greek_plain",
+      "parentIngredientId": "yogurt",
+      "displayNameTh": "กรีกโยเกิร์ตออร์แกนิก",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 180,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 3
+    }
+  ]
+}

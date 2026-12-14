@@ -1,0 +1,203 @@
+/* Shop Overview. */
+
+/* ---------- Shop Overview ---------- */
+.info-card {
+  border: var(--outline) solid var(--color-ink); border-radius: var(--radius);
+  background: var(--color-paper); color: var(--color-ink); box-shadow: var(--shadow-hard);
+  padding: 12px; display: flex; flex-direction: column; gap: 10px;
+}
+.shop-card__notice { font-size: var(--type-label); color: var(--color-ink-soft); text-align: center; }
+.info-card__title { font-size: var(--type-body); color: var(--color-ink); display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.info-card__meta, .info-card__empty { font-size: var(--type-label); color: var(--color-ink-soft); }
+.point-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.point-list__row {
+  display: flex; justify-content: space-between; gap: 10px;
+  font-size: var(--type-label); padding: 6px 0; border-bottom: 2px dashed var(--color-fog);
+}
+.point-list__row:last-child { border-bottom: 0; }
+.point-list__empty { color: var(--color-ink-soft); text-align: right; }
+.shell__body--fixed > .form-foot { flex: 0 0 auto; }
+.info-card--table { padding: 6px 10px; gap: 0; border-radius: 14px; box-shadow: 0 4px 0 #100a07; }
+.info-card--table .info-card__title { font-size: calc(var(--type-body) * 0.82); padding-bottom: 3px; border-bottom: 2px solid var(--color-ink); flex-wrap: wrap; row-gap: 0; }
+.info-card--table .info-card__meta { font-size: calc(var(--type-label) * 0.85); }
+.info-card--table .info-card__empty { font-size: calc(var(--type-label) * 0.85); padding: 4px 0 2px; }
+.info-card--table .point-list { gap: 0; }
+.info-card--table .point-list__row { font-size: calc(var(--type-label) * 0.85); padding: 4px 0; border-bottom-width: 1px; }
+/* The room, controls and action share the space between the fixed game bars. */
+.shell__body--fixed > .ov-panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  background: #f0e6d8;
+}
+
+.ov-panel .ov-scroll {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--color-ink);
+}
+
+.ov-controls {
+  display: grid;
+  gap: 6px;
+  padding: 8px 10px 4px;
+}
+
+.ov-icon {
+  flex: none;
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.ov-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ov-shortcut {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  min-height: 46px;
+  padding: 4px 8px;
+  border: 1px solid #bfa58c;
+  border-radius: 9px;
+  background: #fffaf2;
+  box-shadow: 0 1px 0 #bcaa95;
+  color: var(--color-ink);
+  text-align: start;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.ov-shortcut::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: 0 4px 0 auto;
+  border: solid #56504a;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+
+.ov-shortcut:disabled {
+  border-color: #d0bda9;
+  background: #e8ded0;
+  box-shadow: none;
+  color: #665444;
+  cursor: default;
+}
+
+.ov-shortcut:disabled .ov-icon { opacity: 0.55; }
+.ov-shortcut:disabled::after { content: none; }
+.ov-shortcut__text { min-width: 0; }
+.ov-shortcut__text strong, .ov-shortcut__text small { display: block; }
+.ov-shortcut__text small { margin-top: 2px; font-size: 13px; color: #645145; }
+
+.ov-grid--secondary .ov-shortcut {
+  min-height: 44px;
+  border-color: #c1a687;
+  background: #e7d7c3;
+  box-shadow: none;
+  font-size: 15px;
+}
+
+.ov-grid--secondary .ov-icon { width: 24px; height: 24px; }
+
+.ov-hours__range { color: #244f7c; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.hours-overview__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 6px 0 4px;
+}
+
+.hours-overview .hour-field { gap: 4px; }
+.hours-overview .hour-field__label { font-size: 14px; }
+.hours-overview .hour-field__select { min-height: var(--touch-min); font-size: 16px; }
+
+.ov-foot { flex: none; padding: 3px 10px 12px; }
+.ov-foot .btn { width: 100%; min-height: 49px; border-radius: 16px; font-size: 20px; }
+
+/* Shared by the branch-list footer. */
+.ov-note { margin: 0; text-align: center; font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+
+/* Keep the actual shop scene, with a bounded height so removing the side strip
+   does not enlarge it vertically at the expense of management controls. */
+.ov-scene--angled { background: #23332b; height: min(53cqw, 27dvh, 220px); }
+.ov-scene--angled > .angled-shop,
+.ov-scene--angled > .shop-scene { flex: 1 1 auto; min-width: 0; height: 100%; }
+
+/* One compact row. Only the selected detail panel expands, inside the existing scroll frame. */
+.ov-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  margin: 5px 10px 0;
+  border: 1px solid #c1a687;
+  border-radius: 8px;
+  background: #eadcc3;
+}
+.ov-meta--with-hours { grid-template-columns: minmax(0, 1fr) auto; }
+.ov-meta__button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: var(--touch-min);
+  padding: 3px 6px;
+  border: 0;
+  background: transparent;
+  color: #58340f;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.15;
+  text-align: start;
+  cursor: pointer;
+}
+.ov-meta__button:focus-visible { outline: 2px solid var(--color-primary-dark); outline-offset: -2px; }
+.ov-meta__button .ov-icon { width: 18px; height: 18px; }
+.ov-meta__button::after {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-inline-start: auto;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.ov-meta__button[aria-expanded="true"]::after { transform: rotate(225deg); }
+.ov-meta__status > span { min-width: 0; overflow-wrap: anywhere; }
+.ov-meta__status.ov-status--ready { color: #214b2d; }
+.ov-meta__hours { border-inline-start: 1px solid #c1a687; color: var(--color-ink); }
+.ov-meta__detail {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  border-top: 1px solid #c1a687;
+  padding: 5px 8px;
+  font-size: 16px;
+  line-height: 1.25;
+  background: #fcf7ee;
+  border-radius: 0 0 8px 8px;
+}
+.ov-meta__detail[hidden] { display: none; }
+
+/* Fill the remaining space with the existing shortcut buttons; keep the footer fixed. */
+.ov-panel .ov-controls { flex: 1 0 auto; grid-template-rows: 2fr 1fr; align-content: stretch; }
+.ov-panel .ov-controls .ov-grid { align-content: stretch; grid-auto-rows: 1fr; }

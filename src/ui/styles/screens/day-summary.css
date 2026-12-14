@@ -1,0 +1,56 @@
+/* Daily Summary (rows also used by Stock, Marketing and Finance). */
+.day-summary { padding-top: 8px; }
+.sum-frame { display: flex; flex-direction: column; gap: 8px; }
+.sum-frame .info-card { padding: 8px 12px; gap: 4px; }
+.sum-list { list-style: none; margin: 0; padding: 0; }
+.sum-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 4px 0; border-bottom: 1.5px dashed #e3d9c8; font-size: calc(var(--type-label) * 0.85); }
+.sum-row:last-child { border-bottom: 0; }
+.sum-row b { font-variant-numeric: tabular-nums; }
+.sum-row--good b { color: #157347; }
+.sum-row--bad b { color: #c0392b; }
+.sum-rep-reasons span { font-size: calc(var(--type-label) * 0.76); color: var(--color-ink-soft); }
+.sum-row--strong span, .sum-row--strong b { font-weight: 700; }
+.sum-big .sum-row { font-size: calc(var(--type-label) * 0.95); }
+.sum-big .sum-row b { font-size: calc(var(--type-number) * 0.85); }
+.sum-row--4, .sum-row--head { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; }
+.sum-row--4 span:not(:first-child), .sum-row--head span:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+/* Delivery per-menu table (AUM2-CHG-104): menu, sold, sales; right edge lines up with the rows above it. */
+.sum-row--head { color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.85); }
+.sum-sec__head { all: unset; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: var(--type-body); color: var(--color-ink); font-weight: 700; }
+.sum-sec__caret { color: #5b6fb5; }
+.sum-note { margin: 4px 0 0; font-size: calc(var(--type-label) * 0.85); color: #9a5a12; background: #ffe9cf; border-radius: 8px; padding: 3px 8px; }
+/* ต้นทุนขาย by item (AUM2-CHG-097): indented smaller rows under the total. */
+.sum-row--item { padding: 2px 0 2px 16px; font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); border-bottom-style: dotted; }
+.sum-row--item span:first-child::before { content: '• '; }
+
+/* Forced sale / restructuring notices (AUM2-CHG-098, mockup approved by Aum 2026-11-30). */
+.sum-alert { border-width: 3px; }
+.sum-alert__p { margin: 0; line-height: 1.15 !important; }
+.sum-alert--bad { border-color: #7f1d1d; background: #fde8e8; }
+.sum-alert--bad .sum-alert__p { color: #3a1010; }
+.sum-alert--bad b { color: #7f1d1d; }
+.sum-alert--warn { border-color: #c2410c; background: #fff1e0; }
+.sum-alert--warn .sum-alert__p { color: #3a2010; }
+.sum-alert--warn b { color: #c2410c; }
+/* Branch picker and ranking (AUM2-CHG-135). */
+.sum-pick { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: var(--outline) solid var(--color-ink); border-radius: 14px; background: var(--color-paper); color: var(--color-ink); box-shadow: 0 4px 0 #100a07; }
+.sum-pick__label { flex: 0 0 auto; font-size: calc(var(--type-label) * 0.9); }
+.sum-pick__select { flex: 1; min-width: 0; font: inherit; font-size: calc(var(--type-label) * 0.9); color: var(--color-ink); min-height: 38px; border: 2px solid var(--color-ink); border-radius: 10px; background: #fff; padding: 2px 8px; }
+.sum-search { width: 100%; box-sizing: border-box; margin-bottom: 6px; font: inherit; font-size: calc(var(--type-label) * 0.9); color: var(--color-ink); min-height: 38px; border: 2px solid var(--color-ink); border-radius: 10px; background: #fff; padding: 2px 10px; }
+.sum-rank { padding: 0; }
+.sum-rank__name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.sum-rank__logo { flex: none; width: 32px; height: 32px; object-fit: contain; }
+.sum-rank__btn { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 8px; font: inherit; color: inherit; background: none; border: 0; padding: 4px 0; text-align: left; cursor: pointer; }
+.sum-rank__more { margin-top: 6px; min-height: 38px; font-size: calc(var(--type-label) * 0.9); }
+
+/* Optional business analysis: preserve the original report and put both actions in one row. */
+.day-summary .summary-analysis-actions .btn { min-width: 0; padding-inline: 6px; }
+.business-analysis .sum-row > span { min-width: 0; overflow-wrap: anywhere; }
+.business-analysis .sum-row > b { text-align: right; overflow-wrap: anywhere; min-width: 0; }
+.business-analysis .sum-rank__btn > span { min-width: 0; overflow-wrap: anywhere; }
+.business-analysis .sum-rank__btn > b { text-align: right; overflow-wrap: anywhere; }
+.analysis-table { width: 100%; border-collapse: collapse; font-size: calc(var(--type-label) * 0.85); font-variant-numeric: tabular-nums; table-layout: fixed; }
+.analysis-table th, .analysis-table td { padding: 4px 2px; text-align: right; overflow-wrap: anywhere; border-bottom: 1.5px dashed #e3d9c8; }
+.analysis-table th:first-child { text-align: left; }
+.analysis-table tbody th { font-weight: inherit; }
+.analysis-table tbody tr:last-child > * { border-bottom: 0; }

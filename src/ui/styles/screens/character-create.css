@@ -1,0 +1,177 @@
+/* Character Create (AUM2-CHG-106, design approved by Aum 2026-11-30). */
+.cc-card {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard);
+}
+
+/* Gender: two real buttons, brown until one is picked; the picked one turns blue / pink and the other fades. */
+.cc-gender { flex: 0 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cc-gender__btn {
+  min-height: 46px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #a07a5c 0%, #7a5640 100%);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+  font-size: var(--type-body);
+  box-shadow: 0 4px 0 var(--color-ink);
+  cursor: pointer;
+  transition: transform 120ms, box-shadow 120ms, opacity 160ms;
+}
+.cc-gender__btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--color-ink); }
+.cc-gender__btn--male.is-on { background: linear-gradient(180deg, #6aa8ff 0%, #2f6fe0 100%); }
+.cc-gender__btn--female.is-on { background: linear-gradient(180deg, #ff9cbc 0%, #e8537f 100%); }
+.cc-gender--picked .cc-gender__btn:not(.is-on) { opacity: 0.4; box-shadow: 0 2px 0 var(--color-ink); }
+
+/* Stage: one character at a time; the next ones peek in faded at the edges. */
+.cc-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 2px solid var(--color-ink);
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(120% 70% at 50% 38%, #fffaf2 0%, #f4e6d0 55%, #e2cba8 100%);
+}
+.cc-stage--male { background: radial-gradient(120% 70% at 50% 38%, #f6faff 0%, #dde9fb 55%, #b9cdec 100%); }
+.cc-stage--female { background: radial-gradient(120% 70% at 50% 38%, #fff7fa 0%, #fbe1ea 55%, #efbccd 100%); }
+.cc-stage__floor {
+  position: absolute;
+  left: 50%;
+  bottom: 7%;
+  width: 46%;
+  height: 5%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(44, 33, 24, 0.28), transparent);
+}
+.cc-track {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  padding-inline: 22%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  touch-action: pan-x;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.cc-track::-webkit-scrollbar { display: none; }
+.cc-slide {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: center;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  opacity: 0.38;
+  filter: saturate(0.6);
+  transform: scale(0.78);
+  transform-origin: 50% 92%;
+  transition: opacity 220ms, transform 220ms, filter 220ms;
+}
+.cc-slide.is-on { opacity: 1; filter: none; transform: none; }
+/* Every figure is drawn at the same height with its feet on the same floor line, whatever empty space its
+   picture has around it: --k and --b come from figureFit() (head-to-feet height of the figure in the file). */
+.cc-slide img {
+  position: absolute;
+  left: 50%;
+  height: calc((100% - 48px) * var(--k));
+  bottom: calc(34px - (100% - 48px) * var(--b));
+  width: auto;
+  max-width: none;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.cc-arrow {
+  position: absolute;
+  top: 46%;
+  width: 38px;
+  height: 38px;
+  transform: translateY(-50%);
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 3px 0 var(--color-ink);
+  cursor: pointer;
+}
+.cc-arrow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 10px;
+  height: 10px;
+  border: solid var(--color-ink);
+  border-width: 0 3px 3px 0;
+}
+.cc-arrow--prev { left: 8px; }
+.cc-arrow--prev::before { transform: translateX(2px) rotate(135deg); }
+.cc-arrow--next { right: 8px; }
+.cc-arrow--next::before { transform: translateX(-2px) rotate(-45deg); }
+.cc-arrow:disabled { opacity: 0; pointer-events: none; }
+.cc-count {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  padding: 1px 14px;
+  border-radius: 999px;
+  background: rgba(44, 33, 24, 0.78);
+  color: #fff;
+  font-size: var(--type-label);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+.cc-count b { font-size: 1.15em; }
+.cc-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--color-ink-soft);
+  font-size: var(--type-label);
+}
+
+/* Name: one row with the label inside the field. */
+.cc-name {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 6px 0 14px;
+  border: 2px solid var(--color-ink);
+  border-radius: 12px;
+  background: #fff;
+}
+.cc-name__label {
+  padding-right: 10px;
+  border-right: 2px solid #eadfcd;
+  color: var(--color-ink-soft);
+  font-size: var(--type-label);
+  white-space: nowrap;
+}
+.cc-name__input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--type-body);
+}

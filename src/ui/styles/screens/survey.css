@@ -1,0 +1,39 @@
+/* Survey questions and survey result. */
+
+/* ---------- Survey ---------- */
+.progress-bar {
+  height: 18px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-fog);
+  overflow: hidden;
+  box-shadow: inset 0 3px 0 rgba(30, 42, 59, 0.1);
+}
+.progress-bar__fill {
+  height: 100%;
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.28) 0 7px, transparent 7px 14px),
+    linear-gradient(180deg, var(--color-primary-light), var(--color-primary));
+  background-size: 28px 100%, 100% 100%;
+  animation: stripes 0.8s linear infinite;
+  transition: width 300ms ease;
+}
+
+/* ---------- Survey result ---------- */
+.trait-meter__row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.trait-dot {
+  width: clamp(16px, 4.4cqw, 24px);
+  height: clamp(16px, 4.4cqw, 24px);
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--color-fog);
+}
+.trait-dot--on { background: radial-gradient(circle at 35% 35%, #b8d2ff, var(--color-primary) 70%); }
+.trait-meter__row .text-number { margin-left: 6px; color: var(--color-primary-dark); }
+.trait-row { padding: 10px 0 12px; border-bottom: 1px dashed rgba(44, 33, 24, 0.35); }
+.trait-row:last-child { border-bottom: 0; }
+.trait-row__head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.trait-row__name { font-size: var(--type-body); color: var(--color-ink); }
+.trait-row__score { font-size: var(--type-number); color: var(--color-primary-dark); font-variant-numeric: tabular-nums; }
+.trait-row__detail { margin: 6px 0 0; font-size: var(--type-label); line-height: 1.45; color: var(--color-ink-soft); }

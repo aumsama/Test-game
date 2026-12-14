@@ -1,0 +1,398 @@
+/* Sub-Brands, National Rival Chains & M&A screen (AUM2-CHG-209). */
+.rma-meta-nowrap {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.rma-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  flex: 0 0 auto;
+  margin: 8px var(--gap) 0;
+}
+.rma-tab {
+  padding: 7px 6px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #e9dccb;
+  color: var(--color-ink);
+  font-size: 0.88rem;
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgba(44, 33, 24, 0.28);
+}
+.rma-tab--on {
+  background: linear-gradient(180deg, #6396e6 0%, #3a6ec4 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 0 rgba(30, 56, 104, 0.45);
+}
+
+.rma-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.rma-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+  color: var(--color-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.15;
+  cursor: pointer;
+}
+.rma-pill--on {
+  background: #2f62c0;
+  color: #fff;
+  border-color: #1c3f84;
+}
+
+.rma-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.rma-filter-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--color-ink-soft, #5a4636);
+}
+
+.rma-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.rma-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 2px solid var(--color-ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.rma-badge--star {
+  background: #ffe082;
+  color: #5c3a00;
+}
+.rma-badge--owned {
+  background: #cfe5ff;
+  color: #164488;
+}
+.rma-badge--acquired {
+  background: #d9f2de;
+  color: #17612e;
+}
+.rma-badge--strong {
+  background: #c8f0d2;
+  color: #155c2b;
+}
+.rma-badge--stable {
+  background: #ddeaff;
+  color: #1c478f;
+}
+.rma-badge--distressed {
+  background: #ffd7c8;
+  color: #9e2412;
+}
+.rma-badge--integration {
+  background: #fff1b8;
+  color: #7c4a00;
+}
+.rma-badge--tier {
+  background: #efe3d2;
+  color: #3a2b1d;
+}
+
+.rma-brand-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rma-brand-name {
+  font-size: calc(var(--type-body) * 1.05);
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.rma-stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 2px;
+}
+.rma-stat-box {
+  padding: 6px 9px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rma-stat-box__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-ink-soft, #5a4636);
+}
+.rma-stat-box__val {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.rma-accordion-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  margin-top: 4px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: #d7e5f7;
+  color: #16376b;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.rma-prov-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+.rma-prov-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+}
+.rma-prov-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.rma-prov-row__name {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+.rma-prov-row__sub {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-soft, #5a4636);
+}
+
+.rma-btn-danger {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: linear-gradient(180deg, #e76557 0%, #c63d30 100%);
+  color: #fff;
+  font-size: 0.84rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgba(90, 20, 14, 0.35);
+}
+.rma-btn-danger:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.rma-btn-green {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: linear-gradient(180deg, #52c06e 0%, #2f9148 100%);
+  color: #fff;
+  font-size: var(--type-body);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 3px 0 rgba(23, 74, 37, 0.45);
+}
+.rma-btn-green:disabled {
+  background: #b8c2bc;
+  color: #f4f4f4;
+  cursor: default;
+  box-shadow: none;
+}
+
+.rma-warn-box {
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 2px solid #b45309;
+  background: #fff4d6;
+  color: #7c2d12;
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.rma-err-box {
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 2px solid #b91c1c;
+  background: #ffe4e1;
+  color: #991b1b;
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.rma-ok-box {
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 2px solid #2e8b47;
+  background: #e2f6e6;
+  color: #165e2d;
+  font-size: 0.88rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.rma-modal-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 2px;
+}
+
+.rma-choice-card {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+  color: var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  cursor: pointer;
+}
+.rma-choice-card--on {
+  border-color: #2a5cd4;
+  background: #eaf2ff;
+  box-shadow: inset 0 1px 0 #fff, 0 2px 0 rgba(42, 92, 212, 0.35);
+}
+.rma-choice-card:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.rma-choice-card__title {
+  font-size: 0.94rem;
+  font-weight: 800;
+}
+.rma-choice-card__desc {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-ink-soft, #5a4636);
+}
+
+.rma-vote-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+}
+.rma-vote-row__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.rma-vote-row__name {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+.rma-vote-row__reason {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-soft, #5a4636);
+}
+.rma-vote-tag {
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 2px solid var(--color-ink);
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.rma-vote-tag--yes {
+  background: #c8f0d2;
+  color: #155c2b;
+}
+.rma-vote-tag--no {
+  background: #ffd7c8;
+  color: #9e2412;
+}
+
+.rma-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+.rma-btn-cancel {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #d8cfc3;
+  color: var(--color-ink);
+  font-size: var(--type-body);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Thai franchise block inside a brand card (AUM2-CHG-215) */
+.rma-fr {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 8px 9px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #eef6ff;
+}
+.rma-fr__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #16376b;
+}
+.rma-fr__cap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

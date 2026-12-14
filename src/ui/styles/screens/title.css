@@ -1,0 +1,50 @@
+/* Title screen. */
+
+/* ---------- Title screen ---------- */
+.screen--title {
+  position: relative;
+  gap: 40px;
+  isolation: isolate;
+  overflow: hidden;
+}
+.screen--title::before,
+.screen--title::after { content: none; display: none; }
+.title-notice { text-align: center; color: var(--color-ink); }
+
+/* ---------- Title cover and logo (owner art, 2026-11-28) ---------- */
+.title-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; pointer-events: none; }
+.title-brand { margin: 0; width: min(88%, 420px); }
+.title-brand__logo { display: block; width: 100%; height: auto; filter: drop-shadow(0 6px 0 rgba(20, 12, 6, 0.35)); }
+/* Logo sits in the empty sky above the characters and bobs gently (Aum, 2026-11-28). */
+.screen--title .title-brand {
+  position: absolute;
+  top: calc(var(--safe-top) + 4.5%);
+  left: 50%;
+  width: min(78%, 400px);
+  transform: translateX(-50%);
+}
+/* Tall full-screen phones (e.g. iPhone 15 Plus opened normally, about 1:2 or taller): the sky is taller,
+   so the logo sits a little lower, at 11% (Aum picked option C, 2026-12-03). Inside the Claude app the
+   game area is shorter and keeps 4.5% (option A). */
+.screen--title { container-type: size; }
+@container (max-width: 500px) and (max-aspect-ratio: 1/2) {
+  .screen--title .title-brand { top: calc(var(--safe-top) + 11%); }
+}
+.title-brand__logo { animation: logo-bob 3s ease-in-out infinite; transform-origin: 50% 70%; }
+@keyframes logo-bob {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  25% { transform: translateY(-6px) rotate(0deg); }
+  50% { transform: translateY(0) rotate(2deg); }
+  75% { transform: translateY(-6px) rotate(0deg); }
+}
+@media (prefers-reduced-motion: reduce) { .title-brand__logo { animation: none; } }
+/* Buttons sit low over the table so the characters stay clear. */
+.screen--title { justify-content: flex-end; }
+.screen--title > .stack { width: min(100%, 420px); margin-bottom: calc(var(--safe-bottom) + 6%); }
+
+/* ---------- Startup loading screen (AUM2-CHG-103) ---------- */
+.startup-loading { gap: 18px; background: #100a07; color: var(--color-text); }
+.startup-loading__name { margin: 0; font-size: var(--type-heading); font-weight: 700; letter-spacing: 0.5px; }
+.startup-loading__bar { width: 56%; height: 10px; border-radius: 999px; background: #3a2c22; overflow: hidden; }
+.startup-loading__fill { height: 100%; border-radius: 999px; background: linear-gradient(#6aa0ff, #2f62c0); transition: width 0.25s ease-out; }
+.startup-loading__text { margin: 0; font-size: var(--type-body); opacity: 0.85; }

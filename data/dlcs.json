@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-194 (Aum 2026-12-09): central DLC & Feature Gate registry. Content without dlcId belongs to the free base game. Future paid packs register here with visibility 'hidden' (in development) or 'locked' (published storefront preview) and Play Store / App Store product IDs.",
+  "packs": []
+}

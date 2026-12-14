@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "category": "drinks_coffee",
+  "nameTh": "กาแฟ โกโก้ น้ำ และน้ำแข็ง",
+  "source": "file 06 §14 (pork-shop Balance AUM2-CHG-048, names CHG-046; meat catalog CHG-045) and §19 (CHG-062 options); options added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/), crispy pork and mineral water from Aum 2026-12-06",
+  "options": [
+    {
+      "optionId": "ice_basic",
+      "parentIngredientId": "ice",
+      "displayNameTh": "น้ำแข็ง",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 9,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "cocoa_powder_basic",
+      "parentIngredientId": "cocoa_powder",
+      "displayNameTh": "โกโก้ผง",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 220,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "coffee_cocoa_dutch",
+      "parentIngredientId": "cocoa_powder",
+      "displayNameTh": "ผงโกโก้ดัตช์โพรเซส",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 430,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 1.5
+    },
+    {
+      "optionId": "coffee_cocoa_ecuador",
+      "parentIngredientId": "cocoa_powder",
+      "displayNameTh": "ผงโกโก้เอกวาดอร์",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 720,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_bean_robusta",
+      "parentIngredientId": "coffee_bean",
+      "displayNameTh": "เมล็ดกาแฟโรบัสตา",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 450,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_bean_arabica",
+      "parentIngredientId": "coffee_bean",
+      "displayNameTh": "เมล็ดกาแฟอาราบิกาไทย",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 900,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_bean_specialty_arabica",
+      "parentIngredientId": "coffee_bean",
+      "displayNameTh": "เมล็ดกาแฟอาราบิกาบราซิล",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 1350,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coffee_bean_geisha",
+      "parentIngredientId": "coffee_bean",
+      "displayNameTh": "เมล็ดกาแฟเกอิชา",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 5500,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2.5
+    },
+    {
+      "optionId": "drinking_water_basic",
+      "parentIngredientId": "drinking_water",
+      "displayNameTh": "น้ำสะอาด",
+      "storageClass": "dry",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 2,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "drinking_water_mineral",
+      "parentIngredientId": "drinking_water",
+      "displayNameTh": "น้ำแร่",
+      "storageClass": "dry",
+      "purchaseUnit": "L",
+      "recipeUnit": "ml",
+      "basePriceThb": 15,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 2
+    }
+  ]
+}

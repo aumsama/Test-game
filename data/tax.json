@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "source": "Aum, project thread 2026-12-13 08:34-14:13 BKK (AUM2-CHG-225): Thai tax from Aum's rebalance spec; net VAT 7/107 of value added; sole shop VAT at 1.8M a calendar year; CEO salary and stock dividends taxed as in real life",
+  "vat": { "num": 7, "den": 107, "soleThresholdThb": 1800000 },
+  "pit": {
+    "allowanceThb": 60000,
+    "brackets": [
+      { "upToThb": 150000, "ratePct": 0 },
+      { "upToThb": 300000, "ratePct": 5 },
+      { "upToThb": 500000, "ratePct": 10 },
+      { "upToThb": 750000, "ratePct": 15 },
+      { "upToThb": 1000000, "ratePct": 20 },
+      { "upToThb": 2000000, "ratePct": 25 },
+      { "upToThb": 5000000, "ratePct": 30 },
+      { "upToThb": null, "ratePct": 35 }
+    ]
+  },
+  "cit": {
+    "standardRatePct": 20,
+    "sme": {
+      "maxCapitalThb": 5000000,
+      "maxYearRevenueThb": 30000000,
+      "brackets": [
+        { "upToThb": 300000, "ratePct": 0 },
+        { "upToThb": 3000000, "ratePct": 15 },
+        { "upToThb": null, "ratePct": 20 }
+      ]
+    }
+  },
+  "lossCarryYears": 5,
+  "unpaidSurchargePctPerMonth": 1.5,
+  "dividendWithholdingPct": 10,
+  "ceoSalaryCap": { "baseThb": 50000, "perBranchThb": 10000, "maxThb": 500000 }
+}

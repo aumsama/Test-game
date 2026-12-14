@@ -1,0 +1,41 @@
+/* Stock screen. */
+
+/* ---------- Stock screen — AUM2-CHG-089 ---------- */
+.info-card__link { float: right; color: var(--color-primary-dark); font-size: calc(var(--type-label) * 0.85); }
+.st-warn { margin: 0; background: #ffe9cf; color: #9a5a12; border: 2px solid #f0a030; border-radius: 10px; padding: 4px 10px; font-size: calc(var(--type-label) * 0.85); font-weight: 700; }
+.st-warn--sm { font-size: calc(var(--type-label) * 0.85); padding: 3px 8px; }
+.st-can { padding: 6px 12px; gap: 2px; flex: 0 0 auto; }
+/* Stock today card (Aum 2026-12-07): at most 4 menus tall; more menus scroll inside the card so the bag tabs stay visible. */
+.st-can .sum-list { max-height: calc(var(--st-can-row, 58px) * 4); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; }
+.st-can .info-card__title { font-size: calc(var(--type-body) * 0.85); }
+.st-can__item { border-bottom: 1.5px dashed #e3d9c8; }
+.st-can__item:last-child { border-bottom: 0; }
+.st-can__item .sum-row { border-bottom: 0; }
+.st-sub span, .st-sub b { font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.storage-screen > .segmented, .storage-screen > .form-foot { flex: 0 0 auto; }
+.st-row { grid-template-columns: 56px 1fr auto; cursor: default; }
+.st-row:active { transform: none; }
+.st-row__text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; }
+.st-row__qty { font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); font-variant-numeric: tabular-nums; }
+.st-tag { margin-top: 2px; background: #eef0f6; border: 2px solid #8a93ad; color: #4a5370; border-radius: 999px; padding: 0 8px; font-size: calc(var(--type-label) * 0.85); font-weight: 700; white-space: nowrap; }
+.st-tag--bad { background: #ffe1dc; border-color: #d0533f; color: #a33424; }
+.st-tag--warn { background: #fff3c4; border-color: #e0a800; color: #a06f00; }
+.st-tag--ok { background: #d6f5e3; border-color: #3bb36f; color: #1d7a45; }
+.btn.st-btn { padding: 4px 10px; min-height: 0; font-size: calc(var(--type-label) * 0.85); white-space: nowrap; width: auto; }
+.st-meta { float: right; font-size: calc(var(--type-label) * 0.85); opacity: 0.85; }
+.st-cap { display: flex; align-items: center; gap: 8px; color: #fbf6ee; font-size: calc(var(--type-label) * 0.85); font-weight: 700; }
+.st-cap i { flex: 1; height: 12px; border-radius: 99px; background: #eee; border: 1.5px solid var(--color-ink); overflow: hidden; }
+.st-cap b { display: block; height: 100%; background: #5b8fe0; }
+.st-empty { margin: 0; background: #fbf6ee; border-radius: 12px; padding: 10px 12px; font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.st-row > .market-row__img { grid-row: 1; grid-column: 1; }
+.st-row > .st-row__text { grid-row: 1; grid-column: 2; }
+.st-row > .st-btn { grid-row: 1; grid-column: 3; justify-self: end; }
+.screen--compact .st-row { grid-template-columns: 56px minmax(0, 1fr) auto; gap: 10px; padding: 6px 8px 6px 6px; }
+
+/* Stock groups are compact and collapsible; existing actions and capacity remain visible. */
+.storage-screen .st-group-heading { margin: 0; }
+.storage-screen .st-group-toggle { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; min-height: 44px; padding: 4px 8px; border: 2px solid var(--color-ink); border-radius: 8px; background: #3f63d8; color: white; font: inherit; font-size: var(--type-label); text-align: left; cursor: pointer; }
+.storage-screen .st-group-toggle > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.storage-screen .st-group-count { flex: 0 0 auto; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.storage-screen .st-can .sum-list { max-height: none; overflow: visible; }
+.storage-screen .btn.st-btn { min-height: 44px; }

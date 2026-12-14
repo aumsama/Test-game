@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-220 (Aum approved /mnt/project-files/aum2-global/international-scope-v1.md on 2026-12-13 01:51 BKK) | CHG-220 numbers revised 12-13 to real-world levels (US/UK/AU/SG/JP from Toast, Square, sogyotecho.jp, moneyforward; KR/TW/AE/MY scaled estimates); sales are a range per market",
+  "unlock": {
+    "needsHolding": true,
+    "minBrandReputationExclusive": 350
+  },
+  "initialBranches": 5,
+  "drinkBusinessTypeIds": [
+    "coffee",
+    "smoothie",
+    "dessert_cafe"
+  ],
+  "models": {
+    "master_franchise": {
+      "costMultiplier": 0.35,
+      "setupDays": 30,
+      "royaltyPct": 6,
+      "newBranchFeePctOfExpandCost": 10,
+      "monthlyNewBranches": [
+        1,
+        5
+      ],
+      "localizationCostMultiplier": 1,
+      "profitSharePct": 0,
+      "hqPerUnit": 8
+    },
+    "joint_venture": {
+      "costMultiplier": 0.5,
+      "setupDays": 15,
+      "localizationCostMultiplier": 0.5,
+      "profitSharePct": 50,
+      "hqPerUnit": 5
+    },
+    "direct_subsidiary": {
+      "costMultiplier": 1,
+      "setupDays": 30,
+      "localizationCostMultiplier": 1,
+      "profitSharePct": 100,
+      "hqPerUnit": 3
+    }
+  },
+  "expandPacks": [
+    5,
+    10,
+    20
+  ],
+  "localizationDays": 15,
+  "dailyNoisePct": 10,
+  "fxMonthlySwingPct": 10,
+  "marginLossPerQcPointBelow": {
+    "qc": 80,
+    "points": 0.5
+  },
+  "japan": {
+    "bonusQcFrom": 95,
+    "bonusSalesPct": 20,
+    "dragQcBelow": 80,
+    "dragMultiplier": 2
+  },
+  "esgSalesBonusPct": 8,
+  "globalBrandBonus": {
+    "perCountryPct": 3,
+    "maxPct": 30,
+    "lookbackDays": 30
+  },
+  "countries": [
+    {
+      "countryId": "LA",
+      "nameTh": "ลาว",
+      "tier": 1,
+      "currencyCode": "LAK",
+      "baseFxToThb": 0.0016,
+      "maxBranches": 30,
+      "entryCostThb": 2000000,
+      "branchExpandCostThb": 300000,
+      "baseDailySalesThb": 6000,
+      "localNetMarginPct": 15,
+      "tasteFit": {
+        "food": 100,
+        "drink": 90
+      },
+      "localizedTasteFit": 110,
+      "localizationCostThb": 400000,
+      "strictQc": false,
+      "requiredCerts": []
+    },
+    {
+      "countryId": "KH",
+      "nameTh": "กัมพูชา",
+      "tier": 1,
+      "currencyCode": "KHR",
+      "baseFxToThb": 0.0085,
+      "maxBranches": 50,
+      "entryCostThb": 2500000,
+      "branchExpandCostThb": 350000,
+      "baseDailySalesThb": 6500,
+      "localNetMarginPct": 15,
+      "tasteFit": {
+        "food": 95,
+        "drink": 95
+      },
+      "localizedTasteFit": 110,
+      "localizationCostThb": 500000,
+      "strictQc": false,
+      "requiredCerts": []
+    },
+    {
+      "countryId": "VN",
+      "nameTh": "เวียดนาม",
+      "tier": 1,
+      "currencyCode": "VND",
+      "baseFxToThb": 0.0014,
+      "maxBranches": 180,
+      "entryCostThb": 4000000,
+      "branchExpandCostThb": 450000,
+      "baseDailySalesThb": 7000,
+      "localNetMarginPct": 13,
+      "tasteFit": {
+        "food": 85,
+        "drink": 95
+      },
+      "localizedTasteFit": 110,
+      "localizationCostThb": 800000,
+      "strictQc": false,
+      "requiredCerts": []
+    },
+    {
+      "countryId": "MY",
+      "nameTh": "มาเลเซีย",
+      "tier": 1,
+      "currencyCode": "MYR",
+      "baseFxToThb": 7.6,
+      "maxBranches": 120,
+      "entryCostThb": 7200000,
+      "branchExpandCostThb": 1200000,
+      "baseDailySalesThb": 12000,
+      "localNetMarginPct": 15,
+      "tasteFit": {
+        "food": 90,
+        "drink": 90
+      },
+      "localizedTasteFit": 110,
+      "localizationCostThb": 1400000,
+      "strictQc": false,
+      "requiredCerts": [
+        "halal"
+      ]
+    },
+    {
+      "countryId": "SG",
+      "nameTh": "สิงคโปร์",
+      "tier": 2,
+      "currencyCode": "SGD",
+      "baseFxToThb": 26,
+      "maxBranches": 60,
+      "entryCostThb": 33000000,
+      "branchExpandCostThb": 5500000,
+      "baseDailySalesThb": 50000,
+      "localNetMarginPct": 12,
+      "tasteFit": {
+        "food": 85,
+        "drink": 90
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 6600000,
+      "strictQc": true,
+      "requiredCerts": [
+        "gmp"
+      ]
+    },
+    {
+      "countryId": "TW",
+      "nameTh": "ไต้หวัน",
+      "tier": 2,
+      "currencyCode": "TWD",
+      "baseFxToThb": 1.1,
+      "maxBranches": 120,
+      "entryCostThb": 18000000,
+      "branchExpandCostThb": 3000000,
+      "baseDailySalesThb": 28000,
+      "localNetMarginPct": 14,
+      "tasteFit": {
+        "food": 85,
+        "drink": 95
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 3600000,
+      "strictQc": false,
+      "requiredCerts": []
+    },
+    {
+      "countryId": "JP",
+      "nameTh": "ญี่ปุ่น",
+      "tier": 2,
+      "currencyCode": "JPY",
+      "baseFxToThb": 0.23,
+      "maxBranches": 300,
+      "entryCostThb": 21000000,
+      "branchExpandCostThb": 3500000,
+      "baseDailySalesThb": 52000,
+      "localNetMarginPct": 13,
+      "tasteFit": {
+        "food": 80,
+        "drink": 85
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 4200000,
+      "strictQc": true,
+      "requiredCerts": [
+        "gmp"
+      ],
+      "trait": "japan_qc_extremes",
+      "esgSalesBonus": true
+    },
+    {
+      "countryId": "KR",
+      "nameTh": "เกาหลีใต้",
+      "tier": 2,
+      "currencyCode": "KRW",
+      "baseFxToThb": 0.026,
+      "maxBranches": 200,
+      "entryCostThb": 24000000,
+      "branchExpandCostThb": 4000000,
+      "baseDailySalesThb": 40000,
+      "localNetMarginPct": 14,
+      "tasteFit": {
+        "food": 80,
+        "drink": 95
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 4800000,
+      "strictQc": false,
+      "requiredCerts": [
+        "gmp"
+      ]
+    },
+    {
+      "countryId": "AU",
+      "nameTh": "ออสเตรเลีย",
+      "tier": 3,
+      "currencyCode": "AUD",
+      "baseFxToThb": 23,
+      "maxBranches": 150,
+      "entryCostThb": 54000000,
+      "branchExpandCostThb": 9000000,
+      "baseDailySalesThb": 75000,
+      "localNetMarginPct": 14,
+      "tasteFit": {
+        "food": 90,
+        "drink": 85
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 10800000,
+      "strictQc": false,
+      "requiredCerts": [
+        "gmp"
+      ],
+      "esgSalesBonus": true
+    },
+    {
+      "countryId": "AE",
+      "nameTh": "ยูเออี (ดูไบ)",
+      "tier": 3,
+      "currencyCode": "AED",
+      "baseFxToThb": 9.5,
+      "maxBranches": 80,
+      "entryCostThb": 60000000,
+      "branchExpandCostThb": 10000000,
+      "baseDailySalesThb": 70000,
+      "localNetMarginPct": 17,
+      "tasteFit": {
+        "food": 80,
+        "drink": 85
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 12000000,
+      "strictQc": false,
+      "requiredCerts": [
+        "halal"
+      ]
+    },
+    {
+      "countryId": "GB",
+      "nameTh": "สหราชอาณาจักร",
+      "tier": 3,
+      "currencyCode": "GBP",
+      "baseFxToThb": 44,
+      "maxBranches": 200,
+      "entryCostThb": 78000000,
+      "branchExpandCostThb": 13000000,
+      "baseDailySalesThb": 90000,
+      "localNetMarginPct": 13,
+      "tasteFit": {
+        "food": 85,
+        "drink": 80
+      },
+      "localizedTasteFit": 115,
+      "localizationCostThb": 15600000,
+      "strictQc": true,
+      "requiredCerts": [
+        "gmp"
+      ],
+      "esgSalesBonus": true
+    },
+    {
+      "countryId": "US",
+      "nameTh": "สหรัฐอเมริกา",
+      "tier": 3,
+      "currencyCode": "USD",
+      "baseFxToThb": 35,
+      "maxBranches": 800,
+      "entryCostThb": 144000000,
+      "branchExpandCostThb": 24000000,
+      "baseDailySalesThb": 130000,
+      "localNetMarginPct": 14,
+      "tasteFit": {
+        "food": 80,
+        "drink": 80
+      },
+      "localizedTasteFit": 120,
+      "localizationCostThb": 28800000,
+      "strictQc": true,
+      "requiredCerts": [
+        "gmp"
+      ]
+    }
+  ],
+  "sales": {
+    "lowMult": 0.6,
+    "highMult": 1.5,
+    "monthlyDriftPct": 10
+  }
+}

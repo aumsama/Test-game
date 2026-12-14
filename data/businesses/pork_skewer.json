@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "pork_skewer",
+  "order": 1,
+  "text": {
+    "name": "ร้านหมูปิ้ง",
+    "cardBody": "หมูปิ้งย่างร้อน ๆ ขายเป็นชุดคู่กับข้าวเหนียว",
+    "sellUnit": "ชุด",
+    "noEquipment": "ติดตั้งเตาปิ้งอย่างน้อย 1 เครื่องก่อน"
+  },
+  "serviceStyle": "takeaway",
+  "productionFamilies": ["grill"],
+  "shop": {
+    "counterExtraFamilies": []
+  },
+  "service": {
+    "fixedMin": 0.4,
+    "controllableMin": 0.8
+  },
+  "market": {
+    "source": "file 06 §17 (trial propensity set, Aum 2026-11-29), §10 weather; new-menu preference from AUM2_45_Menus.xlsx (AUM2-CHG-156)",
+    "purchasePropensityPct": {
+      "school_student": 26,
+      "white_collar": 29,
+      "blue_collar": 26,
+      "lower_income_family": 22,
+      "middle_income_family": 22,
+      "food_enthusiast": 38,
+      "health_conscious": 8,
+      "tourist": 19,
+      "homemaker": 22,
+      "university_student": 26,
+      "wealthy_family": 13,
+      "senior_citizen": 16
+    },
+    "basketPct": {
+      "school_student": [[1, 95], [2, 5]],
+      "white_collar": [[1, 90], [2, 10]],
+      "blue_collar": [[1, 75], [2, 25]],
+      "lower_income_family": [[2, 65], [3, 25], [4, 10]],
+      "middle_income_family": [[2, 65], [3, 25], [4, 10]],
+      "food_enthusiast": [[1, 82], [2, 18]],
+      "health_conscious": [[1, 97], [2, 3]],
+      "tourist": [[1, 85], [2, 15]],
+      "homemaker": [[1, 65], [2, 28], [3, 7]],
+      "university_student": [[1, 90], [2, 10]],
+      "wealthy_family": [[2, 65], [3, 25], [4, 10]],
+      "senior_citizen": [[1, 94], [2, 6]]
+    },
+    "weatherDeltaHundredths": {
+      "sunny": 5,
+      "normal": 0,
+      "drizzle": -8,
+      "thunderstorm": -23,
+      "heavy_rain": -25,
+      "storm": -40,
+      "typhoon": -65,
+      "hail": -53,
+      "hot": -5,
+      "cold": 10,
+      "fog": -4,
+      "dust": -8,
+      "smog": -15
+    },
+    "productPreference": {
+      "pork_skewer_hang_lay_set": [12, 12, 14, 14, 12, 14, 8, 14, 12, 14, 12, 10],
+      "pork_skewer_lemongrass_set": [10, 14, 14, 12, 14, 14, 12, 12, 12, 12, 12, 10],
+      "pork_skewer_prik_khing_set": [10, 12, 14, 12, 12, 14, 8, 12, 12, 14, 10, 8],
+      "pork_skewer_tamarind_set": [14, 14, 14, 14, 12, 14, 8, 12, 12, 14, 10, 10],
+      "pork_skewer_coconut_set": [12, 12, 14, 14, 14, 14, 8, 14, 14, 12, 12, 10]
+    }
+  }
+}

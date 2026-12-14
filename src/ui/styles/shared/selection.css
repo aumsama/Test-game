@@ -1,0 +1,51 @@
+/* Selected = green tick on every screen (Aum, 2026-11-28). Loaded last on purpose so it wins over screen styles. */
+
+/* ---------- Selected = green tick, no colour change (Aum, 2026-11-28, every screen) ----------
+   Exception: Character Create gender buttons change colour instead (Aum, 2026-11-30, AUM2-CHG-106). */
+@keyframes tick-in { from { opacity: 0; transform: translate(-50%, -50%) scale(0.6); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+.slot-option, .choice-chip, .model-card, .segmented__btn { position: relative; }
+.choice-chip--selected, .model-card--selected, .segmented__btn--on {
+  background: #fff; color: var(--color-ink); text-shadow: none; border-color: var(--color-ink);
+}
+.model-card--selected { box-shadow: none; background: #fff; }
+.choice-chip--selected { background: #fff; box-shadow: var(--shadow-hard); }
+.segmented__btn--on { box-shadow: 0 2px 0 var(--color-ink); border: 2px solid var(--color-ink); }
+/* Picture tiles: the tick sits over the middle of the picture. */
+.model-card--selected::after {
+  content: '✓'; position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%);
+  width: 36px; height: 36px; display: grid; place-items: center;
+  border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--color-ink), 0 3px 6px rgba(0, 0, 0, 0.3);
+  background: #22b35e; color: #fff; font-size: 22px; line-height: 1; -webkit-text-stroke: 0; pointer-events: none;
+  animation: tick-in 180ms cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+/* Text-only buttons: the tick sits on the middle of the top edge so the text stays readable. */
+.choice-chip--selected::after, .segmented__btn--on::after {
+  content: '✓'; position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%);
+  width: 22px; height: 22px; display: grid; place-items: center;
+  border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 2px var(--color-ink);
+  background: #22b35e; color: #fff; font-size: 13px; line-height: 1; -webkit-text-stroke: 0; pointer-events: none;
+  animation: tick-in 180ms cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.choice-chip--selected::after { width: 26px; height: 26px; font-size: 15px; }
+/* Wide text cards (business choice): green tick at the right, no blue. */
+.choice-card--selected, .choice-card--selected:hover { background: #fff; border-color: var(--color-ink); box-shadow: var(--shadow-hard); }
+.choice-card--selected::after { background: #22b35e; }
+/* Survey rows: the round box fills green with a tick. */
+.form-option--on { background: transparent; }
+.form-option--on .form-option__radio { background: #22b35e; }
+.form-option--on .form-option__radio::after {
+  content: '✓'; inset: 0; display: grid; place-items: center; background: none; color: #fff;
+  font-size: 15px; line-height: 1; -webkit-text-stroke: 0;
+}
+/* Decoration Mode: the chosen point turns green. */
+.scene-marker--selected .scene-marker__plus { background: #22b35e; box-shadow: 0 0 0 4px rgba(34, 179, 94, 0.45); }
+.scene-item--selected .scene-item__name { background: #fff; box-shadow: 0 0 0 3px #22b35e; }
+/* Room for the tick above chip rows. */
+.choice-row { padding-top: 10px; }
+.screen--compact .segmented { margin-top: 6px; }
+/* Filter tabs are short: the tick sits at the left inside the tab. */
+.segmented__btn--on::after { left: 14px; top: 50%; }
+.screen--compact .segmented { margin-top: 0; }
+@keyframes tick-corner { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+/* A column of choice cards, e.g. who stays when a branch moves to a smaller shop (AUM2-CHG-156). */
+.choice-stack { display: flex; flex-direction: column; gap: 8px; }

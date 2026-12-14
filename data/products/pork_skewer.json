@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "pork_skewer",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "pork_skewer_set",
+      "displayNameTh": "หมูปิ้งต้นตำรับ",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_marinade",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_milk_set",
+      "displayNameTh": "หมูปิ้งนมสด",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_marinade",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_black_pepper_set",
+      "displayNameTh": "หมูปิ้งพริกไทยดำ",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_marinade",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "black_pepper",
+          "quantity": 2.5,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_hang_lay_set",
+      "displayNameTh": "หมูปิ้งแกงฮังเล",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "hang_lay_paste",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ginger",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 4,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_lemongrass_set",
+      "displayNameTh": "หมูปิ้งตะไคร้พริกไทยอ่อน",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "green_peppercorn",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_prik_khing_set",
+      "displayNameTh": "หมูปิ้งพริกขิง",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "red_curry_paste",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_tamarind_set",
+      "displayNameTh": "หมูปิ้งมะขามพริกคั่ว",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_skewer_coconut_set",
+      "displayNameTh": "หมูปิ้งกะทิใบมะกรูด",
+      "sellUnit": "set",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 22,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    }
+  ]
+}

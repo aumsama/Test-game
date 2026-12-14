@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-227 (Aum 2026-12-13): co-founders chosen at company founding; one per head office department; own money buys shares at par; department director at level 3 with double salary.",
+  "sharePctMin": 1,
+  "sharePctMax": 10,
+  "sharePctStep": 1,
+  "totalSharePctMax": 49,
+  "startLevel": 3,
+  "salaryMultiplier": 2,
+  "startTrust": 70,
+  "removeFromRoleTrustPenalty": 20,
+  "titles": {
+    "accounting": "CFO",
+    "operations": "COO",
+    "marketing": "CMO",
+    "hr": "CHRO",
+    "purchasing": "CPO",
+    "logistics": "CSCO",
+    "research": "CTO"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "source": "file 06 §15 Global Quality-Price Band (AUM2-CHG-047)",
+  "pointsPerBand": 2,
+  "startPriceThb": 20,
+  "steps": [
+    { "fromScore": 3, "toScore": 50, "stepThb": 3 },
+    { "fromScore": 51, "toScore": 100, "stepThb": 5 },
+    { "fromScore": 101, "toScore": 200, "stepThb": 10 },
+    { "fromScore": 201, "toScore": null, "stepThb": 15 }
+  ]
+}

@@ -1,0 +1,105 @@
+/* AUM2 corporate visual refresh. Scoped to the five approved screen bodies.
+   No changes to content, interaction, shared header/footer, charts or DragSlider. */
+.shell > .corp-ui > .fin-frame {
+  padding: 8px 10px calc(10px + var(--kb-inset));
+  gap: 8px;
+  min-width: 0;
+}
+.corp-ui .fin-frame > .info-card,
+.corp-ui .fin-frame > .mg-person {
+  border-radius: 12px;
+  box-shadow: 0 3px 0 #100a07;
+  min-width: 0;
+}
+.corp-ui .fin-card { gap: 5px; padding-bottom: 9px; }
+.corp-ui .fin-card .info-card__title.fin-title:not(.stk-caution__title):not(.inv-takeover__title),
+.corp-ui .info-card__title.fin-title.hq-band {
+  background: #d6e4f7;
+  color: #1f3f73;
+  text-shadow: none;
+  box-shadow: inset 0 1px 0 #f5f9ff;
+  border-bottom: 2px solid #8daed6;
+  margin: 0 -12px 3px;
+  padding: 5px 12px;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+.corp-ui .info-card__title.fin-title.hq-band { margin: 0 0 2px; border: 1.5px solid #8daed6; border-radius: 8px; }
+.corp-ui .fin-meta { border: 1.5px solid #8daed6; border-radius: 8px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.corp-ui .fin-card .sum-row:not(.sum-row--4):not(.sum-row--head) { padding: 4px 0; line-height: 1.25; gap: 6px; }
+.corp-ui .fin-card .sum-row > :first-child { min-width: 0; overflow-wrap: anywhere; }
+.corp-ui .fin-card .sum-row > b { min-width: 0; text-align: right; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.corp-ui .fin-card .sum-row--strong { border-top: 1px solid #ccbba2; background: #f8f0e2; border-radius: 4px; }
+.corp-ui .fin-card .sum-row--strong > :first-child { padding-inline-start: 4px; }
+.corp-ui .fin-card .sum-row--strong > :last-child { padding-inline-end: 4px; }
+.corp-ui .fin-p { line-height: 1.25 !important; overflow-wrap: anywhere; }
+.corp-ui .fin-card .fin-btn { margin-top: 4px; }
+.corp-ui .fin-bar { border-color: #ad9c83; background: #e5d9c5; }
+/* Finance: keep two tabs, balances, credit and all loan options. */
+.corp-finance .fin-tabs { margin: 6px 10px 2px; }
+.corp-finance .fin-debt-item { border-radius: 9px; box-shadow: none; }
+.corp-finance .fin-debt-item__name, .corp-finance .fin-debt-item__meta { overflow-wrap: anywhere; }
+.corp-finance .fin-steprow { flex-wrap: wrap; align-items: center; }
+.corp-finance .fin-step { margin-inline-start: auto; max-width: 100%; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+.corp-finance .fin-step__val { max-width: 100%; overflow-wrap: anywhere; }
+/* Head office: retain every action and its order; compact the existing action rows. */
+.corp-hq > .fin-frame > .hq-policy {
+  min-height: 44px;
+  margin-top: 0;
+  padding: 6px 10px;
+  gap: 8px;
+  border-radius: 10px;
+  justify-content: flex-start;
+  text-align: left;
+  white-space: normal;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.corp-hq .hq-policy__icon { flex: 0 0 30px; }
+.corp-hq .hq-dept { min-width: 0; overflow-wrap: anywhere; }
+.corp-hq .hq-dept__icon { flex: 0 0 26px; }
+.corp-hq .hq-region__select { min-width: 0; }
+.corp-hq .hq-pol { border-radius: 9px; }
+.corp-hq .mg-person { gap: 8px; padding: 9px; }
+.corp-hq .mg-person__text { min-width: 0; overflow-wrap: anywhere; }
+.corp-hq .hq-today, .corp-hq .inv-perks-box, .corp-hq .inv-missions-box { padding: 5px 8px; gap: 4px; }
+.corp-hq .hq-reroll__target { flex-wrap: wrap; }
+/* Branch list: protect long names/statuses, no ellipsis on decision data. */
+.shell > .corp-branches { padding: 6px 8px; gap: 0; }
+.shell__body--fixed.corp-branches > .bl-panel { padding: 6px; gap: 6px; border-radius: 12px; min-width: 0; }
+.corp-branches .bl-summary { padding: 5px 0; }
+.corp-branches .bl-summary > span { white-space: normal; overflow-wrap: anywhere; padding: 0 2px; }
+.corp-branches .bl-list-tools { gap: 4px; }
+.corp-branches .bl-list-tools > .btn { min-height: 44px; }
+.corp-branches .bl-list { padding: 4px; gap: 5px; flex: 1 1 auto; }
+.corp-branches .bl-card { grid-template-columns: 42px minmax(0, 1fr) minmax(0, 34%); padding: 5px 6px; gap: 6px; border: 1.5px solid #b5a488; box-shadow: 0 2px 0 #cbb99f; }
+.corp-branches .bl-card__icon { width: 42px; height: 42px; }
+.corp-branches .bl-card__name-row, .corp-branches .bl-card__today { flex-wrap: wrap; }
+.corp-branches .bl-card__name, .corp-branches .bl-card__place, .corp-branches .bl-card__manager, .corp-branches .bl-card__weather-name, .corp-branches .bl-card__profit, .corp-branches .bl-tag { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+.corp-branches .bl-card__side { min-width: 0; text-align: right; }
+.corp-branches .bl-card__profit { font-variant-numeric: tabular-nums; font-weight: 800; }
+.corp-branches .bl-tag { max-width: 100%; text-align: right; }
+/* Branch policy: keep existing branch order, cards and controls. */
+.corp-policy .pol-list { gap: 6px; margin-top: 4px; }
+.corp-policy .pol-row { gap: 6px; padding: 6px 8px; border-color: #b5a488; box-shadow: 0 2px 0 #cbb99f; }
+.corp-policy .pol-row__name, .corp-policy .pol-menu__name { overflow-wrap: anywhere; }
+.corp-policy .pol-row__go { background: #3264ad; border-color: #244d87; padding: 5px 8px; }
+.corp-policy .pol-menu { gap: 6px; border-color: #b5a488; }
+.corp-policy .pol-menu__btn { min-width: 0; }
+/* Stock market: preserve all existing graphs, warning states and trade forms. */
+.corp-stock .stk-tabs { padding: 6px 10px 2px; gap: 4px; grid-template-columns: repeat(4, minmax(0,1fr)); }
+.corp-stock .stk-tab { min-height: 44px; white-space: normal; overflow-wrap: anywhere; padding: 3px; line-height: 1.2; }
+.corp-stock .stk-hero { padding-top: 8px; }
+.corp-stock .stk-price-row { margin: 2px 0 4px; padding: 6px 8px; flex-wrap: wrap; background: #e4eef9; }
+.corp-stock .stk-price { color: #173a6b; font-variant-numeric: tabular-nums; min-width: 0; overflow-wrap: anywhere; }
+.corp-stock .stk-meta-list { margin-top: 2px; }
+.corp-stock .stk-chart-bar { margin-bottom: 2px; }
+.corp-stock .stk-chart__svg { border-color: #b5a488; }
+.corp-stock .stk-range-btn { min-height: 44px; }
+.corp-stock .stk-slider-box, .corp-stock .stk-bond-card { padding: 8px; margin-top: 6px; gap: 5px; }
+.corp-stock .stk-bond-list { gap: 6px; }
+.corp-stock .stk-slider-head { flex-wrap: wrap; }
+.corp-stock .stk-req-list { margin-top: 5px; gap: 5px; }
+.corp-stock .stk-req-row { padding: 5px 8px; }
+.corp-stock .stk-req-row__main { overflow-wrap: anywhere; }

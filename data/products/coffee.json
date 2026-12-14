@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "coffee",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "coffee_espresso",
+      "displayNameTh": "เอสเปรสโซ",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 40,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_americano_hot",
+      "displayNameTh": "อเมริกาโนร้อน",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 160,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_americano_iced",
+      "displayNameTh": "อเมริกาโนเย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 130,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 120,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_orange_americano",
+      "displayNameTh": "อเมริกาโนส้ม",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "orange",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_coconut_americano",
+      "displayNameTh": "อเมริกาโนมะพร้าว",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_latte_hot",
+      "displayNameTh": "ลาเต้ร้อน",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 150,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_cappuccino",
+      "displayNameTh": "คาปูชิโน",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 110,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_latte_iced",
+      "displayNameTh": "ลาเต้เย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 120,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_es_yen_thai",
+      "displayNameTh": "เอสเย็นไทย",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "evaporated_milk",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sweetened_condensed_milk",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 110,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_mocha_iced",
+      "displayNameTh": "มอคค่าเย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 120,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cocoa_powder",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 110,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_pandan_palm_sugar_latte",
+      "displayNameTh": "ลาเต้ใบเตยน้ำตาลโตนด",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 55,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 120,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "pandan_leaf",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 95,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_calamansi_honey_americano",
+      "displayNameTh": "อเมริกาโน่ส้มจี๊ดน้ำผึ้ง",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 135,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "calamansi",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "honey",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_toasted_coconut_espresso",
+      "displayNameTh": "เอสเปรสโซมะพร้าวคั่ว",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "toasted_coconut",
+          "quantity": 7,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_black_sesame_coconut_mocha",
+      "displayNameTh": "มอคค่างาดำกะทิ",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 85,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cocoa_powder",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "black_sesame",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cane_sugar",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 95,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coffee_tamarind_cane_sugar_black",
+      "displayNameTh": "กาแฟดำมะขามน้ำตาลอ้อย",
+      "sellUnit": "cup",
+      "equipmentFamily": "espresso_machine",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coffee_bean",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 135,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cane_sugar",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    }
+  ]
+}

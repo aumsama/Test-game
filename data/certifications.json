@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-216 (Aum 2026-12-12 21:56 BKK): food and business certifications from company registration; fees, audit days and renewal from the Gemini item-5 file; pass criteria, 10% chance and lifecycle from the approved scope",
+  "validityDays": 360,
+  "renewWindowDays": 30,
+  "retryAuditDays": 15,
+  "failChancePctWhenCriteriaMet": 10,
+  "probationAfterOffDays": 30,
+  "suspendAfterOffDays": 60,
+  "certs": {
+    "halal": {
+      "scope": "brand",
+      "auditFeeThb": 150000,
+      "auditDays": 20,
+      "renewalFeeThb": 50000,
+      "minBrandReputation": 300,
+      "porkParentIngredientIds": ["pork_meat", "pork_marinade", "pork_spare_rib", "pork_blood_curd", "crispy_pork", "sausage_casing"],
+      "customerBonusPct": 5,
+      "bonusRegions": ["ภาคใต้"],
+      "bonusMarketCategories": ["community", "tourism"]
+    },
+    "gmp": {
+      "scope": "company",
+      "auditFeeThb": 400000,
+      "auditDays": 30,
+      "renewalFeeThb": 120000,
+      "minOperationsLevel": 2,
+      "minOwnQc": 85,
+      "prepWasteReductionPct": 30
+    },
+    "iso_9001": {
+      "scope": "company",
+      "auditFeeThb": 600000,
+      "auditDays": 30,
+      "renewalFeeThb": 180000,
+      "minOperationsLevel": 3,
+      "minAccountingLevel": 3,
+      "minStoredQc": 80,
+      "extraQcGainPerDay": 1,
+      "qcLossReductionPct": 25
+    },
+    "green_esg": {
+      "scope": "company",
+      "auditFeeThb": 300000,
+      "auditDays": 15,
+      "renewalFeeThb": 200000,
+      "minEcoPackagingPct": 80,
+      "ecoPackagingMinTier": 3,
+      "maxWastePctOfCogs": 15,
+      "investorTrustBonus": 5,
+      "investorArchetypes": ["brand", "vc"],
+      "fairSharePriceBonusPct": 5,
+      "exitQualityScoreBonus": 0.05
+    }
+  }
+}

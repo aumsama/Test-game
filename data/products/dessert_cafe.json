@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "dessert_cafe",
+  "source": "Moved unchanged from data/products/smoothie.json (Aum 2026-12-06, AUM2-CHG-161: bingsu does not suit takeaway, so every bingsu moves to the new dessert cafe). Recipes come from the CHG-062 Product Register and AUM2_45_Menus.xlsx as before.",
+  "products": [
+    {
+      "productId": "mango_bingsu",
+      "displayNameTh": "บิงซูมะม่วง",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "mango",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "strawberry_bingsu",
+      "displayNameTh": "บิงซูสตรอว์เบอร์รี",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "strawberry",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "watermelon_bingsu",
+      "displayNameTh": "บิงซูแตงโม",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "watermelon",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "bua_loy_salted_egg_bingsu",
+      "displayNameTh": "บิงซูบัวลอยไข่เค็ม",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "ice",
+          "quantity": 245,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 80,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "glutinous_rice_flour",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pumpkin",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 15,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "salted_egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 14,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "black_sticky_rice_bingsu",
+      "displayNameTh": "บิงซูข้าวเหนียวดำมะพร้าวอ่อน",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "ice",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 80,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 32,
+          "unit": "g",
+          "restrictOptions": [
+            "sticky_rice_black",
+            "sticky_rice_black_luem_phua"
+          ],
+          "restrictionReason": "บิงซูข้าวเหนียวดำใช้เฉพาะข้าวเหนียวดำ"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 95,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "lod_chong_bingsu",
+      "displayNameTh": "บิงซูลอดช่องน้ำกะทิ",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "ice",
+          "quantity": 260,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 75,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "lod_chong",
+          "quantity": 85,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 75,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pandan_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "candied_banana_bingsu",
+      "displayNameTh": "บิงซูกล้วยเชื่อมกะทิเค็ม",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "ice",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 80,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "banana",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 40,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coconut_ice_cream_toast_bingsu",
+      "displayNameTh": "บิงซูไอศกรีมกะทิขนมปังปิ้ง",
+      "sellUnit": "cup",
+      "equipmentFamily": "shaver",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "ice",
+          "quantity": 215,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 70,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "coconut_ice_cream",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "bread_slice",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetened_condensed_milk",
+          "quantity": 18,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "peanut",
+          "quantity": 9,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true,
+      "requiresEquipmentFamilies": [
+        "toaster"
+      ]
+    }
+  ]
+}

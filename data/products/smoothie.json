@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "smoothie",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "banana_smoothie",
+      "displayNameTh": "กล้วยปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "banana",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 50,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "mango_smoothie",
+      "displayNameTh": "มะม่วงปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "mango",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "watermelon_smoothie",
+      "displayNameTh": "แตงโมปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "watermelon",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "pineapple_smoothie",
+      "displayNameTh": "สับปะรดปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "strawberry_smoothie",
+      "displayNameTh": "สตรอว์เบอร์รีปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "strawberry",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 50,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "orange_smoothie",
+      "displayNameTh": "ส้มปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "orange",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "dragonfruit_smoothie",
+      "displayNameTh": "แก้วมังกรปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "dragonfruit",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "avocado_smoothie",
+      "displayNameTh": "อะโวคาโดปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "avocado",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "milk_base",
+          "quantity": 50,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "coconut_smoothie",
+      "displayNameTh": "มะพร้าวปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "kiwi_smoothie",
+      "displayNameTh": "กีวีปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "kiwi",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "orange_cold_press_juice",
+      "displayNameTh": "น้ำส้มสกัดเย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "orange",
+          "quantity": 300,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "pineapple_cold_press_juice",
+      "displayNameTh": "น้ำสับปะรดสกัดเย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 300,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "watermelon_cold_press_juice",
+      "displayNameTh": "น้ำแตงโมสกัดเย็น",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "watermelon",
+          "quantity": 300,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "pineapple_coconut_smoothie",
+      "displayNameTh": "สับปะรดมะพร้าวปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "mango_yogurt_smoothie",
+      "displayNameTh": "มะม่วงโยเกิร์ตปั่น",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "mango",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yogurt",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "mango_sticky_rice_smoothie",
+      "displayNameTh": "สมูทตี้มะม่วงข้าวเหนียวกะทิ",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "mango",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 65,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 140,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "banana_coconut_smoothie",
+      "displayNameTh": "สมูทตี้กล้วยบวชชี",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "banana",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 85,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pandan_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 135,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "pineapple_basil_smoothie",
+      "displayNameTh": "สมูทตี้สับปะรดโหระพา",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 175,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "thai_basil",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 155,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "jackfruit_pandan_smoothie",
+      "displayNameTh": "สมูทตี้ขนุนกะทิใบเตย",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jackfruit",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 78,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "pandan_leaf",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 145,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "passion_coconut_smoothie",
+      "displayNameTh": "สมูทตี้เสาวรสมะพร้าวอ่อน",
+      "sellUnit": "cup",
+      "equipmentFamily": "blender",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "passion_fruit_pulp",
+          "quantity": 55,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sweetener_base",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "ice",
+          "quantity": 145,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "guava_chili_salt_cold_press_juice",
+      "displayNameTh": "ฝรั่งพริกเกลือมะนาว",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "guava",
+          "quantity": 355,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 0.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "pineapple_ginger_cold_press_juice",
+      "displayNameTh": "สับปะรดขิงมะกรูด",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 345,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ginger",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "makrut_lime_fruit",
+          "quantity": 18,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "watermelon_lime_mint_cold_press_juice",
+      "displayNameTh": "แตงโมมะนาวใบสะระแหน่",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "watermelon",
+          "quantity": 325,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "tangerine_passion_cold_press_juice",
+      "displayNameTh": "ส้มเขียวหวานเสาวรสตะไคร้",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "orange",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "passion_fruit_pulp",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 7,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    },
+    {
+      "productId": "green_mango_pineapple_cold_press_juice",
+      "displayNameTh": "มะม่วงดิบสับปะรดใบโหระพา",
+      "sellUnit": "cup",
+      "equipmentFamily": "juicer",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "green_mango",
+          "quantity": 115,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pineapple",
+          "quantity": 255,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "thai_basil",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": false,
+      "requiresBag": true,
+      "requiresCup": true
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+/* Location Selection. */
+
+/* ---------- Location Selection ---------- */
+.tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: var(--touch-min);
+  padding: 10px 14px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard);
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+.tile:hover { background: #faf4ec; }
+.tile:active { transform: translateY(var(--depth)); box-shadow: none; }
+.area-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px 16px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard), var(--shadow-soft);
+  animation: pop-in 200ms ease-out;
+}
+.area-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.tier-badge {
+  align-self: flex-start;
+  padding: 2px 14px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: 999px;
+  font-size: var(--type-label);
+  color: #fff;
+  text-shadow: 0 2px 0 rgba(30, 42, 59, 0.4);
+  box-shadow: 0 3px 0 var(--color-ink);
+}
+.tier-badge--high { background: linear-gradient(180deg, #8b7bff, #5b47e0); }
+.tier-badge--medium { background: linear-gradient(180deg, var(--color-primary-light), var(--color-primary)); }
+.tier-badge--low { background: linear-gradient(180deg, #4fd0c0, var(--color-teal)); }
+.stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin: 0; }
+.stat { display: flex; flex-direction: column; gap: 0; margin: 0; }
+.stat dt, .stat dd { margin: 0; }
+.stat .text-number { font-size: var(--type-body); color: var(--color-ink); }
+/* No province matches the search: a readable cream card where the list would be, not light text on the photo (Aum 2026-12-02). */
+.loc-not-found { margin: 0; padding: 12px 14px; border: var(--outline) solid var(--color-ink); border-radius: var(--radius); background: var(--color-paper); box-shadow: var(--shadow-hard); color: var(--color-ink); font-size: var(--type-body); font-weight: 700; text-align: center; }
+.province-scroll .tile { flex: 0 0 auto; flex-direction: row; justify-content: space-between; align-items: center; }
+
+/* Customer mix (AUM2-CHG-116): the ภาพรวม tab's Segment box with a small picture before each name, in this
+   screen's cream and brown theme instead of the Marketing blue (Aum 2026-12-01). */
+.mo-segs.loc-mix {
+  flex: 0 0 auto;
+  color: var(--color-ink);
+  text-align: left;
+  background: var(--color-paper);
+  border-radius: var(--radius);
+  /* the outline is drawn inside so the names keep the same width as in the ภาพรวม tab */
+  outline: var(--outline) solid var(--color-ink);
+  outline-offset: calc(var(--outline) * -1);
+  box-shadow: var(--shadow-hard), var(--shadow-soft);
+}
+.loc-mix .mo-segs__title { background: var(--color-fog); border-bottom-color: rgba(44, 33, 24, 0.28); }
+.loc-mix .mo-seg--row b { color: #b0601f; }
+
+/* Category and tier pictures in front of the name (AUM2-CHG-116). */
+.loc-name { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.loc-name__icon { object-fit: contain; flex: 0 0 auto; }
+/* Aum (2026-12-01 16:10): the tier picture sits at the tier card's top left corner on a light card of its own. */
+.loc-tier-tile { flex: 0 0 auto; display: grid; place-items: center; width: 84px; height: 84px; padding: 6px; border-radius: 14px; background: #fffaf3; outline: 2px solid rgba(44, 33, 24, 0.22); outline-offset: -2px; }
+.loc-tier-tile__pic { width: 100%; height: 100%; object-fit: contain; }
+.loc-name:has(> .loc-tier-tile) { gap: 12px; }
+/* Beside the picture only the coloured tier badge: the plain tier name repeated it (Aum, 16:16). */
+/* Category cards from Aum's sample (2026-12-01 15:51), measured on the sample card (318 px wide) and kept in the
+   same proportions with cqw (1cqw = 1% of the card's width): the picture strip sits on top of the card and covers
+   its top edge; the strip's ends reach the card's left and right edges and its white sticker edge sticks out a
+   little past them (5.5 px of 318 on each side); under it, the pill with the name, then the description. */
+.scroll-frame:has(> .loc-category) { gap: 14px; padding-left: 8px; padding-right: 8px; }
+.loc-category { container-type: inline-size; position: relative; display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; background: none; font-family: inherit; color: inherit; text-align: left; cursor: pointer; }
+.loc-category__pic { position: relative; z-index: 1; display: block; width: 103.46cqw; height: auto; margin: 0 -1.73cqw; pointer-events: none; }
+.loc-category__card { position: relative; display: block; margin-top: -7cqw; padding: calc(7.94cqw - var(--outline)) 4cqw 8cqw calc(4.4cqw - var(--outline)); border: var(--outline) solid var(--color-ink); border-radius: 6.3cqw; background: var(--color-paper); box-shadow: var(--shadow-hard); color: var(--color-ink); transition: transform 80ms ease, box-shadow 80ms ease, background 120ms ease; }
+.loc-category:hover .loc-category__card { background: #faf4ec; }
+.loc-category:active .loc-category__card { transform: translateY(var(--depth)); box-shadow: 0 0 0 var(--color-ink); }
+.loc-category__head { display: flex; align-items: center; justify-content: center; height: 11cqw; margin: 0 -0.31cqw 1.2cqw; border-radius: 999px; background: #fff; outline: var(--outline) solid var(--color-ink); outline-offset: calc(var(--outline) * -1); }
+.loc-category__head > .text-heading { font-size: 9cqw; white-space: nowrap; color: var(--color-ink); }
+.loc-category__desc { display: block; font-size: 6.4cqw; line-height: 1.12; color: var(--color-ink); }
+.loc-category__count { position: absolute; right: 4cqw; bottom: 1.6cqw; color: var(--color-ink-soft); }
+
+/* ---------- Shop size and takeaway / dine-in tag (AUM2-CHG-152) ---------- */
+.biz-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.biz-card__tags { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.service-tag, .size-tag, .dlc-tag {
+  flex: 0 0 auto;
+  padding: 1px 10px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  font-size: var(--type-label);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.service-tag, .dlc-tag { color: #fff; text-shadow: 0 1px 0 rgba(30, 42, 59, 0.4); }
+.service-tag--takeaway { background: #e8833a; }
+.service-tag--dine_in { background: var(--color-teal); }
+.dlc-tag { background: #7c4dff; font-weight: 700; }
+.choice-card--locked { opacity: 0.78; cursor: not-allowed; }
+.dlc-card-note { color: #5b3cc4; font-weight: 700; }
+.size-tag { align-self: flex-start; background: var(--color-mist); color: var(--color-ink); }
+.loc-tier-col { align-self: flex-start; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.size-pick { display: flex; gap: 8px; }
+.size-pick__btn {
+  flex: 1 1 0;
+  min-height: var(--touch-min);
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: 0 3px 0 var(--color-ink);
+  font-family: inherit;
+  font-size: var(--type-label);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+.size-pick__btn--on { background: var(--color-primary); color: #fff; }
+
+/* ---------- Shop Takeover & Brand Inheritance (AUM2-CHG-186) ---------- */
+.loc-tier-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.takeover-badge {
+  align-self: flex-start;
+  padding: 1px 10px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffbe4f, #eb8a1d);
+  color: #fff;
+  font-size: var(--type-label);
+  font-weight: 700;
+  line-height: 1.3;
+  text-shadow: 0 1px 0 rgba(30, 42, 59, 0.45);
+  white-space: nowrap;
+}
+.area-card__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.btn-takeover {
+  background: linear-gradient(180deg, #2cc17a, #178a53);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(16, 46, 30, 0.45);
+}
+.btn-takeover:hover:not(:disabled) { filter: brightness(1.06); }
+.btn-muted {
+  background: linear-gradient(180deg, #64748b, #475569);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(15, 23, 42, 0.4);
+}
+.btn-muted:hover:not(:disabled) { filter: brightness(1.06); }
+
+.takeover-backdrop {
+  padding-bottom: calc(16px + var(--safe-bottom) + var(--depth));
+}
+.takeover-modal {
+  gap: 10px;
+}
+.takeover-modal__head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.takeover-modal__tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.takeover-tier {
+  padding: 2px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  font-size: var(--type-label);
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(30, 42, 59, 0.4);
+}
+.takeover-tier--budget { background: #0f8b8d; }
+.takeover-tier--ready { background: #1e8e5a; }
+.takeover-tier--upgraded { background: #7c4dff; }
+
+.takeover-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 14px;
+  background: #eaf7f0;
+}
+.takeover-summary__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.takeover-summary__row--total {
+  padding-top: 6px;
+  border-top: 1.5px dashed rgba(44, 33, 24, 0.25);
+  font-weight: 700;
+}
+.takeover-summary__saved {
+  font-size: var(--type-label);
+  font-weight: 700;
+  color: #157347;
+}
+.takeover-items-label {
+  font-size: var(--type-label);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.takeover-list {
+  gap: 8px;
+  padding-right: 2px;
+  padding-bottom: 4px;
+}
+.takeover-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 9px 11px;
+  border: 2px solid rgba(44, 33, 24, 0.28);
+  border-radius: 12px;
+  background: #fff;
+}
+.takeover-item__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.takeover-item__name {
+  font-size: var(--type-body);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.takeover-item__price {
+  font-size: var(--type-label);
+  color: #157347;
+  white-space: nowrap;
+}
+.takeover-item__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: calc(var(--type-label) * 0.92);
+  color: var(--color-ink-soft);
+}
+
+.shop-name-tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.takeover-chip {
+  padding: 2px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: #1e8e5a;
+  color: #fff;
+  font-size: var(--type-label);
+  font-weight: 700;
+}
+
+.brand-card__title {
+  font-size: var(--type-body);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.brand-source-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.brand-source-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.brand-source-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--color-ink);
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.brand-source-btn--on {
+  background: #e5f1ff;
+  border-color: var(--color-primary-dark);
+  box-shadow: 0 2px 0 var(--color-primary-dark);
+}
+.brand-source-btn__name {
+  font-size: var(--type-body);
+  font-weight: 700;
+}
+.brand-source-btn__sales {
+  font-size: var(--type-label);
+  color: var(--color-ink-soft);
+  white-space: nowrap;
+}
+.brand-source-single {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid rgba(44, 33, 24, 0.25);
+  border-radius: 12px;
+  background: #fff;
+  font-size: var(--type-label);
+}
+.brand-source-single strong {
+  font-size: var(--type-body);
+  color: var(--color-ink);
+}
+.brand-bonus-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 12px;
+  background: #fff7e6;
+}
+.brand-bonus-box__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.brand-bonus-box__val {
+  font-size: var(--type-body);
+  color: #b85d00;
+  white-space: nowrap;
+}
+.brand-bonus-box__note {
+  margin: 2px 0 0;
+  font-size: calc(var(--type-label) * 0.94);
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+.brand-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #eef4ff;
+  border: 1.5px solid rgba(44, 33, 24, 0.2);
+}
+
+/* ---------- Branch Menu & Price Copy (AUM2-CHG-190) ---------- */
+.brand-card .segmented__btn--on,
+.menu-copy-card .segmented__btn--on {
+  padding-left: 30px;
+  padding-right: 8px;
+}
+.menu-copy-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border: 2px solid var(--color-ink);
+  border-radius: 12px;
+  background: #eaf7f0;
+}
+.menu-copy-box__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.menu-copy-box__val {
+  font-size: var(--type-body);
+  color: #157347;
+  white-space: nowrap;
+}
+.menu-copy-box__note {
+  margin: 3px 0 0;
+  padding-top: 5px;
+  border-top: 1.5px dashed rgba(44, 33, 24, 0.2);
+  font-size: calc(var(--type-label) * 0.94);
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+
+/* ---------- Location Area Customer Insight Card (AUM2-CHG-198) ---------- */
+.loc-mix .mo-seg-tap {
+  background: #fffdf8;
+  border-color: rgba(44, 33, 24, 0.22);
+}
+.loc-mix .mo-seg-tap b { color: #b0601f; }
+.loc-insight {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard), var(--shadow-soft);
+  overflow: hidden;
+  color: var(--color-ink);
+}
+.loc-insight__head {
+  padding: 6px 10px;
+  background: #d8efe2;
+  border-bottom: 2px dashed rgba(44, 33, 24, 0.24);
+  font-size: calc(var(--type-label) * 0.8);
+  font-weight: 700;
+  color: #165933;
+}
+.loc-insight__targets {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 10px 6px;
+}
+.loc-insight__sub {
+  font-size: calc(var(--type-label) * 0.72);
+  font-weight: 700;
+  color: #5b4c3d;
+}
+.loc-insight__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.loc-target-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px 4px 5px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 0 var(--color-ink);
+  font-family: inherit;
+  font-size: calc(var(--type-label) * 0.72);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+.loc-target-chip:active { transform: translateY(2px); box-shadow: none; }
+.loc-target-chip__icon { width: 18px; height: 18px; object-fit: contain; }
+.loc-target-chip span { font-weight: 700; }
+.loc-target-chip b { color: #197841; font-variant-numeric: tabular-nums; }
+.loc-insight__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px 10px 10px;
+}
+.loc-insight__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: #fff8ec;
+  border: 1.5px solid rgba(44, 33, 24, 0.16);
+  font-size: calc(var(--type-label) * 0.72);
+  line-height: 1.25;
+}
+.loc-insight__stat--wide { grid-column: 1 / -1; background: #eef6ff; }
+.loc-insight__stat span { color: #5b4c3d; font-weight: 600; }
+.loc-insight__stat b { color: var(--color-ink); font-size: calc(var(--type-label) * 0.78); }
+

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "boxed_meal",
+  "order": 2,
+  "text": {
+    "name": "ร้านข้าวกล่อง",
+    "cardBody": "อาหารจานเดียวบรรจุกล่อง",
+    "sellUnit": "ที่",
+    "noEquipment": "ติดตั้งเตาผัดที่ใช้งานได้อย่างน้อย 1 เครื่องก่อน"
+  },
+  "serviceStyle": "takeaway",
+  "productionFamilies": ["stove"],
+  "shop": {
+    "counterExtraFamilies": []
+  },
+  "service": {
+    "fixedMin": 0.5,
+    "controllableMin": 1.0
+  },
+  "market": {
+    "source": "file 06 §17 control column (ข้าวกล่อง), Integer Basket, Product Preference; file 06 §10 weather",
+    "purchasePropensityPct": {
+      "school_student": 14,
+      "white_collar": 26,
+      "blue_collar": 24,
+      "lower_income_family": 21,
+      "middle_income_family": 22,
+      "food_enthusiast": 15,
+      "health_conscious": 14,
+      "tourist": 12,
+      "homemaker": 21,
+      "university_student": 20,
+      "wealthy_family": 10,
+      "senior_citizen": 16
+    },
+    "basketPct": {
+      "school_student": [[1, 98], [2, 2]],
+      "white_collar": [[1, 93], [2, 7]],
+      "blue_collar": [[1, 88], [2, 12]],
+      "lower_income_family": [[2, 60], [3, 30], [4, 10]],
+      "middle_income_family": [[2, 60], [3, 30], [4, 10]],
+      "food_enthusiast": [[1, 90], [2, 10]],
+      "health_conscious": [[1, 95], [2, 5]],
+      "tourist": [[1, 92], [2, 8]],
+      "homemaker": [[1, 60], [2, 32], [3, 8]],
+      "university_student": [[1, 94], [2, 6]],
+      "wealthy_family": [[2, 60], [3, 30], [4, 10]],
+      "senior_citizen": [[1, 94], [2, 6]]
+    },
+    "weatherDeltaHundredths": {
+      "sunny": 0,
+      "normal": 0,
+      "drizzle": -3,
+      "thunderstorm": -15,
+      "heavy_rain": -10,
+      "storm": -40,
+      "typhoon": -50,
+      "hail": -45,
+      "hot": -5,
+      "cold": 5,
+      "fog": -4,
+      "dust": -8,
+      "smog": -15
+    },
+    "productPreference": {
+      "basil_pork_rice": [10, 14, 14, 12, 12, 14, 10, 14, 12, 14, 12, 10],
+      "garlic_pork_rice": [10, 10, 14, 12, 12, 12, 10, 10, 12, 10, 10, 12],
+      "basil_chicken_rice": [12, 12, 10, 10, 12, 12, 12, 12, 10, 12, 12, 10],
+      "garlic_chicken_rice": [10, 12, 10, 10, 14, 10, 14, 10, 10, 10, 14, 14],
+      "pork_omelet_rice": [14, 10, 12, 14, 10, 10, 10, 10, 14, 12, 10, 14],
+      "egg_fried_rice": [14, 12, 14, 14, 12, 10, 12, 10, 14, 14, 10, 14],
+      "black_pepper_chicken_rice": [10, 14, 14, 12, 12, 12, 12, 12, 12, 12, 12, 10],
+      "shrimp_fried_rice": [10, 12, 10, 10, 14, 14, 12, 14, 12, 12, 14, 12],
+      "turmeric_chicken_rice": [12, 14, 14, 12, 14, 14, 14, 14, 14, 12, 12, 12],
+      "palo_pork_egg_rice": [14, 14, 14, 12, 14, 14, 8, 12, 14, 14, 12, 12],
+      "fried_mackerel_tamarind_rice": [10, 12, 12, 14, 14, 14, 10, 12, 14, 12, 12, 14],
+      "salt_chili_chicken_rice": [12, 14, 14, 14, 14, 12, 10, 12, 12, 14, 10, 10],
+      "southern_curry_pork_rice": [8, 14, 14, 12, 12, 14, 8, 12, 12, 14, 10, 8]
+    }
+  }
+}

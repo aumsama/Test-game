@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "made_to_order",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "made_to_order_basil_minced_pork_rice",
+      "displayNameTh": "กะเพราหมูสับราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 85,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "holy_basil",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 12,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_basil_beef_rice",
+      "displayNameTh": "กะเพราเนื้อราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "beef_meat",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "holy_basil",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 12,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_pork_red_curry_rice",
+      "displayNameTh": "หมูผัดพริกแกงถั่วฝักยาวราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 75,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "red_curry_paste",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_cashew_chicken_rice",
+      "displayNameTh": "ไก่ผัดเม็ดมะม่วงหิมพานต์ราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 75,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "cashew_nut",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "onion",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_ginger_chicken_rice",
+      "displayNameTh": "ไก่ผัดขิงราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 85,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "ginger",
+          "quantity": 23,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "wood_ear_mushroom",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "onion",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 12,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_pork_pad_see_ew",
+      "displayNameTh": "ผัดซีอิ๊วหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "wide_rice_noodle",
+          "quantity": 145,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 55,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "chinese_kale",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 9,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dark_soy_sauce",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_pork_rad_na",
+      "displayNameTh": "ราดหน้าหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "wide_rice_noodle",
+          "quantity": 145,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 60,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "chinese_kale",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_soybean_paste",
+          "quantity": 16,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "tapioca_starch",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dark_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 160,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_dry_chicken_suki",
+      "displayNameTh": "สุกี้แห้งไก่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "glass_noodle",
+          "quantity": 37,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 55,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "napa_cabbage",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "water_spinach",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "suki_sauce",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_crispy_pork_kale_rice",
+      "displayNameTh": "คะน้าหมูกรอบราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "crispy_pork",
+          "quantity": 52,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chinese_kale",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 17,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 17,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_salt_chili_shrimp_rice",
+      "displayNameTh": "กุ้งผัดพริกเกลือราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shrimp",
+          "quantity": 92,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 13,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_salid_chili_jam_fried_rice",
+      "displayNameTh": "ข้าวผัดน้ำพริกเผาปลาสลิด",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 165,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "salid_fish",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili_jam",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 25,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_crispy_pork_basil_omelet_rice",
+      "displayNameTh": "ไข่ข้นกะเพราหมูกรอบราดข้าว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "crispy_pork",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 120,
+          "unit": "g",
+          "displayQuantity": 2,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "holy_basil",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "oyster_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 16,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_ginger_chili_chicken_noodle",
+      "displayNameTh": "เส้นใหญ่คั่วไก่ซอสพริกขิง",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "wide_rice_noodle",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 90,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "red_curry_paste",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_turmeric_chicken_pad_see_ew",
+      "displayNameTh": "ผัดซีอิ๊วไก่ย่างขมิ้น",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "wide_rice_noodle",
+          "quantity": 165,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_thigh",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "chinese_kale",
+          "quantity": 55,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "turmeric_root",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dark_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "oyster_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 9,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "made_to_order_tom_yum_shrimp_noodle",
+      "displayNameTh": "บะหมี่ผัดต้มยำแห้งกุ้งย่าง",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "dry_wheat_noodle",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shrimp",
+          "quantity": 142,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili_jam",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "galangal",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 7,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    }
+  ]
+}

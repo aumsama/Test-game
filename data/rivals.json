@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-209 (Sub-Brands, National Rival Chains across 77 Provinces / ~7,000 Market Areas, M&A with share-weighted Board voting & Managed Units).",
+  "totalChainsRange": [25, 35],
+  "tiers": {
+    "provincial": {
+      "chainCountRange": [15, 20],
+      "branchCountRange": [5, 30],
+      "provinceCountRange": [1, 2],
+      "regionCountRange": [1, 1],
+      "reputationRange": [200, 380],
+      "dailyRevenuePerBranchRange": [2800, 5200],
+      "netMarginPctRange": [8, 14],
+      "assetPerBranchThb": 120000,
+      "peMultiple": 3.5
+    },
+    "regional": {
+      "chainCountRange": [6, 8],
+      "branchCountRange": [30, 150],
+      "provinceCountRange": [4, 14],
+      "regionCountRange": [1, 2],
+      "reputationRange": [260, 420],
+      "dailyRevenuePerBranchRange": [3800, 6800],
+      "netMarginPctRange": [10, 16],
+      "assetPerBranchThb": 180000,
+      "peMultiple": 4.5
+    },
+    "national": {
+      "chainCountRange": [3, 4],
+      "branchCountRange": [150, 600],
+      "provinceCountRange": [24, 55],
+      "regionCountRange": [4, 6],
+      "reputationRange": [300, 460],
+      "dailyRevenuePerBranchRange": [4800, 8200],
+      "netMarginPctRange": [12, 17],
+      "assetPerBranchThb": 250000,
+      "peMultiple": 5.5
+    },
+    "giant": {
+      "chainCountRange": [1, 2],
+      "branchCountRange": [600, 2200],
+      "provinceCountRange": [60, 77],
+      "regionCountRange": [7, 7],
+      "reputationRange": [340, 480],
+      "dailyRevenuePerBranchRange": [5800, 9500],
+      "netMarginPctRange": [13, 18],
+      "assetPerBranchThb": 320000,
+      "peMultiple": 6.5
+    }
+  },
+  "health": {
+    "initialWeights": {
+      "strong": 25,
+      "stable": 55,
+      "distressed": 20
+    },
+    "reputationBounds": [200, 480],
+    "marginBounds": [4, 20],
+    "rules": {
+      "strong": {
+        "branchChangePctRange": [1, 3],
+        "repDeltaRange": [1, 4],
+        "marginDeltaRange": [0, 0.3],
+        "priceMultiplierRange": [1.5, 2.0]
+      },
+      "stable": {
+        "branchChangePctRange": [-1, 1],
+        "repDeltaRange": [-2, 2],
+        "marginDeltaRange": [-0.2, 0.2],
+        "priceMultiplierRange": [1.1, 1.4]
+      },
+      "distressed": {
+        "branchChangePctRange": [-5, -2],
+        "repDeltaRange": [-5, -1],
+        "marginDeltaRange": [-0.6, -0.1],
+        "priceMultiplierRange": [0.7, 0.9]
+      }
+    },
+    "transitionsPct": {
+      "strongToStable": 8,
+      "stableToStrong": 6,
+      "stableToDistressed": 8,
+      "distressedToStable": 10
+    }
+  },
+  "ma": {
+    "negDiscountPerPointPct": 2,
+    "negDiscountMaxPct": 20,
+    "rebrandCostPerBranchThb": 50000,
+    "integrationDays": 30,
+    "integrationProfitFactor": 0.7,
+    "dissentTrustPenalty": 5,
+    "ipoMinOwnedBranchesMai": 30,
+    "ipoMinOwnedBranchesSet": 100,
+    "competitorPressureDensityPct": 8,
+    "competitorPressureHighDensityPct": 20,
+    "acquiredReliefDelta": -1
+  },
+  "namePools": {
+    "byBusiness": {
+      "pork_skewer": {
+        "prefixes": ["หมูปิ้ง", "ย่างหอม", "ปิ้งทอง", "เตาถ่าน", "ไม้ทอง", "หอมกรุ่น"],
+        "cores": ["สยาม", "เจ้าสัว", "รุ่งเรือง", "บ้านสวน", "นคร", "อรุณ", "มั่งมี", "พรหมลิขิต"]
+      },
+      "boxed_meal": {
+        "prefixes": ["ข้าวกล่อง", "ครัวด่วน", "อิ่มคุ้ม", "กล่องทอง", "ครัวแม่", "กับข้าว"],
+        "cores": ["สยาม", "สบายใจ", "เมืองทอง", "รุ่งอรุณ", "บ้านเรา", "สุขสันต์", "มหาชน", "ไทยแท้"]
+      },
+      "smoothie": {
+        "prefixes": ["ปั่นสด", "ผลไม้เย็น", "สมูทตี้", "ชื่นใจ", "น้ำปั่น", "ฟรุ้ตตี้"],
+        "cores": ["สยาม", "ทรอปิคอล", "บ้านสวน", "สดใส", "ซันชายน์", "เมืองร้อน", "โอเอซิส", "การ์เด้น"]
+      },
+      "coffee": {
+        "prefixes": ["กาแฟ", "โรงคั่ว", "คาเฟ่", "คอฟฟี่", "เมล็ดทอง", "บาริสต้า"],
+        "cores": ["สยาม", "ดอยหลวง", "อาราบิก้า", "บ้านไม้", "อรุณรุ่ง", "นภา", "คราฟต์", "รีเสิร์ฟ"]
+      },
+      "isan_food": {
+        "prefixes": ["แซ่บ", "ตำนัว", "ครัวอีสาน", "ลาบยโส", "อีสานแท้", "ครกทอง"],
+        "cores": ["สยาม", "บ้านนา", "โคราช", "อุบล", "ขอนแก่น", "โขงเจียม", "เมืองพล", "นัวเวอร์"]
+      },
+      "northern_food": {
+        "prefixes": ["เฮือน", "ครัวเหนือ", "ขันโตก", "ลำแต๊", "ล้านนา", "ข้าวซอย"],
+        "cores": ["เชียงใหม่", "ดอยสุเทพ", "แม่ปิง", "เวียงพิงค์", "คำแก้ว", "เจ้าหลวง", "น่านฟ้า", "ลำปาง"]
+      },
+      "made_to_order": {
+        "prefixes": ["ตามสั่ง", "กะเพรา", "ครัวไฟแรง", "ผัดร้อน", "จานด่วน", "กระทะเหล็ก"],
+        "cores": ["สยาม", "เยาวราช", "บางกอก", "เจ๊ใหญ่", "เฮียตี๋", "เมืองไทย", "ทองหล่อ", "สีลม"]
+      },
+      "dessert_cafe": {
+        "prefixes": ["หวานละมุน", "บิงซู", "ขนมหวาน", "คาเฟ่ขนม", "ปังเย็น", "ละลายใจ"],
+        "cores": ["สยาม", "โตเกียว", "สโนว์", "น้ำตาลสด", "บ้านขนม", "ชูก้าร์", "เมฆขาว", "มิลค์กี้"]
+      }
+    },
+    "tierSuffixes": {
+      "provincial": ["เจ้าถิ่น", "สูตรเด็ด", "ต้นตำรับ", "ดั้งเดิม"],
+      "regional": ["เอ็กซ์เพรส", "พรีเมียม", "สเตชั่น", "เฮาส์"],
+      "national": ["ไทยแลนด์", "กรุ๊ป", "เนชั่น", "สยาม"],
+      "giant": ["มหาชน", "โฮลดิ้งส์", "คอร์ป", "แกรนด์"]
+    }
+  }
+}
