@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "source": "Per-business tables (propensity, basket, weather, preference) live in data/businesses/*.json (AUM2-CHG-156). file 06 §10 (weather), §17 (Bangkok trial profile, shared nationwide by §18) and file 02 §B (D01)",
+  "bangkok": { "provinceId": "TH-10", "dailyTraffic": 8900000 },
+  "segmentCompositionPct": {
+    "education": [23, 10, 8, 8, 9, 6, 5, 4, 5, 15, 2, 5],
+    "commercial": [8, 30, 12, 8, 9, 6, 5, 4, 5, 6, 2, 5],
+    "community": [8, 10, 12, 14, 15, 6, 5, 4, 9, 6, 2, 9],
+    "industrial": [8, 10, 32, 8, 9, 6, 5, 4, 5, 6, 2, 5],
+    "tourism": [8, 10, 8, 8, 9, 12, 5, 22, 5, 6, 2, 5]
+  },
+  "segmentHourlyWeights": {
+    "school_student": [1, 1, 1, 1, 1, 3, 6, 19, 16, 8, 8, 10, 12, 11, 9, 16, 20, 19, 13, 10, 8, 6, 4, 2],
+    "white_collar": [1, 1, 1, 1, 1, 3, 6, 15, 22, 12, 8, 10, 20, 15, 9, 9, 10, 22, 21, 10, 8, 6, 4, 2],
+    "blue_collar": [1, 1, 1, 1, 1, 3, 14, 18, 16, 8, 8, 10, 20, 11, 9, 9, 17, 17, 13, 10, 8, 6, 4, 2],
+    "lower_income_family": [1, 1, 1, 1, 1, 3, 6, 10, 14, 12, 8, 10, 12, 11, 9, 9, 10, 19, 23, 18, 8, 6, 4, 2],
+    "middle_income_family": [1, 1, 1, 1, 1, 3, 6, 10, 10, 8, 12, 10, 18, 11, 9, 9, 10, 19, 23, 19, 8, 6, 4, 2],
+    "food_enthusiast": [1, 1, 1, 1, 1, 3, 6, 10, 10, 8, 8, 18, 22, 11, 9, 9, 10, 17, 23, 22, 8, 6, 4, 2],
+    "health_conscious": [1, 1, 1, 1, 1, 3, 11, 17, 15, 8, 8, 10, 12, 11, 9, 9, 10, 16, 18, 10, 8, 6, 4, 2],
+    "tourist": [1, 1, 1, 1, 1, 3, 6, 10, 10, 8, 15, 18, 20, 19, 17, 17, 10, 12, 21, 18, 8, 6, 4, 2],
+    "homemaker": [1, 1, 1, 1, 1, 3, 6, 10, 16, 15, 15, 15, 12, 11, 9, 9, 14, 17, 13, 10, 8, 6, 4, 2],
+    "university_student": [1, 1, 1, 1, 1, 3, 6, 10, 10, 13, 13, 10, 18, 11, 9, 9, 18, 21, 20, 10, 8, 6, 4, 2],
+    "wealthy_family": [1, 1, 1, 1, 1, 3, 6, 10, 10, 8, 8, 17, 18, 11, 9, 9, 10, 12, 22, 19, 8, 6, 4, 2],
+    "senior_citizen": [1, 1, 1, 1, 1, 3, 6, 16, 19, 16, 17, 15, 12, 11, 9, 9, 13, 12, 13, 10, 8, 6, 4, 2]
+  },
+  "priceElasticityE": {
+    "school_student": 18,
+    "white_collar": 12,
+    "blue_collar": 16,
+    "lower_income_family": 20,
+    "middle_income_family": 14,
+    "food_enthusiast": 8,
+    "health_conscious": 8,
+    "tourist": 10,
+    "homemaker": 14,
+    "university_student": 16,
+    "wealthy_family": 6,
+    "senior_citizen": 12
+  },
+  "premiumCeiling": {
+    "source": "Aum 2026-12-06 18:21 BKK (AUM2-CHG-160): each Segment pays up to a multiple of the menu's plain price (the reference price with the cheapest option in every slot, same FOOD and equipment bonus); above it fewer customers buy, by the step table (over the ceiling by up to N% -> buyers per 100), never 0; +3 buyers per 100 on every step added 2026-12-06 19:17 BKK",
+    "ceilingMultiplierPct": {
+      "school_student": 130,
+      "white_collar": 200,
+      "blue_collar": 150,
+      "lower_income_family": 130,
+      "middle_income_family": 200,
+      "food_enthusiast": 500,
+      "health_conscious": 300,
+      "tourist": 300,
+      "homemaker": 180,
+      "university_student": 150,
+      "wealthy_family": 600,
+      "senior_citizen": 180
+    },
+    "steps": [[10, 96], [20, 84], [30, 75], [40, 67], [50, 60], [60, 55], [70, 50], [80, 46], [90, 43], [100, 40], [120, 36], [140, 32], [160, 28], [180, 26], [200, 23], [250, 20], [300, 17], [350, 14], [400, 13], [500, 11], [600, 9], [700, 8], [800, 7], [900, 6], [1000, 6]],
+    "beyondBuyersPer100": 6
+  },
+  "defaultProductPreference": 10,
+  "neutralAttractionA": 10000,
+  "shareCapWithCompetitors": { "num": 4, "den": 5 },
+  "shareCapWithoutCompetitors": { "num": 17, "den": 20 },
+  "dineIn": {
+    "source": "Aum 2026-12-05 23:49, aum2-shop-size/shop-size-systems-proposal-v1.md section 4 (AUM2-CHG-156): dine-in customers are split from the same customers per hour, seats serve 2 people an hour, a dine-in order takes 1.5x service time, a seated customer waits 1 more hour, 10% service charge on dine-in only; delivery and social media customers take away",
+    "periods": [
+      { "id": "morning", "fromHour": 5, "toHour": 10 },
+      { "id": "noon", "fromHour": 11, "toHour": 13 },
+      { "id": "afternoon", "fromHour": 14, "toHour": 16 },
+      { "id": "evening", "fromHour": 17, "toHour": 20 },
+      { "id": "late", "fromHour": 21, "toHour": 4 }
+    ],
+    "sharePctBySegment": {
+      "school_student": [5, 30, 15, 15, 10],
+      "white_collar": [10, 70, 15, 40, 30],
+      "blue_collar": [20, 70, 20, 40, 30],
+      "lower_income_family": [15, 40, 20, 35, 20],
+      "middle_income_family": [30, 70, 40, 65, 40],
+      "food_enthusiast": [50, 80, 60, 80, 70],
+      "health_conscious": [10, 40, 15, 25, 15],
+      "tourist": [60, 85, 60, 85, 70],
+      "homemaker": [10, 30, 15, 10, 10],
+      "university_student": [20, 60, 40, 50, 50],
+      "wealthy_family": [50, 85, 60, 85, 60],
+      "senior_citizen": [40, 50, 40, 30, 20]
+    },
+    "seatTurnsPerHour": 2,
+    "serviceTimeMultiplier": 1.5,
+    "waitHours": 1,
+    "serviceChargePct": 10,
+    "takeawayConvertPct": 30
+  },
+  "areaProfile": {
+    "education": { "weatherExposureHundredths": 35, "baseElectricityPerOpenHour": 0.3, "baseWaterPerOpenHour": 0.2 },
+    "commercial": { "weatherExposureHundredths": 25, "baseElectricityPerOpenHour": 0.4, "baseWaterPerOpenHour": 0.2 },
+    "community": { "weatherExposureHundredths": 60, "baseElectricityPerOpenHour": 0.2, "baseWaterPerOpenHour": 0.15 },
+    "industrial": { "weatherExposureHundredths": 50, "baseElectricityPerOpenHour": 0.35, "baseWaterPerOpenHour": 0.25 },
+    "tourism": { "weatherExposureHundredths": 65, "baseElectricityPerOpenHour": 0.35, "baseWaterPerOpenHour": 0.25 }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "source": "Aum 2026-12-06: one sticky rice add-on for every business that sells it (was Isan 75 g / Northern 90 g); 75 g per portion; options are the shared sticky rice set; price by stars as before (AUM2_45_Menus.xlsx).",
+  "addOns": [
+    {
+      "addOnId": "sticky_rice_add_on",
+      "nameTh": "ข้าวเหนียว",
+      "unitTh": "ที่",
+      "parentIngredientId": "sticky_rice",
+      "gramsPerUnit": 75,
+      "priceThbByStars": {
+        "1": 10,
+        "2": 15,
+        "3": 20
+      },
+      "minUnitsBySegment": {
+        "homemaker": 4,
+        "lower_income_family": 4,
+        "middle_income_family": 4,
+        "wealthy_family": 4
+      },
+      "defaultMinUnits": 1,
+      "orderChancePctBySegment": {
+        "homemaker": 70,
+        "lower_income_family": 70,
+        "middle_income_family": 70,
+        "wealthy_family": 70,
+        "blue_collar": 70,
+        "white_collar": 60,
+        "university_student": 60,
+        "food_enthusiast": 60,
+        "senior_citizen": 60,
+        "school_student": 50,
+        "health_conscious": 50,
+        "tourist": 50
+      },
+      "defaultOrderChancePct": 60
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/* Company report screen (AUM2-CHG-150): problem branch rows; the green profit row is shared with the 7-day summary. */
+.rep-row { display: flex; align-items: center; gap: 10px; background: #fff; border: 2px solid var(--color-ink); border-radius: 12px; padding: 8px 10px; }
+.rep-row__main { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
+.rep-row__name { font-weight: 700; }
+.rep-row__tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.rep-row__tags .st-tag { margin-top: 0; }
+.rep-row__profit { flex: 0 0 auto; color: #1d7a45; }
+.rep-row__profit--bad { color: #c0392b; }
+.sum-row--good b { color: #1d7a45; }

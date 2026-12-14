@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "boxed_meal",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "basil_pork_rice",
+      "displayNameTh": "ข้าวกะเพราหมูชิ้น",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 100,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "holy_basil",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "garlic_pork_rice",
+      "displayNameTh": "ข้าวหมูกระเทียม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "basil_chicken_rice",
+      "displayNameTh": "ข้าวกะเพราไก่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "holy_basil",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "garlic_chicken_rice",
+      "displayNameTh": "ข้าวไก่กระเทียม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "pork_omelet_rice",
+      "displayNameTh": "ข้าวไข่เจียวหมูสับ",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 50,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 120,
+          "unit": "g",
+          "displayQuantity": 2,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "egg_fried_rice",
+      "displayNameTh": "ข้าวผัดไข่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "black_pepper_chicken_rice",
+      "displayNameTh": "ข้าวไก่ผัดพริกไทยดำ",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 100,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "black_pepper",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "shrimp_fried_rice",
+      "displayNameTh": "ข้าวผัดกุ้ง",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shrimp",
+          "quantity": 83,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "cooking_seasoning",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "turmeric_chicken_rice",
+      "displayNameTh": "ข้าวไก่ย่างขมิ้นน้ำจิ้มมะขาม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_thigh",
+          "quantity": 105,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "turmeric_root",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 3,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "palo_pork_egg_rice",
+      "displayNameTh": "ข้าวหมูอบพะโล้ไข่ยางมะตูม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 95,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "five_spice",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "light_soy_sauce",
+          "quantity": 9,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dark_soy_sauce",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 65,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "fried_mackerel_tamarind_rice",
+      "displayNameTh": "ข้าวปลาทูทอดซอสมะขาม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "thai_mackerel",
+          "quantity": 173,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 14,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 25,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "salt_chili_chicken_rice",
+      "displayNameTh": "ข้าวหน้าไก่คั่วพริกเกลือใบมะกรูด",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 105,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "tapioca_starch",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 9,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 6,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "southern_curry_pork_rice",
+      "displayNameTh": "ข้าวหมูตุ๋นพริกแกงใต้",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 105,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "southern_curry_paste",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 55,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 6,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 4,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    }
+  ]
+}

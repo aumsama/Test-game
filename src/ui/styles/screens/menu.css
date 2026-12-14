@@ -1,0 +1,222 @@
+/* Menu and Recipe Setup. */
+
+/* ---------- Menu and Recipe Setup ---------- */
+.menu-empty { color: var(--color-text-muted); text-align: center; padding: 24px 8px; }
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: #fbf6ee;
+  box-shadow: var(--shadow-hard);
+  color: var(--color-ink);
+}
+.menu-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 8px; border-bottom: 2px solid var(--color-ink); }
+.menu-card__title { font-size: var(--type-body); }
+.menu-card__status {
+  flex: 0 0 auto;
+  padding: 2px 10px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-fog);
+  font-size: calc(var(--type-label) * 0.9);
+  white-space: nowrap;
+}
+.menu-card__status--saved { background: var(--color-teal); color: #fff; }
+.menu-card__save { width: 100%; }
+.menu-foot__note { text-align: center; }
+.menu-pick { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+
+/* ---------- Owner images on menu, market and price screens (2026-11-28) ---------- */
+/* Every image shows whole (contain); a missing file shows the image-code frame. */
+.menu-card__hero { position: relative; aspect-ratio: 512 / 410; max-height: 34cqw; width: 100%; margin: -4px 0 0; }
+.menu-card__hero img, .menu-card__hero .asset-placeholder,
+.menu-pick__img img, .menu-pick__img .asset-placeholder,
+.market-row__img img, .market-row__img .asset-placeholder,
+.detail-hero img, .detail-hero .asset-placeholder,
+.price-thumb img, .price-thumb .asset-placeholder {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: contain;
+}
+.market-row__img .asset-placeholder, .price-thumb .asset-placeholder,
+.menu-pick__img .asset-placeholder { font-size: 9px; padding: 2px; overflow: hidden; word-break: break-all; }
+.menu-pick__card { display: flex; flex-direction: row; align-items: center; gap: 12px; text-align: left; }
+.menu-pick__img { position: relative; flex: 0 0 auto; width: 72px; height: 58px; }
+.menu-card__head--thumb { justify-content: flex-start; }
+.menu-card__head--thumb .menu-card__title { flex: 1; min-width: 0; }
+/* Small frames waiting for an image hide the code; an item with a Thai name shows the name instead (AUM2-CHG-156, cards.css). */
+.market-row__img .asset-placeholder__code,
+.price-thumb .asset-placeholder__code, .menu-pick__img .asset-placeholder__code { display: none; }
+.screen--compact .menu-foot__note, .shell__body--compact .menu-foot__note { font-size: calc(var(--type-label) * 0.85); }
+/* Menu: one slot per recipe part, joined by "+"; tapping a slot opens its allowed options. */
+.screen--compact .menu-card { gap: 8px; padding: 8px; border-radius: 14px; box-shadow: 0 4px 0 #100a07; }
+.menu-card__head--thumb { padding-bottom: 6px; }
+.menu-card__thumb { position: relative; flex: 0 0 auto; width: 54px; height: 43px; }
+.menu-card__thumb img, .menu-card__thumb .asset-placeholder,
+.recipe-slot__box img, .recipe-slot__box .asset-placeholder,
+.slot-option__img img, .slot-option__img .asset-placeholder,
+.cart-line__img img, .cart-line__img .asset-placeholder {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: contain;
+}
+.menu-card__thumb .asset-placeholder__code, .recipe-slot__box .asset-placeholder__code,
+.slot-option__img .asset-placeholder__code, .cart-line__img .asset-placeholder__code { display: none; }
+.screen--compact .menu-card__title { font-size: calc(var(--type-body) * 0.9); }
+.screen--compact .menu-card__status { font-size: calc(var(--type-label) * 0.85); padding: 1px 8px; }
+.recipe-row { display: flex; align-items: flex-start; gap: 1px; }
+.recipe-row__plus { flex: 0 0 auto; width: 11px; margin-top: calc(var(--type-label) * 0.75 + 16px); text-align: center; font-size: 1.15rem; line-height: 1; color: var(--color-ink-soft); }
+.recipe-slot {
+  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 0; border: 0; background: none; color: var(--color-ink); font: inherit; cursor: pointer;
+}
+.recipe-slot__box {
+  position: relative; width: 100%; max-width: 62px; aspect-ratio: 1;
+  display: grid; place-items: center;
+  border: 2px solid var(--color-ink); border-radius: 10px; background: #fff;
+  font-size: 1.5rem; color: var(--color-ink-soft); box-shadow: 0 2px 0 var(--color-ink);
+}
+.recipe-slot__box img { inset: 6%; width: 88%; height: 88%; }
+.recipe-slot__box--empty { border-style: dashed; background: #fbf6ee; box-shadow: none; }
+.recipe-slot:active .recipe-slot__box { transform: translateY(2px); box-shadow: none; }
+.screen--compact .menu-card__save { min-height: 40px; }
+.menu-add {
+  min-height: 42px; border: 2px dashed rgba(251, 246, 238, 0.7); border-radius: 12px; background: transparent;
+  color: #fbf6ee; font: inherit; font-size: calc(var(--type-label) * 0.9); cursor: pointer;
+}
+.slot-pick { gap: 10px; padding: 12px; border-radius: 14px; }
+.slot-pick__title { margin: 0; font-size: calc(var(--type-heading) * 0.78); color: var(--color-ink); }
+.slot-pick__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.slot-option {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px;
+  border: 2px solid var(--color-ink); border-radius: 12px; background: #fff; color: var(--color-ink);
+  font: inherit; cursor: pointer;
+}
+.slot-option__img { position: relative; width: 72px; height: 58px; border-radius: 8px; background: #fff; }
+.slot-option__name { font-size: calc(var(--type-label) * 0.85); line-height: 1.15; text-align: center; }
+.slot-option__price { font-size: calc(var(--type-label) * 0.85); color: var(--color-primary-dark); font-variant-numeric: tabular-nums; }
+.slot-option--on { background: var(--color-primary); color: #fff; box-shadow: 0 3px 0 var(--color-primary-dark); }
+.slot-option--on .slot-option__price { color: #e8f0ff; }
+.screen--compact .menu-card__save { min-height: 38px; padding: 2px 12px; font-size: calc(var(--type-button) * 0.75); box-shadow: 0 3px 0 var(--color-ink); }
+.screen--compact .menu-card__save:disabled { box-shadow: 0 3px 0 var(--color-disabled-ink); }
+.screen--compact .menu-card__save::after { top: 3px; }
+
+/* ---------- Recipe slots v2 (Aum, 2026-11-28): name and amount inside the box ---------- */
+.recipe-row { align-items: stretch; gap: 2px; }
+.recipe-row__plus { align-self: center; margin-top: 0; width: 9px; }
+.recipe-slot { align-items: stretch; }
+.recipe-slot__box {
+  flex: 1; width: 100%; max-width: none; aspect-ratio: auto; min-height: 74px;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  padding: 4px 2px 5px; text-align: center; color: var(--color-ink);
+}
+.recipe-slot__box--empty { justify-content: center; }
+.recipe-slot__img { position: relative; flex: 0 0 auto; width: 100%; height: 38px; }
+.recipe-slot__img img, .recipe-slot__img .asset-placeholder { position: absolute; inset: 0 6%; width: 88%; height: 100%; min-height: 0; object-fit: contain; }
+.recipe-slot__img .asset-placeholder { inset: 2px 22%; width: auto; height: auto; padding: 0; border-radius: 7px; }
+.recipe-slot__img .asset-placeholder__code { display: none; }
+.recipe-slot__name { font-size: calc(var(--type-label) * 0.85); line-height: 1.12; overflow-wrap: anywhere; }
+.recipe-slot__plus { font-size: 1.3rem; line-height: 1; color: var(--color-primary-dark); }
+.recipe-slot__amount { font-size: calc(var(--type-label) * 0.85); line-height: 1.1; color: var(--color-ink-soft); }
+.slot-option__effect { font-size: calc(var(--type-label) * 0.85); color: var(--color-teal-dark); line-height: 1.15; }
+/* Ingredient / box / bag picker (Aum, 2026-11-28, from the approved picture): white card, green edge, green tick at the top-right corner. */
+.slot-pick__grid { padding-top: 8px; row-gap: 12px; }
+.slot-option { box-shadow: 0 3px 0 var(--color-ink); }
+.slot-option--on, .slot-option--on:hover { background: #fff; color: var(--color-ink); border-color: #1a9a52; box-shadow: 0 3px 0 #127a3f; }
+.slot-option--on .slot-option__price { color: var(--color-primary-dark); }
+.slot-option--on .slot-option__effect { color: var(--color-teal-dark); }
+.slot-option--on .slot-option__img { box-shadow: none; }
+.slot-option--on::after {
+  content: '✓'; position: absolute; top: -10px; right: -10px;
+  width: 28px; height: 28px; display: grid; place-items: center;
+  border-radius: 50%; border: 2px solid var(--color-ink); background: #22b35e;
+  color: #fff; font-size: 16px; line-height: 1; -webkit-text-stroke: 0; pointer-events: none;
+  animation: tick-corner 180ms cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+/* ---------- Recipe slot cards v3 (Aum, 2026-11-28): one fixed card size in every menu; picture on top, one text line below; extra slots swipe sideways ---------- */
+.screen--menu:not(.screen--scene) { padding-left: calc(4px + var(--safe-left)); padding-right: calc(4px + var(--safe-right)); }
+.screen--menu .scroll-frame { padding: 4px 4px calc(4px + var(--depth) + var(--kb-inset)); border-width: 2px; border-radius: 12px; gap: 8px; }
+.screen--menu .menu-card { padding: 6px; gap: 6px; }
+.recipe-row {
+  display: flex; align-items: center; gap: 0; overflow-x: auto; overflow-y: hidden;
+  overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; padding-bottom: 3px;
+}
+.recipe-row::-webkit-scrollbar { display: none; }
+.recipe-row__plus { flex: 0 0 10px; width: 10px; align-self: center; margin: 0; }
+.recipe-slot { flex: 0 0 72px; width: 72px; min-width: 0; scroll-snap-align: start; }
+.recipe-slot__box {
+  flex: none; width: 72px; min-height: 0; padding: 0; gap: 0; overflow: hidden;
+  display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start;
+}
+.recipe-slot__box--empty { justify-content: flex-start; }
+.recipe-slot__img {
+  position: relative; flex: 0 0 auto; width: 100%; height: 52px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  border-bottom: 2px solid var(--color-ink); background: #fff;
+}
+.recipe-slot__box--empty .recipe-slot__img { border-bottom-style: dashed; background: #fbf6ee; }
+.recipe-slot__img img { position: absolute; inset: 3px 6%; width: 88%; height: calc(100% - 6px); object-fit: contain; }
+.recipe-slot__img .asset-placeholder { position: absolute; inset: 7px 18px; width: auto; height: auto; min-height: 0; padding: 0; border-radius: 6px; }
+.recipe-slot__name {
+  display: block; height: 22px; padding: 0 4px; line-height: 22px; text-align: center;
+  font-size: calc(var(--type-label) * 0.85); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background: #fbf6ee;
+}
+.recipe-slot__plus { font-size: 1.2rem; line-height: 1; }
+.recipe-slot__amount { font-size: calc(var(--type-label) * 0.85); }
+/* Text strip under each slot picture: soft lavender, a different hue from the cream card, not garish (Aum, 2026-11-28). */
+.recipe-slot__name { background: #e6e1f5; }
+.recipe-slot__box--empty .recipe-slot__name { background: #f0edf9; }
+/* Slot cards round 4 (Aum, 2026-11-28): every name fits on one line; text centred top to bottom in the strip.
+   Sizes are multiples of the strip's font size (--sf), which grows with screen width, so the card keeps the same
+   proportions on every screen. At 390px wide --sf is about 11.9px: card 88px, picture 52px, strip 16px.
+   The Thai font sits low in its line box, so a slightly short line plus bottom padding puts the letters' body in the middle;
+   The bottom padding (0.17 of the font size, at most 2.3px) was measured at 375, 390, 540, 680 and 900px wide; Aum asked
+   twice on 2026-11-28 for the text to sit lower on wide screens, while phone screens keep the approved position. */
+.recipe-row { --sf: calc(var(--type-label) * 0.85); }
+.recipe-slot { flex: 0 0 calc(var(--sf) * 7.4); width: calc(var(--sf) * 7.4); }
+.recipe-slot__box { width: calc(var(--sf) * 7.4); }
+.recipe-slot__img { height: calc(var(--sf) * 4.37); }
+.recipe-slot__name { box-sizing: border-box; font-size: var(--sf); height: calc(var(--sf) * 1.344); line-height: calc(var(--sf) * 1.344 - min(var(--sf) * 0.17, 2.3px)); padding: 0 calc(var(--sf) * 0.25) min(calc(var(--sf) * 0.17), 2.3px); }
+
+/* Branch Topping Activation card (AUM2-CHG-124) */
+.topping-card__note { margin: 0 0 4px; }
+.topping-row { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+.topping-row__img { position: relative; flex: 0 0 auto; width: 44px; height: 44px; }
+.topping-row__img img, .topping-row__img .asset-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.topping-row__img .asset-placeholder__code { display: none; }
+.topping-row__text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topping-row__name { font-size: calc(var(--type-body) * 0.9); font-weight: 700; }
+.topping-row__sub { font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.btn.topping-row__btn { width: auto; min-height: 0; padding: 4px 14px; }
+/* AUM2-CHG-145: after registration a strip says the recipe / price is the company's and how many branches use it. */
+.co-menu-badge {
+  display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 12px 6px 6px; flex: 0 0 auto;
+  border: 2px solid var(--color-ink); border-radius: 12px; background: linear-gradient(180deg, #fff3c4 0%, #f6dc8a 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.7), 0 3px 0 rgba(40, 25, 15, 0.35);
+  color: #111; font-weight: 800; font-size: var(--type-label); line-height: 1.15;
+}
+.co-menu-badge__icon { width: 34px; height: 34px; flex: none; display: grid; place-items: center; border-radius: 9px; background: #fff; border: 2px solid var(--color-ink); }
+.co-menu-badge__icon img { width: 28px; height: 28px; object-fit: contain; }
+
+/* Menu unlocks (AUM2-CHG-149). */
+.menu-card__status--locked { background: #f6d9a8; color: #6b3d00; }
+.menu-pick__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.menu-pick__lock { align-self: flex-start; padding: 1px 8px; border: 2px solid var(--color-ink); border-radius: 999px; background: #f6d9a8; color: #6b3d00; font-size: calc(var(--type-label) * 0.85); font-weight: 700; }
+.menu-unlock__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+/* Recipe slot pictures the same size (Aum 2026-12-07): ingredient pictures are 1.24 to 1.65 times wider than tall.
+   The picture box is as tall as the tallest one needs, so every tray fills the full width and looks equal. */
+.recipe-slot__img { height: calc(var(--sf) * 5.25 + 6px); }
+
+/* Menu picker (Aum 2026-12-07): starts below the header so the status bar stays in view, and each menu card is
+   only as tall as its dish picture. */
+.modal-backdrop--below-header { padding-top: 10px; }
+.modal-card > .menu-pick { gap: 8px; margin: 4px 0; }
+.menu-pick__card { min-height: 0; padding: 1px 16px; }
+
+/* Menu the shop has no machine for (Aum 2026-12-07): a red line under the menu name. */
+.menu-card__missing {
+  margin: 0; padding: 4px 10px; border: 2px solid #b8321f; border-radius: 10px; background: #fde3dd; color: #8f2414;
+  font-size: calc(var(--type-label) * 0.9); font-weight: 700; line-height: 1.25;
+}

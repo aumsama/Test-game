@@ -1,0 +1,244 @@
+/* Shared cards and controls: panels, fields, chips, choice cards, picture placeholders, modal, tabs, steppers, sheets. */
+/* Cards stay soft cream so they lift off the dark brown stage. */
+.modal-card,
+.call-panel,
+.area-card,
+.choice-card,
+.tile,
+.dialogue-box,
+.field-input,
+.btn-secondary,
+.choice-chip:not(.choice-chip--selected) {
+  color: var(--color-ink);
+}
+.modal-card .text-heading,
+.call-panel .text-heading,
+.area-card .text-heading,
+.choice-card .text-heading,
+.tile .text-heading,
+.dialogue-box .text-heading,
+.modal-card .text-body,
+.area-card .text-body,
+.choice-card .text-body,
+.dialogue-box .text-body,
+.tile .text-body {
+  color: var(--color-ink);
+}
+.modal-card .text-label,
+.call-panel .text-label,
+.area-card .text-label,
+.choice-card .text-label,
+.tile .text-label,
+.dialogue-box .text-label {
+  color: var(--color-ink-soft);
+}
+.area-card .text-number,
+.modal-card .text-number,
+.choice-card .text-number {
+  color: var(--color-ink);
+}
+
+/* ---------- Panels & cards ---------- */
+.modal-card,
+.call-panel {
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard);
+}
+
+/* ---------- Form fields ---------- */
+.field { display: flex; flex-direction: column; gap: 8px; border: 0; margin: 0; padding: 0; min-width: 0; }
+.field-input {
+  min-height: calc(var(--touch-min) + 8px);
+  padding: 10px 16px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: var(--type-body);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  box-shadow: inset 0 4px 0 rgba(44, 33, 24, 0.08);
+}
+.field-input::placeholder { color: var(--color-disabled-ink); }
+.field-input:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.choice-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.choice-chip { flex: 1; background: var(--color-paper); color: var(--color-ink); }
+.choice-chip--selected {
+  background: linear-gradient(180deg, #4fd0c0 0%, var(--color-teal) 60%, var(--color-teal-dark) 100%);
+  color: #fff;
+  text-shadow: 0 2px 0 rgba(30, 42, 59, 0.4);
+}
+.asset-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 120px;
+  border: 3px dashed rgba(91, 107, 124, 0.45);
+  border-radius: var(--radius-sm);
+  background: var(--color-fog);
+  padding: 8px;
+  text-align: center;
+  color: var(--color-ink-soft);
+}
+.asset-placeholder__code { word-break: break-all; }
+/* A missing picture shows the item's Thai name (AUM2-CHG-156): whole words, bold, never cut mid-letter. */
+.asset-placeholder--name { border-style: solid; color: var(--color-ink); }
+.asset-placeholder.asset-placeholder--name .asset-placeholder__code {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  word-break: normal; overflow-wrap: anywhere; font-size: 11px; font-weight: 700; line-height: 1.2; color: var(--color-ink);
+}
+.choice-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: var(--touch-min);
+  padding: 12px 16px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-hard);
+  text-align: left;
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease, background 120ms ease;
+}
+.choice-card:hover { background: #faf4ec; }
+.choice-card:active { transform: translateY(var(--depth)); box-shadow: 0 0 0 var(--color-ink); }
+.choice-card--selected,
+.choice-card--selected:hover {
+  background: var(--color-accent-soft);
+  border-color: var(--color-primary-dark);
+  box-shadow: 0 var(--depth) 0 var(--color-primary-dark), 0 0 0 4px var(--color-accent);
+  padding-right: 52px;
+}
+.choice-card--selected::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  transform: translateY(-50%);
+  border: var(--outline) solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--color-teal);
+  color: #fff;
+  font-size: 18px;
+  -webkit-text-stroke: 0;
+  animation: pop-in 200ms cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.choice-card--row { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; }
+.choice-card:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- Modal ---------- */
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px 16px calc(16px + var(--depth));
+  background: rgba(16, 10, 7, 0.6);
+  animation: screen-in 160ms ease-out;
+}
+.modal-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  animation: pop-in 220ms cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+.modal-card .footer-row { padding-bottom: var(--depth); }
+/* A dialog never grows past the phone screen (Aum 2026-12-07): its heading and buttons stay put and only the
+   list inside it scrolls (menu picker, ingredient picker). */
+.modal-card { max-height: 100%; min-height: 0; }
+/* The dialog sits below the phone's camera area and above the screen's back button. */
+.modal-backdrop { z-index: 10; padding-top: calc(16px + var(--safe-top)); }
+.modal-card > * { flex: 0 0 auto; }
+.modal-card > .menu-pick,
+.modal-card > .slot-pick__grid { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+/* Cards in the scrolling list keep their full height (they would otherwise shrink and the dish pictures stick out). */
+.modal-card > .menu-pick > * { flex-shrink: 0; }
+/* Room for the last card's bottom edge and shadow inside the scrolling list. */
+.modal-card > .menu-pick,
+.modal-card > .slot-pick__grid { padding-bottom: 6px; }
+.segmented {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  border: var(--outline) solid var(--color-ink);
+  border-radius: 999px;
+  background: #fbf6ee;
+}
+.segmented__btn {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--type-label);
+  cursor: pointer;
+}
+.segmented__btn--on { background: var(--color-primary); color: #fff; box-shadow: 0 3px 0 var(--color-primary-dark); }
+.sheet-card { max-height: 100%; min-height: 0; }
+.sheet-card__scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: var(--kb-inset);
+}
+.sheet-card__scroll > * { flex: 0 0 auto; }
+.stepper { display: inline-flex; align-items: center; border: 2px solid var(--color-ink); border-radius: 999px; background: #fff; overflow: hidden; }
+.stepper__btn { width: 44px; height: 40px; border: 0; background: var(--color-fog); color: var(--color-ink); font-size: 20px; cursor: pointer; }
+.stepper__btn:disabled { opacity: 0.4; cursor: default; }
+.stepper__value { min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+.link-btn { margin-left: auto; padding: 4px 6px; border: 0; background: none; color: var(--color-primary-dark); text-decoration: underline; font: inherit; font-size: var(--type-label); cursor: pointer; }
+.sheet-card__title { margin: 0; font-size: calc(var(--type-heading) * 0.8); color: var(--color-ink); }
+
+/* The game's own drop-down (GameSelect, AUM2-CHG-233): a card with an icon tile, two lines and a round blue arrow. */
+.gsel { position: relative; width: 100%; }
+.gsel__btn, .gsel__opt { width: 100%; display: flex; align-items: center; gap: 10px; color: #111; font: inherit; text-align: left; cursor: pointer; }
+.gsel__btn { min-height: 60px; padding: 8px 10px; border: 2.5px solid var(--color-ink); border-radius: 14px; background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%); box-shadow: 0 4px 0 var(--color-ink); transition: transform 120ms, box-shadow 120ms; }
+.gsel__btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--color-ink); }
+.gsel--open .gsel__btn { border-color: #1d4fb8; box-shadow: 0 4px 0 #1d4fb8; }
+.gsel__tile { flex: 0 0 40px; height: 40px; display: grid; place-items: center; border: 2px solid var(--color-ink); border-radius: 10px; background: linear-gradient(180deg, #fffdf6, #f3e6cc); }
+.gsel__tile img { width: 30px; height: 30px; object-fit: contain; }
+.gsel__text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; line-height: 1.15; }
+.gsel__text b { font-size: var(--type-body); font-weight: 800; }
+.gsel__text small { font-size: calc(var(--type-label) * 0.82); font-weight: 700; color: var(--color-ink-soft); }
+.gsel__arrow { flex: 0 0 32px; height: 32px; border-radius: 50%; border: 2px solid var(--color-ink); background: linear-gradient(180deg, #6aa8ff 0%, #2f6fe0 100%); position: relative; box-shadow: 0 2px 0 var(--color-ink); }
+.gsel__arrow::before { content: ''; position: absolute; inset: 0; margin: auto; width: 8px; height: 8px; border: solid #fff; border-width: 0 3px 3px 0; transform: translateY(-2px) rotate(45deg); transition: transform 160ms; }
+.gsel--open .gsel__arrow::before { transform: translateY(2px) rotate(-135deg); }
+.gsel__list { list-style: none; margin: 8px 0 0; padding: 6px; max-height: 300px; overflow-y: auto; overscroll-behavior: contain; border: 2.5px solid var(--color-ink); border-radius: 14px; background: #fffaf0; box-shadow: 0 4px 0 var(--color-ink); display: flex; flex-direction: column; gap: 6px; }
+.gsel__opt { min-height: 54px; padding: 6px 8px; border: 2px solid rgba(44, 33, 24, 0.18); border-radius: 12px; background: #fff; }
+.gsel__opt--on { border-color: #1a9a52; background: #e6f7ea; box-shadow: inset 0 0 0 1px #1a9a52; }
+.gsel__check { flex: 0 0 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: #2f9e55; color: #fff; font-weight: 900; border: 2px solid var(--color-ink); }
+
+/* ---------- Shared "?" help button and its explanation box (AUM2-CHG-234) ---------- */
+button.help-tip { flex: 0 0 auto; width: 30px; height: 30px; padding: 0; display: inline-grid; place-items: center; border: 2.5px solid var(--color-ink); border-radius: 50%; background: linear-gradient(180deg, #5fb0ff 0%, #2f7de0 100%); color: #fff; font: inherit; font-weight: 800; font-size: 19px; line-height: 1; text-shadow: none; box-shadow: 0 3px 0 var(--color-ink); cursor: pointer; transition: transform 120ms, box-shadow 120ms; }
+button.help-tip:active { transform: translateY(3px); box-shadow: 0 0 0 var(--color-ink); }
+button.help-tip:focus-visible { outline: 3px solid #ffd54a; outline-offset: 2px; }
+.help-box { gap: 10px; }
+.help-box__title { display: flex; align-items: center; gap: 8px; }
+.help-box__mark { flex: 0 0 auto; width: 26px; height: 26px; display: inline-grid; place-items: center; border: 2.5px solid var(--color-ink); border-radius: 50%; background: #2f7de0; color: #fff; font-size: 16px; font-weight: 800; text-shadow: none; }
+.help-box__body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border: 2px solid #bcd6f5; border-radius: 12px; background: #eef5ff; }
+.help-box__body p { margin: 0; line-height: 1.35; font-size: var(--type-body); color: var(--color-ink); }

@@ -1,0 +1,179 @@
+/* Fonts, colour tokens, app frame, screen fit, text roles and the scrolling frame (file 04 "App Shell, Screen Fit and Typography"). */
+/* App shell, screen fit and typography: file 04 "App Shell, Screen Fit and Typography — AUM2-CHG-076". */
+@font-face { font-family: 'TH Mali Grade6'; font-weight: 400; font-style: normal; font-display: swap; src: url('/fonts/TH Mali Grade6.ttf') format('truetype'); }
+@font-face { font-family: 'TH Mali Grade6'; font-weight: 400; font-style: italic; font-display: swap; src: url('/fonts/TH Mali Grade6 Italic.ttf') format('truetype'); }
+@font-face { font-family: 'TH Mali Grade6'; font-weight: 700; font-style: normal; font-display: swap; src: url('/fonts/TH Mali Grade6 Bold.ttf') format('truetype'); }
+@font-face { font-family: 'TH Mali Grade6'; font-weight: 700; font-style: italic; font-display: swap; src: url('/fonts/TH Mali Grade6 Bold Italic.ttf') format('truetype'); }
+:root {
+  --font-family: 'TH Mali Grade6', sans-serif;
+
+  /* Device safe areas (notch, home indicator). The play link page sets these to 0px because the
+     Claude app already pads the page by the same amount; counting them twice pushed screens down (AUM2-CHG-139). */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  /* Dynamic mobile software keyboard height set by keepPageStill() while an input is focused (AUM2-CHG-206). */
+  --kb-inset: 0px;
+
+  /* Typography roles: map every visible text to one of these.
+     Sizes scale with the app frame width (cqw) so text keeps the same proportion on every phone. */
+  --type-title: clamp(2.65rem, 11.66cqw, 4.24rem);
+  --type-heading: clamp(1.696rem, 6.784cqw, 2.544rem);
+  --type-body: clamp(1.484rem, 5.3cqw, 2.12rem);
+  --type-label: clamp(1.272rem, 4.452cqw, 1.802rem);
+  --type-button: clamp(1.59rem, 5.936cqw, 2.332rem);
+  --type-number: clamp(1.59rem, 5.936cqw, 2.332rem);
+  --line-tight: 1.1;
+  --text-stroke: 0.025em;
+
+  --touch-min: 44px;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --gap: 16px;
+  --outline: 3px;
+  --depth: 5px;
+
+  /* Dark brown stage (plain, no pattern) + soft cream cards. */
+  --color-ink: #2c2118;
+  --color-ink-soft: #7a6554;
+  --color-paper: #f4ebe0;
+  --color-mist: #eadfce;
+  --color-fog: #dccfbc;
+  --color-stage: #2a1d15;
+  --color-stage-deep: #1a120e;
+  --color-stage-mid: #3a291e;
+  --color-primary: #3d7cf5;
+  --color-primary-light: #6b9aff;
+  --color-primary-dark: #2a5cd4;
+  --color-accent: #8eb6ff;
+  --color-accent-soft: #e8ddd0;
+  --color-teal: #1fafa0;
+  --color-teal-dark: #157f74;
+  --color-danger: #e0453a;
+  --color-danger-soft: #f3ddd6;
+  --color-disabled: #c9baa8;
+  --color-disabled-ink: #8a7766;
+
+  --color-text: #f3e8dc;
+  --color-text-muted: #c4a992;
+  --color-surface: var(--color-paper);
+
+  --shadow-hard: 0 var(--depth) 0 #100a07;
+  --shadow-soft: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+*, *::before, *::after { box-sizing: border-box; }
+/* The game screen never scrolls as a page: it is locked to the device height; only marked panels scroll inside. */
+html, body, #root {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* Fixed to the screen so the phone keyboard cannot push the game up when the player types a name (Aum 2026-12-07). */
+body { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: manipulation; }
+body {
+  font-family: var(--font-family);
+  font-size: var(--type-body);
+  font-weight: 700;
+  -webkit-text-stroke: var(--text-stroke) currentColor;
+  line-height: var(--line-tight);
+  word-spacing: -0.12em;
+  color: var(--color-text);
+  background: #100a07;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+/* Keep text inputs editable and selectable while blocking image long-press save / Live Text cutout (AUM2-CHG-199). */
+input, textarea, [contenteditable='true'] {
+  -webkit-touch-callout: default;
+  -webkit-user-select: text;
+  user-select: text;
+}
+img, svg, canvas {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+img {
+  pointer-events: none;
+}
+/* Portrait frame: fills phones (~9:16) up to tablets (~3:4); never wider than 3:4 on large screens. */
+.app-frame {
+  position: relative;
+  height: 100%;
+  width: min(100%, calc(100dvh * 3 / 4));
+  margin: 0 auto;
+  /* Owner's kitchen picture behind every screen (AUM2-CHG-084); the brown gradient shows while it loads. */
+  background: url('/scenes/kitchen_game_background.webp') center / cover no-repeat,
+    linear-gradient(180deg, var(--color-stage-mid) 0%, var(--color-stage) 55%, var(--color-stage-deep) 100%);
+  overflow: hidden;
+  container-type: inline-size;
+  color: var(--color-text);
+}
+p, h1, h2, h3, ul { margin: 0; }
+button, input { font-family: inherit; font-weight: inherit; line-height: var(--line-tight); -webkit-text-stroke: inherit; word-spacing: inherit; }
+.screen { height: 100%; display: flex; flex-direction: column; padding: var(--gap); gap: var(--gap); animation: screen-in 220ms ease-out; }
+/* Safe areas (notch, home indicator) are padded per screen so scene screens can run their picture edge to edge. */
+.screen:not(.screen--scene) {
+  padding-top: calc(var(--gap) + var(--safe-top));
+  padding-bottom: calc(var(--gap) + var(--safe-bottom));
+  padding-left: calc(var(--gap) + var(--safe-left));
+  padding-right: calc(var(--gap) + var(--safe-right));
+}
+/* Small phones (e.g. iPhone SE): when a screen's content is taller than the device, it scrolls inside the frame; the page never does. */
+.screen { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.screen::-webkit-scrollbar { display: none; }
+.screen--center { align-items: center; justify-content: center; }
+.stack { display: flex; flex-direction: column; gap: var(--gap); width: min(100%, 360px); }
+@keyframes screen-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@keyframes ring { 0%, 100% { box-shadow: var(--shadow-hard), 0 0 0 0 rgba(35, 169, 154, 0.55); } 70% { box-shadow: var(--shadow-hard), 0 0 0 16px rgba(35, 169, 154, 0); } }
+@keyframes stripes { to { background-position: 28px 0; } }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+
+/* ---------- Text roles ---------- */
+.text-heading { font-size: var(--type-heading); font-weight: 700; margin: 0; color: var(--color-text); }
+.text-body { font-size: var(--type-body); font-weight: 700; }
+.text-label { font-size: var(--type-label); font-weight: 700; color: var(--color-text-muted); }
+.text-number { font-size: var(--type-number); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ---------- Scrolling ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+.screen--fixed { overflow: hidden; }
+
+/* ---------- Form screens (survey, result): fixed header and footer; only the sheet scrolls ---------- */
+.screen--fixed { overflow: hidden; gap: 12px; }
+
+/* ---------- Owner design standard: long content scrolls only inside its own frame ---------- */
+.scroll-frame {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 12px 12px calc(12px + var(--depth) + var(--kb-inset));
+  border: var(--outline) solid var(--color-ink);
+  border-radius: var(--radius);
+  /* Fully opaque so the kitchen picture shows only around the frames (Aum, 2026-11-28, AUM2-CHG-084). */
+  background: #33271f;
+  box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.25);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.scroll-frame::-webkit-scrollbar { display: none; }
+.scroll-frame > * { flex: 0 0 auto; }

@@ -1,0 +1,119 @@
+/* Food and business certifications screen (AUM2-CHG-216) */
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cert-tag {
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 2px solid var(--color-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.cert-tag--none { background: #ece6dc; color: #5a4636; }
+.cert-tag--ok { background: #d6f5e3; border-color: #2e8b47; color: #165e2d; }
+.cert-tag--warn { background: #fff3c4; border-color: #c48a00; color: #7c5300; }
+.cert-tag--bad { background: #ffe1dc; border-color: #c63d30; color: #a33424; }
+.cert-scope {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #16376b;
+}
+.cert-scope--head {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #d7e5f7;
+  border: 2px solid #16376b;
+  white-space: nowrap;
+}
+.cert-effect {
+  padding: 6px 9px;
+  border-radius: 10px;
+  border: 2px solid #9fc4ec;
+  background: #eef6ff;
+  color: var(--color-ink);
+  font-size: 0.86rem;
+  line-height: 1.2;
+}
+.cert-sub {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #16376b;
+}
+.cert-line {
+  padding: 6px 9px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.cert-line--info { background: #fff3c4; border-color: #c48a00; color: #7c5300; }
+.cert-line--ok { background: #e2f6e6; border-color: #2e8b47; color: #165e2d; }
+.cert-line--warn { background: #fff4d6; border-color: #b45309; color: #7c2d12; }
+.cert-line--bad { background: #ffe4e1; border-color: #b91c1c; color: #991b1b; }
+.cert-need {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 9px;
+  border-radius: 10px;
+  border: 2px solid #b45309;
+  background: #fff4d6;
+}
+.cert-need__item {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #7c2d12;
+}
+.cert-renew {
+  width: 100%;
+}
+.cert-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 9px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+}
+.cert-brand__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cert-brand__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-ink);
+}
+.cert-brand__stars {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #8a5a00;
+}
+.cert-cancel {
+  align-self: flex-end;
+}
+
+/* Holding company screen (AUM2-CHG-219) reuses the certificate cards; brand rows list their branch counts. */
+.hold-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #16376b;
+}
+.cert-note {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.25;
+  color: var(--color-ink);
+}

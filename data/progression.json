@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "source": "Aum, project thread 2026-12-03 09:56-11:49 BKK (character level system, AUM2-CHG-142); design /mnt/project-files/aum2-company/company-phase-design-v4.md part 1",
+  "startLevel": 1,
+  "traitCap": 10,
+  "expPerLevel": { "base": 100, "fromLevel": 20, "baseFromLevel": 200 },
+  "dailyExp": { "playerBranchOpen": 10, "salesFactor": 2 },
+  "milestones": [
+    { "id": "first_profit", "exp": 50 },
+    { "id": "first_employee", "exp": 50 },
+    { "id": "all_points_filled", "exp": 100 },
+    { "id": "all_staff_slots_filled", "exp": 100 }
+  ],
+  "newBranchExp": 200,
+  "companyExp": {
+    "source": "Design v4 7.2 / 7.3 (AUM2-CHG-150, Aum 2026-12-03 20:36 BKK): after registration 10 a day while a branch sells, plus 5 x the 4th root of the company's profit; first-time company goals; no EXP per new branch",
+    "operating": 10,
+    "profitFactor": 5,
+    "profitRoot": 4,
+    "goals": [
+      { "id": "company_registered", "exp": 500 },
+      { "id": "all_departments", "exp": 300 },
+      { "id": "branches_10", "exp": 300, "branches": 10 },
+      { "id": "branches_50", "exp": 1000, "branches": 50 },
+      { "id": "branches_100", "exp": 2000, "branches": 100 },
+      { "id": "branches_500", "exp": 5000, "branches": 500 },
+      { "id": "month_profit_1m", "exp": 500, "monthProfitThb": 1000000 },
+      { "id": "month_profit_10m", "exp": 2000, "monthProfitThb": 10000000 }
+    ]
+  },
+  "skillLevelGates": [
+    { "traitLevel": 7, "minLevel": 10 },
+    { "traitLevel": 8, "minLevel": 15 },
+    { "traitLevel": 9, "minLevel": 20 },
+    { "traitLevel": 10, "minLevel": 25 }
+  ]
+}

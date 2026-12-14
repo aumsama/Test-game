@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "category": "nuts_dried_pickled",
+  "nameTh": "ถั่ว งา ของแห้ง และของดอง",
+  "source": "file 06 §14 (pork-shop Balance AUM2-CHG-048, names CHG-046; meat catalog CHG-045) and §19 (CHG-062 options); options added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/), crispy pork and mineral water from Aum 2026-12-06",
+  "options": [
+    {
+      "optionId": "cashew_pieces",
+      "parentIngredientId": "cashew_nut",
+      "displayNameTh": "เม็ดมะม่วงหิมพานต์ซีก",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 240,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "cashew_whole",
+      "parentIngredientId": "cashew_nut",
+      "displayNameTh": "เม็ดมะม่วงหิมพานต์เต็มเม็ด",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 360,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "cashew_whole_selected",
+      "parentIngredientId": "cashew_nut",
+      "displayNameTh": "เม็ดมะม่วงหิมพานต์เต็มเม็ดอบเนย",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 460,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "north_dried_cotton_flower",
+      "parentIngredientId": "dried_cotton_flower",
+      "displayNameTh": "ดอกงิ้วแห้ง",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 450,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "peanut_basic",
+      "parentIngredientId": "peanut",
+      "displayNameTh": "ถั่วลิสง",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 92,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "north_pickled_garlic",
+      "parentIngredientId": "pickled_garlic",
+      "displayNameTh": "กระเทียมดอง",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 100,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "north_pickled_mustard",
+      "parentIngredientId": "pickled_mustard",
+      "displayNameTh": "ผักกาดดอง",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 65,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "roasted_rice_powder_basic",
+      "parentIngredientId": "roasted_rice_powder",
+      "displayNameTh": "ข้าวคั่ว",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 100,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "sesame_toasted",
+      "parentIngredientId": "sesame",
+      "displayNameTh": "งาขาว",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 170,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "toasted_coconut_basic",
+      "parentIngredientId": "toasted_coconut",
+      "displayNameTh": "มะพร้าวขูด",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 115,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "black_sesame_toasted",
+      "parentIngredientId": "black_sesame",
+      "displayNameTh": "งาดำ",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 150,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    }
+  ]
+}

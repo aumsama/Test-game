@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "source": "file 06 §20 (Global Topping Balance V1) and file 02 Global Topping System V1",
+  "gramsPerCup": 30,
+  "countProbabilityPct": [[1, 50], [2, 20], [3, 15], [4, 10], [5, 5]],
+  "eligibleProductIds": ["banana_smoothie", "mango_smoothie", "watermelon_smoothie", "pineapple_smoothie", "strawberry_smoothie", "orange_smoothie", "dragonfruit_smoothie", "avocado_smoothie", "coconut_smoothie", "kiwi_smoothie", "mango_bingsu", "strawberry_bingsu", "watermelon_bingsu"],
+  "toppings": [
+    {"toppingId": "topping_cream_cheese", "optionId": "cream_cheese_basic", "weight": 1, "surchargeThb": 20, "requiresEquipmentFamily": "foam_mixer"},
+    {"toppingId": "topping_whipped_cream", "optionId": "whipping_cream_basic", "weight": 2, "surchargeThb": 10},
+    {"toppingId": "topping_cocoa", "optionId": "cocoa_powder_basic", "weight": 1, "surchargeThb": 10},
+    {"toppingId": "topping_wafer", "optionId": "wafer_basic", "weight": 1, "surchargeThb": 5},
+    {"toppingId": "topping_pearl", "optionId": "pearl_ready_to_use_basic", "weight": 3, "surchargeThb": 5},
+    {"toppingId": "topping_jelly", "optionId": "fruit_jelly_basic", "weight": 3, "surchargeThb": 5}
+  ]
+}

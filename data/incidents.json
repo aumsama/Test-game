@@ -1,0 +1,3872 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-221 (Aum 2026-12-13 02:56 BKK 'โอเคเริ่ม'): weighted multi-outcome company and overseas incidents; numbers from /mnt/project-files/aum2-global/incidents-scope-v1.md",
+  "frequency": {
+    "dailyChancePct": 30,
+    "minGapDays": 3,
+    "sameIncidentGapDays": 45,
+    "autoPickAfterDays": 3,
+    "maxActiveEffects": 5,
+    "maxPending": 2,
+    "preCompany": {
+      "minDay": 8,
+      "dailyChancePct": 25,
+      "minGapDays": 3,
+      "sameIncidentGapDays": 35,
+      "autoPickAfterDays": 3,
+      "maxActiveEffects": 5,
+      "maxPending": 2
+    }
+  },
+  "outcomeWeights": {
+    "great": {
+      "base": 5,
+      "perS": 30
+    },
+    "plan": {
+      "base": 30,
+      "perS": 20
+    },
+    "side": {
+      "base": 35,
+      "perS": -25
+    },
+    "bad": {
+      "base": 30,
+      "perS": -25
+    }
+  },
+  "tendency": {
+    "lowBelow": 0.4,
+    "highFrom": 0.65
+  },
+  "chainDays": [
+    7,
+    14
+  ],
+  "domesticContributionPct": 50,
+  "hedge": {
+    "feePctOfIncome30": 1,
+    "minFeeThb": 50000,
+    "days": 30
+  },
+  "fxShockPct": 10,
+  "incidents": [
+    {
+      "id": "partner_qc",
+      "target": "partner_op",
+      "options": [
+        {
+          "id": "send_team",
+          "costThb": 300000,
+          "factors": [
+            "ops_lv",
+            "hq_morale",
+            "iso",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 30
+              },
+              {
+                "op": "qc",
+                "value": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "qc",
+                "value": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "hq_morale",
+                "value": -5,
+                "dept": "operations"
+              },
+              {
+                "op": "no_new_branches",
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "contract_dispute"
+              }
+            ]
+          }
+        },
+        {
+          "id": "negotiate",
+          "costThb": 100000,
+          "factors": [
+            "neg",
+            "purchasing_lv",
+            "holding"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "qc",
+                "value": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "qc",
+                "value": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "qc",
+                "value": 2
+              },
+              {
+                "op": "take_pts",
+                "value": -1,
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "qc",
+                "value": -10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fx_shock",
+      "target": "any_op",
+      "options": [
+        {
+          "id": "hedge",
+          "costKind": "hedge_fee",
+          "factors": [
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "fx_lock",
+                "mode": "pre"
+              },
+              {
+                "op": "trust",
+                "value": 3,
+                "archetype": "conservative"
+              }
+            ],
+            "plan": [
+              {
+                "op": "fx_lock",
+                "mode": "pre"
+              }
+            ],
+            "side": [
+              {
+                "op": "fx_lock",
+                "mode": "half"
+              }
+            ],
+            "bad": [
+              {
+                "op": "fx_lock",
+                "mode": "shocked"
+              }
+            ]
+          }
+        },
+        {
+          "id": "float",
+          "costThb": 0,
+          "factors": [
+            "brand_stars",
+            "taste"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "fx_shock"
+              },
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 30
+              }
+            ],
+            "plan": [
+              {
+                "op": "fx_shock"
+              },
+              {
+                "op": "sales_pct",
+                "value": -3,
+                "days": 30
+              }
+            ],
+            "side": [
+              {
+                "op": "fx_shock"
+              },
+              {
+                "op": "sales_pct",
+                "value": -8,
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "fx_shock"
+              },
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 30
+              },
+              {
+                "op": "brand_rep",
+                "value": -10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "audit_pr",
+      "target": "company_or_op",
+      "options": [
+        {
+          "id": "open_kitchen",
+          "costThb": 0,
+          "factors": [
+            "qc",
+            "gmp",
+            "iso",
+            "mkt_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 20,
+                "days": 30
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -200000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -25,
+                "days": 30
+              },
+              {
+                "op": "cert_warn"
+              }
+            ]
+          }
+        },
+        {
+          "id": "close_and_consult",
+          "costThb": 500000,
+          "factors": [
+            "mkt_lv",
+            "ops_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "qc",
+                "value": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -100,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -100,
+                "days": 7
+              },
+              {
+                "op": "cash",
+                "value": -300000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -100,
+                "days": 7
+              },
+              {
+                "op": "brand_rep",
+                "value": -10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "supply_bottleneck",
+      "target": "local_op",
+      "options": [
+        {
+          "id": "local_ingredients",
+          "costThb": 0,
+          "factors": [
+            "rnd_lv",
+            "localized"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "margin_pts",
+                "value": 2,
+                "days": null
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "taste_pts",
+                "value": -5,
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "margin_pts",
+                "value": -3,
+                "days": 30
+              }
+            ]
+          }
+        },
+        {
+          "id": "wait_for_thai",
+          "costThb": 0,
+          "factors": [
+            "hq_morale",
+            "purchasing_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "margin_pts",
+                "value": -2,
+                "days": 30
+              }
+            ],
+            "plan": [
+              {
+                "op": "margin_pts",
+                "value": -4,
+                "days": 30
+              }
+            ],
+            "side": [
+              {
+                "op": "margin_pts",
+                "value": -4,
+                "days": 30
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "margin_pts",
+                "value": -5,
+                "days": 30
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "global_opportunity",
+      "target": "star_op",
+      "options": [
+        {
+          "id": "accept",
+          "costThb": 3000000,
+          "factors": [
+            "brand_stars",
+            "mkt_lv",
+            "hq_morale"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 25,
+                "days": 30
+              },
+              {
+                "op": "brand_rep",
+                "value": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 30
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": -1500000
+              }
+            ],
+            "bad": []
+          }
+        },
+        {
+          "id": "decline",
+          "costThb": 0,
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "staff_exodus",
+      "target": "company",
+      "options": [
+        {
+          "id": "bonus_retain",
+          "costThb": 200000,
+          "factors": [
+            "hq_morale",
+            "acct_lv",
+            "ops_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "hq_morale",
+                "value": 10,
+                "dept": "operations"
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -100000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 14
+              }
+            ]
+          }
+        },
+        {
+          "id": "hire_new",
+          "costThb": 50000,
+          "factors": [
+            "ops_lv",
+            "hq_morale"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "qc",
+                "value": 5
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 14
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 14
+              },
+              {
+                "op": "qc",
+                "value": -5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "supplier_hike",
+      "target": "company",
+      "options": [
+        {
+          "id": "long_contract",
+          "costThb": 100000,
+          "factors": [
+            "purchasing_lv",
+            "neg",
+            "holding"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 150000
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -100000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 14
+              }
+            ]
+          }
+        },
+        {
+          "id": "new_supplier",
+          "costThb": 0,
+          "factors": [
+            "rnd_lv",
+            "ops_lv",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "qc",
+                "value": 5
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "qc",
+                "value": -5
+              }
+            ],
+            "bad": [
+              {
+                "op": "qc",
+                "value": -10
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 14
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "media_interview",
+      "target": "company",
+      "options": [
+        {
+          "id": "give_interview",
+          "costThb": 50000,
+          "factors": [
+            "mkt_lv",
+            "brand_stars",
+            "taste"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 15,
+                "days": 14
+              },
+              {
+                "op": "brand_rep",
+                "value": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "brand_rep",
+                "value": 2
+              }
+            ],
+            "side": [],
+            "bad": [
+              {
+                "op": "brand_rep",
+                "value": -5
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline",
+          "costThb": 0,
+          "factors": [
+            "mkt_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "brand_rep",
+                "value": 2
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pos_outage",
+      "target": "company",
+      "options": [
+        {
+          "id": "fast_repair",
+          "costThb": 150000,
+          "factors": [
+            "acct_lv",
+            "ops_lv",
+            "iso"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 5,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -50000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "wait_it",
+          "costThb": 0,
+          "factors": [
+            "ops_lv",
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "influencer_free_meal",
+      "target": "shop",
+      "options": [
+        {
+          "id": "accept_full",
+          "costThb": 1500,
+          "factors": [
+            "cook",
+            "mkt"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 35,
+                "days": 10
+              },
+              {
+                "op": "delivery_pct",
+                "value": 30,
+                "days": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": 20,
+                "days": 7
+              },
+              {
+                "op": "delivery_pct",
+                "value": 15,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": 10,
+                "days": 5
+              },
+              {
+                "op": "cash",
+                "value": -500
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -15,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "offer_half",
+          "costThb": 750,
+          "factors": [
+            "neg",
+            "service"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 20,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": 10,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": 750
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline",
+          "factors": [
+            "service"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "urgent_catering_order",
+      "target": "shop",
+      "options": [
+        {
+          "id": "take_all",
+          "factors": [
+            "speed",
+            "mgmt",
+            "stock_ready"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 12000
+              },
+              {
+                "op": "dine_pct",
+                "value": 15,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "cash",
+                "value": 8500
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": 6000
+              },
+              {
+                "op": "morale",
+                "value": -6,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -3000
+              },
+              {
+                "op": "morale",
+                "value": -8,
+                "who": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "take_half",
+          "factors": [
+            "speed",
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 5500
+              },
+              {
+                "op": "dine_pct",
+                "value": 10,
+                "days": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "cash",
+                "value": 4200
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": 3000
+              },
+              {
+                "op": "morale",
+                "value": -3,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": 1500
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline",
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "customer_complaint_drama",
+      "target": "shop",
+      "options": [
+        {
+          "id": "refund_apologize",
+          "costThb": 2000,
+          "factors": [
+            "service"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 15,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "replace_dish",
+          "costThb": 300,
+          "factors": [
+            "service",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "viral_backlash_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "verify_first",
+          "factors": [
+            "mgmt",
+            "neg",
+            "clean_stock"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 20,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -15,
+                "days": 5
+              },
+              {
+                "op": "chain",
+                "chainId": "viral_backlash_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bulk_discount_offer",
+      "target": "shop",
+      "options": [
+        {
+          "id": "buy_all",
+          "costThb": 6000,
+          "factors": [
+            "mgmt",
+            "acct_skill"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cost_pct",
+                "value": -25,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "cost_pct",
+                "value": -15,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "cost_pct",
+                "value": -5,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -3500
+              }
+            ]
+          }
+        },
+        {
+          "id": "pick_fresh",
+          "costThb": 3000,
+          "factors": [
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cost_pct",
+                "value": -15,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "cost_pct",
+                "value": -10,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "cost_pct",
+                "value": -5,
+                "days": 4
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": 3000
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline",
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "landlord_lease_offer",
+      "target": "shop",
+      "options": [
+        {
+          "id": "pay_deposit",
+          "costThb": 10000,
+          "depositThb": 10000,
+          "factors": [
+            "acct_skill"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "rent_pct",
+                "value": -5,
+                "days": 30
+              }
+            ],
+            "plan": [
+              {
+                "op": "rent_pct",
+                "value": -5,
+                "days": 30
+              }
+            ],
+            "side": [],
+            "bad": []
+          }
+        },
+        {
+          "id": "negotiate_lease",
+          "factors": [
+            "neg",
+            "acct_skill"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "rent_pct",
+                "value": 3,
+                "days": 30
+              }
+            ],
+            "side": [
+              {
+                "op": "rent_pct",
+                "value": 5,
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "rent_pct",
+                "value": 8,
+                "days": 30
+              }
+            ]
+          }
+        },
+        {
+          "id": "accept_hike",
+          "factors": [],
+          "outcomes": {
+            "great": [
+              {
+                "op": "rent_pct",
+                "value": 6,
+                "days": 30
+              }
+            ],
+            "plan": [
+              {
+                "op": "rent_pct",
+                "value": 6,
+                "days": 30
+              }
+            ],
+            "side": [
+              {
+                "op": "rent_pct",
+                "value": 6,
+                "days": 30
+              }
+            ],
+            "bad": [
+              {
+                "op": "rent_pct",
+                "value": 6,
+                "days": 30
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "delivery_flash_promo",
+      "target": "shop",
+      "options": [
+        {
+          "id": "join_full",
+          "factors": [
+            "mkt",
+            "cook"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "delivery_pct",
+                "value": 55,
+                "days": 5
+              },
+              {
+                "op": "delivery_pct",
+                "value": 15,
+                "days": 5,
+                "after": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "delivery_pct",
+                "value": 40,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "delivery_pct",
+                "value": 25,
+                "days": 5
+              },
+              {
+                "op": "cash",
+                "value": -1500
+              }
+            ],
+            "bad": [
+              {
+                "op": "delivery_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "join_selected",
+          "factors": [
+            "mkt",
+            "acct_skill"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "delivery_pct",
+                "value": 30,
+                "days": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "delivery_pct",
+                "value": 20,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "delivery_pct",
+                "value": 10,
+                "days": 5
+              }
+            ],
+            "bad": []
+          }
+        },
+        {
+          "id": "decline",
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "health_inspection",
+      "target": "shop",
+      "options": [
+        {
+          "id": "open_inspect",
+          "factors": [
+            "mgmt",
+            "clean_stock"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 20,
+                "days": 10
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -2000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -5000
+              },
+              {
+                "op": "dine_pct",
+                "value": -15,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "recheck_fee",
+          "costThb": 3000,
+          "factors": [
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 10,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -1000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -2000
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipment_warning_sign",
+      "target": "shop",
+      "options": [
+        {
+          "id": "repair_now",
+          "costThb": 4000,
+          "factors": [
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cook_pct",
+                "value": 10,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 1
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -1000
+              }
+            ]
+          }
+        },
+        {
+          "id": "patch_temp",
+          "costThb": 1000,
+          "factors": [
+            "mgmt",
+            "shop_morale"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "breakdown_peak_chain",
+                "delay": [
+                  3,
+                  7
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ignore_use",
+          "factors": [
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 3
+              }
+            ],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -15,
+                "days": 5
+              },
+              {
+                "op": "chain",
+                "chainId": "breakdown_peak_chain",
+                "delay": [
+                  3,
+                  7
+                ]
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "breakdown_peak_chain",
+                "delay": [
+                  3,
+                  5
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "neighbor_odor_complaint",
+      "target": "shop",
+      "options": [
+        {
+          "id": "install_filter",
+          "costThb": 6000,
+          "factors": [
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 15,
+                "days": 10
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -1000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -1000
+              }
+            ]
+          }
+        },
+        {
+          "id": "apologize_adjust",
+          "costThb": 800,
+          "factors": [
+            "service",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 10,
+                "days": 5
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "refuse_change",
+          "factors": [
+            "neg"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -15,
+                "days": 7
+              },
+              {
+                "op": "cash",
+                "value": -2500
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -15,
+                "days": 7
+              },
+              {
+                "op": "cash",
+                "value": -2500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "staff_poaching_attempt",
+      "target": "shop_with_staff",
+      "options": [
+        {
+          "id": "match_wage",
+          "factors": [
+            "lead"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "wage_up",
+                "value": 80
+              },
+              {
+                "op": "morale",
+                "value": 15,
+                "who": "best"
+              },
+              {
+                "op": "cook_pct",
+                "value": 10,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "wage_up",
+                "value": 80
+              },
+              {
+                "op": "morale",
+                "value": 10,
+                "who": "best"
+              }
+            ],
+            "side": [
+              {
+                "op": "wage_up",
+                "value": 80
+              },
+              {
+                "op": "morale",
+                "value": 10,
+                "who": "best"
+              }
+            ],
+            "bad": [
+              {
+                "op": "wage_up",
+                "value": 80
+              },
+              {
+                "op": "morale",
+                "value": 10,
+                "who": "best"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bonus_talk",
+          "costThb": 3000,
+          "factors": [
+            "lead",
+            "neg",
+            "shop_morale"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "morale",
+                "value": 12,
+                "who": "best"
+              }
+            ],
+            "plan": [
+              {
+                "op": "morale",
+                "value": 5,
+                "who": "best"
+              }
+            ],
+            "side": [
+              {
+                "op": "wage_up",
+                "value": 40
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -8,
+                "who": "all"
+              },
+              {
+                "op": "resign"
+              }
+            ]
+          }
+        },
+        {
+          "id": "let_decide",
+          "factors": [
+            "lead",
+            "shop_morale"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "morale",
+                "value": -10,
+                "who": "best"
+              }
+            ],
+            "side": [
+              {
+                "op": "morale",
+                "value": -10,
+                "who": "all"
+              },
+              {
+                "op": "resign"
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -10,
+                "who": "all"
+              },
+              {
+                "op": "resign"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "staff_conflict_shift",
+      "target": "shop_with_staff",
+      "options": [
+        {
+          "id": "mediate_dinner",
+          "costThb": 1200,
+          "factors": [
+            "lead",
+            "shop_morale"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "morale",
+                "value": 12,
+                "who": "all"
+              },
+              {
+                "op": "cook_pct",
+                "value": 10,
+                "days": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "morale",
+                "value": 6,
+                "who": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "morale",
+                "value": 2,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -4,
+                "who": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "reassign_warn",
+          "factors": [
+            "mgmt",
+            "lead"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cook_pct",
+                "value": 5,
+                "days": 5
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "morale",
+                "value": -4,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -8,
+                "who": "all"
+              },
+              {
+                "op": "cook_pct",
+                "value": -5,
+                "days": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "ignore_conflict",
+          "factors": [
+            "shop_morale"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "morale",
+                "value": -5,
+                "who": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "morale",
+                "value": -10,
+                "who": "all"
+              },
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -10,
+                "who": "all"
+              },
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "staff_recipe_idea",
+      "target": "shop_with_staff",
+      "options": [
+        {
+          "id": "approve_test",
+          "costThb": 2500,
+          "factors": [
+            "rd_skill",
+            "cook"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": 20,
+                "days": 7
+              },
+              {
+                "op": "morale",
+                "value": 10,
+                "who": "all"
+              },
+              {
+                "op": "chain",
+                "chainId": "signature_hit_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": 12,
+                "days": 5
+              },
+              {
+                "op": "morale",
+                "value": 6,
+                "who": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": 5,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -5,
+                "days": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "internal_taste",
+          "costThb": 500,
+          "factors": [
+            "rd_skill"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "morale",
+                "value": 5,
+                "who": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "morale",
+                "value": 5,
+                "who": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "morale",
+                "value": 2,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": 2,
+                "who": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline_idea",
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "morale",
+                "value": -4,
+                "who": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "morale",
+                "value": -4,
+                "who": "all"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakdown_peak_chain",
+      "target": "shop",
+      "followUpOnly": true,
+      "options": [
+        {
+          "id": "emergency_tech",
+          "costThb": 4000,
+          "factors": [
+            "mgmt"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 1
+              }
+            ],
+            "bad": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "close_half_day",
+          "costThb": 1500,
+          "factors": [
+            "acct_skill"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "dine_pct",
+                "value": -45,
+                "days": 1
+              }
+            ],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": -45,
+                "days": 1
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -45,
+                "days": 1
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -45,
+                "days": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "viral_backlash_chain",
+      "target": "shop",
+      "followUpOnly": true,
+      "options": [
+        {
+          "id": "public_apology",
+          "costThb": 3000,
+          "factors": [
+            "mkt",
+            "service"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "stay_silent",
+          "factors": [
+            "brand_stars"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "dine_pct",
+                "value": -20,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "dine_pct",
+                "value": -25,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "dine_pct",
+                "value": -25,
+                "days": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cofounder_expansion_dispute",
+      "target": "company",
+      "gate": "board",
+      "options": [
+        {
+          "id": "present_data_plan",
+          "factors": [
+            "acct_lv",
+            "neg",
+            "board_trust"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 12,
+                "archetype": "all"
+              },
+              {
+                "op": "hq_morale",
+                "value": 8,
+                "dept": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": 6,
+                "archetype": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "trust",
+                "value": -4,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -10,
+                "archetype": "all"
+              },
+              {
+                "op": "hq_morale",
+                "value": -6,
+                "dept": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "approve_fast_pilot",
+          "costThb": 80000,
+          "factors": [
+            "ops_lv",
+            "mkt_lv",
+            "cash_buffer"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 12,
+                "days": 14
+              },
+              {
+                "op": "trust",
+                "value": 10,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 6,
+                "days": 10
+              },
+              {
+                "op": "trust",
+                "value": 5,
+                "archetype": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": -35000
+              },
+              {
+                "op": "trust",
+                "value": 3,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -50000
+              },
+              {
+                "op": "trust",
+                "value": -6,
+                "archetype": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "veto_proposal",
+          "factors": [
+            "lead",
+            "board_trust"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 2,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": -5,
+                "archetype": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "trust",
+                "value": -12,
+                "archetype": "all"
+              },
+              {
+                "op": "hq_morale",
+                "value": -5,
+                "dept": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -12,
+                "archetype": "all"
+              },
+              {
+                "op": "hq_morale",
+                "value": -5,
+                "dept": "all"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hq_tax_audit_notice",
+      "target": "company",
+      "options": [
+        {
+          "id": "hire_tax_auditor",
+          "costThb": 60000,
+          "factors": [
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 40000
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cash",
+                "value": -25000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -50000
+              }
+            ]
+          }
+        },
+        {
+          "id": "internal_acct_handle",
+          "costThb": 10000,
+          "factors": [
+            "acct_lv",
+            "hq_morale"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "hq_morale",
+                "value": 6,
+                "dept": "all"
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "chain",
+                "chainId": "tax_backpay_chain",
+                "delay": [
+                  7,
+                  14
+                ]
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "tax_backpay_chain",
+                "delay": [
+                  7,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "delay_submission",
+          "factors": [
+            "acct_lv",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "cash",
+                "value": -20000
+              }
+            ],
+            "side": [
+              {
+                "op": "chain",
+                "chainId": "tax_backpay_chain",
+                "delay": [
+                  7,
+                  12
+                ]
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "tax_backpay_chain",
+                "delay": [
+                  7,
+                  12
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "central_kitchen_bottleneck",
+      "target": "company",
+      "gate": "branches3",
+      "options": [
+        {
+          "id": "overtime_extra_fleet",
+          "costThb": 45000,
+          "factors": [
+            "ops_lv",
+            "purchasing_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 7
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "cook_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -20000
+              },
+              {
+                "op": "cook_pct",
+                "value": -5,
+                "days": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "local_branch_buy",
+          "costThb": 15000,
+          "factors": [
+            "purchasing_lv",
+            "qc"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cost_pct",
+                "value": 5,
+                "days": 5
+              }
+            ],
+            "plan": [
+              {
+                "op": "cost_pct",
+                "value": 12,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -8,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "supplier_shortage_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "throttle_supply",
+          "factors": [
+            "ops_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 3
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -12,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 5
+              },
+              {
+                "op": "chain",
+                "chainId": "supplier_shortage_chain",
+                "delay": [
+                  5,
+                  8
+                ]
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 5
+              },
+              {
+                "op": "chain",
+                "chainId": "supplier_shortage_chain",
+                "delay": [
+                  5,
+                  8
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "acquired_branch_culture_clash",
+      "target": "company",
+      "gate": "acquired",
+      "options": [
+        {
+          "id": "training_and_bonus",
+          "costThb": 50000,
+          "factors": [
+            "ops_lv",
+            "hq_morale",
+            "lead"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 20,
+                "days": 14
+              },
+              {
+                "op": "hq_morale",
+                "value": 12,
+                "dept": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 10
+              },
+              {
+                "op": "hq_morale",
+                "value": 6,
+                "dept": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "hq_morale",
+                "value": 2,
+                "dept": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "cook_pct",
+                "value": -10,
+                "days": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "keep_local_flex",
+          "factors": [
+            "neg",
+            "ops_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "hq_morale",
+                "value": 8,
+                "dept": "all"
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -8,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "enforce_strict_sop",
+          "factors": [
+            "ops_lv",
+            "iso"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cook_pct",
+                "value": 10,
+                "days": 7
+              }
+            ],
+            "plan": [
+              {
+                "op": "hq_morale",
+                "value": -8,
+                "dept": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "hq_morale",
+                "value": -15,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 10
+              }
+            ],
+            "bad": [
+              {
+                "op": "hq_morale",
+                "value": -15,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "exclusive_mall_anchor_deal",
+      "target": "company",
+      "options": [
+        {
+          "id": "sign_exclusive",
+          "costThb": 150000,
+          "factors": [
+            "mkt_lv",
+            "brand_stars",
+            "cash_buffer"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 22,
+                "days": 21
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 14,
+                "days": 14
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 14
+              },
+              {
+                "op": "cash",
+                "value": -30000
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": 3,
+                "days": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "negotiate_non_exclusive",
+          "costThb": 75000,
+          "factors": [
+            "neg",
+            "brand_stars"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 16,
+                "days": 14
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 14
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": 5,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": 75000
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline_deal",
+          "factors": [],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "rival_price_war",
+      "target": "company",
+      "options": [
+        {
+          "id": "launch_value_campaign",
+          "costThb": 90000,
+          "factors": [
+            "mkt_lv",
+            "rnd_lv",
+            "taste"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 18,
+                "days": 14
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 10
+              }
+            ],
+            "side": [],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "match_price_cut",
+          "factors": [
+            "purchasing_lv",
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 12,
+                "days": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "cost_pct",
+                "value": 10,
+                "days": 10
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": -60000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -110000
+              },
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "hold_brand_price",
+          "factors": [
+            "brand_stars",
+            "qc"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -6,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 10
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "analyst_earnings_pressure",
+      "target": "company",
+      "gate": "listed",
+      "options": [
+        {
+          "id": "investor_briefing",
+          "costThb": 120000,
+          "factors": [
+            "acct_lv",
+            "mkt_lv",
+            "public_listed"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 12,
+                "archetype": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": 10,
+                "days": 14
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": 6,
+                "archetype": "all"
+              }
+            ],
+            "side": [],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -8,
+                "archetype": "all"
+              },
+              {
+                "op": "chain",
+                "chainId": "stock_selloff_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "cost_cut_target",
+          "factors": [
+            "ops_lv",
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cost_pct",
+                "value": -8,
+                "days": 21
+              },
+              {
+                "op": "trust",
+                "value": 8,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "cost_pct",
+                "value": -5,
+                "days": 14
+              },
+              {
+                "op": "hq_morale",
+                "value": -5,
+                "dept": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "hq_morale",
+                "value": -10,
+                "dept": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "hq_morale",
+                "value": -12,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "long_term_stance",
+          "factors": [
+            "brand_stars",
+            "board_trust"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 5,
+                "archetype": "all"
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "trust",
+                "value": -6,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "chain",
+                "chainId": "stock_selloff_chain",
+                "delay": [
+                  5,
+                  8
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "short_seller_rumor",
+      "target": "company",
+      "gate": "listed",
+      "options": [
+        {
+          "id": "third_party_audit_pr",
+          "costThb": 180000,
+          "factors": [
+            "iso",
+            "gmp",
+            "qc",
+            "mkt_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 15,
+                "days": 14
+              },
+              {
+                "op": "trust",
+                "value": 10,
+                "archetype": "all"
+              }
+            ],
+            "plan": [],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 5
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "legal_statement",
+          "costThb": 70000,
+          "factors": [
+            "acct_lv",
+            "neg",
+            "public_listed"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -5,
+                "days": 5
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -12,
+                "days": 7
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 10
+              },
+              {
+                "op": "chain",
+                "chainId": "stock_selloff_chain",
+                "delay": [
+                  5,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ignore_rumor",
+          "factors": [
+            "brand_stars",
+            "iso"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 10
+              },
+              {
+                "op": "chain",
+                "chainId": "stock_selloff_chain",
+                "delay": [
+                  5,
+                  8
+                ]
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 10
+              },
+              {
+                "op": "chain",
+                "chainId": "stock_selloff_chain",
+                "delay": [
+                  5,
+                  8
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "institutional_esg_mandate",
+      "target": "company",
+      "gate": "listed",
+      "options": [
+        {
+          "id": "full_green_upgrade",
+          "costThb": 250000,
+          "factors": [
+            "ops_lv",
+            "purchasing_lv",
+            "iso"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 15,
+                "days": 21
+              },
+              {
+                "op": "trust",
+                "value": 15,
+                "archetype": "all"
+              },
+              {
+                "op": "cash",
+                "value": 150000
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 14
+              },
+              {
+                "op": "trust",
+                "value": 10,
+                "archetype": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "cost_pct",
+                "value": 6,
+                "days": 14
+              },
+              {
+                "op": "trust",
+                "value": 5,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -60000
+              }
+            ]
+          }
+        },
+        {
+          "id": "phased_green_plan",
+          "costThb": 80000,
+          "factors": [
+            "neg",
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 14
+              },
+              {
+                "op": "trust",
+                "value": 8,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": 4,
+                "archetype": "all"
+              }
+            ],
+            "side": [],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -4,
+                "archetype": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline_mandate",
+          "factors": [
+            "board_trust"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [
+              {
+                "op": "trust",
+                "value": -6,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -6,
+                "archetype": "all"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "overseas_labor_regulation",
+      "target": "any_op",
+      "options": [
+        {
+          "id": "comply_and_automate",
+          "costThb": 180000,
+          "factors": [
+            "ops_lv",
+            "overseas_count"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 12,
+                "days": 21
+              }
+            ],
+            "plan": [],
+            "side": [],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -45000
+              }
+            ]
+          }
+        },
+        {
+          "id": "adjust_shift_hours",
+          "costThb": 20000,
+          "factors": [
+            "ops_lv",
+            "acct_lv"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -6,
+                "days": 14
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -12,
+                "days": 14
+              }
+            ],
+            "bad": [
+              {
+                "op": "hq_morale",
+                "value": -10,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -15,
+                "days": 14
+              }
+            ]
+          }
+        },
+        {
+          "id": "absorb_wage_cost",
+          "costThb": 120000,
+          "factors": [
+            "cash_buffer",
+            "overseas_count"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "hq_morale",
+                "value": 10,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": 6,
+                "days": 14
+              }
+            ],
+            "plan": [
+              {
+                "op": "hq_morale",
+                "value": 10,
+                "dept": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": 6,
+                "days": 14
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": -40000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -40000
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "overseas_local_taste_mismatch",
+      "target": "any_op",
+      "options": [
+        {
+          "id": "rd_local_menu",
+          "costThb": 120000,
+          "factors": [
+            "rnd_lv",
+            "localized",
+            "taste"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 25,
+                "days": 21
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 14,
+                "days": 14
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": 5,
+                "days": 10
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -8,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "authentic_story_mkt",
+          "costThb": 60000,
+          "factors": [
+            "mkt_lv",
+            "brand_stars"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "sales_pct",
+                "value": 18,
+                "days": 14
+              }
+            ],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 10
+              }
+            ],
+            "side": [],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "keep_original_recipe",
+          "factors": [
+            "taste",
+            "brand_stars"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [
+              {
+                "op": "sales_pct",
+                "value": -8,
+                "days": 10
+              }
+            ],
+            "side": [
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 14
+              }
+            ],
+            "bad": [
+              {
+                "op": "sales_pct",
+                "value": -18,
+                "days": 14
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "overseas_franchise_inquiry",
+      "target": "any_op",
+      "options": [
+        {
+          "id": "sign_strict_franchise",
+          "costThb": 100000,
+          "factors": [
+            "iso",
+            "qc",
+            "neg",
+            "overseas_count"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 650000
+              },
+              {
+                "op": "sales_pct",
+                "value": 15,
+                "days": 21
+              }
+            ],
+            "plan": [
+              {
+                "op": "cash",
+                "value": 450000
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": 300000
+              },
+              {
+                "op": "cash",
+                "value": -80000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -150000
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "joint_venture_pilot",
+          "costThb": 200000,
+          "factors": [
+            "acct_lv",
+            "ops_lv",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": 500000
+              },
+              {
+                "op": "trust",
+                "value": 10,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "cash",
+                "value": 320000
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": 150000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -100000
+              }
+            ]
+          }
+        },
+        {
+          "id": "decline_keep_owned",
+          "factors": [
+            "brand_stars"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 3,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": 3,
+                "archetype": "all"
+              }
+            ],
+            "side": [],
+            "bad": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tax_backpay_chain",
+      "target": "company",
+      "followUpOnly": true,
+      "options": [
+        {
+          "id": "pay_full_now",
+          "costThb": 180000,
+          "factors": [
+            "cash_buffer"
+          ],
+          "outcomes": {
+            "great": [],
+            "plan": [],
+            "side": [],
+            "bad": []
+          }
+        },
+        {
+          "id": "appeal_with_lawyer",
+          "costThb": 55000,
+          "factors": [
+            "acct_lv",
+            "neg"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "cash",
+                "value": -60000
+              }
+            ],
+            "plan": [
+              {
+                "op": "cash",
+                "value": -100000
+              }
+            ],
+            "side": [
+              {
+                "op": "cash",
+                "value": -180000
+              }
+            ],
+            "bad": [
+              {
+                "op": "cash",
+                "value": -180000
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "stock_selloff_chain",
+      "target": "company",
+      "gate": "listed",
+      "followUpOnly": true,
+      "options": [
+        {
+          "id": "buyback_and_brief",
+          "costThb": 300000,
+          "factors": [
+            "cash_buffer",
+            "acct_lv",
+            "mkt_lv"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": 10,
+                "archetype": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": 8,
+                "days": 10
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": 4,
+                "archetype": "all"
+              }
+            ],
+            "side": [
+              {
+                "op": "trust",
+                "value": -5,
+                "archetype": "all"
+              }
+            ],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -5,
+                "archetype": "all"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wait_next_quarter",
+          "factors": [
+            "board_trust",
+            "public_listed"
+          ],
+          "outcomes": {
+            "great": [
+              {
+                "op": "trust",
+                "value": -2,
+                "archetype": "all"
+              }
+            ],
+            "plan": [
+              {
+                "op": "trust",
+                "value": -12,
+                "archetype": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 10
+              }
+            ],
+            "side": [
+              {
+                "op": "trust",
+                "value": -12,
+                "archetype": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 10
+              }
+            ],
+            "bad": [
+              {
+                "op": "trust",
+                "value": -12,
+                "archetype": "all"
+              },
+              {
+                "op": "sales_pct",
+                "value": -10,
+                "days": 10
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "chains": {
+    "contract_dispute": {
+      "effects": [
+        {
+          "op": "sales_pct",
+          "value": -20,
+          "days": 30
+        },
+        {
+          "op": "cash",
+          "value": -500000
+        }
+      ]
+    },
+    "signature_hit_chain": {
+      "effects": [
+        {
+          "op": "dine_pct",
+          "value": 20,
+          "days": 7
+        },
+        {
+          "op": "morale",
+          "value": 5,
+          "who": "all"
+        }
+      ]
+    },
+    "breakdown_peak_chain": {
+      "followUpIncidentId": "breakdown_peak_chain"
+    },
+    "viral_backlash_chain": {
+      "followUpIncidentId": "viral_backlash_chain"
+    },
+    "tax_backpay_chain": {
+      "followUpIncidentId": "tax_backpay_chain"
+    },
+    "stock_selloff_chain": {
+      "followUpIncidentId": "stock_selloff_chain"
+    },
+    "supplier_shortage_chain": {
+      "effects": [
+        {
+          "op": "sales_pct",
+          "value": -15,
+          "days": 7
+        },
+        {
+          "op": "cost_pct",
+          "value": 10,
+          "days": 7
+        }
+      ]
+    }
+  }
+}

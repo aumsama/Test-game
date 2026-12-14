@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "northern_food",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "north_khao_soi_chicken",
+      "displayNameTh": "ข้าวซอยไก่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "egg_noodles",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "khao_soi_paste",
+          "quantity": 24,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pickled_mustard",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 140,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_khanom_chin_nam_ngiao",
+      "displayNameTh": "ขนมจีนน้ำเงี้ยว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "rice_vermicelli",
+          "quantity": 115,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 50,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "pork_blood_curd",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "nam_ngiao_paste",
+          "quantity": 26,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_cotton_flower",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 160,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_gaeng_hang_lay_pork",
+      "displayNameTh": "แกงฮังเลหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 85,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "hang_lay_paste",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ginger",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "peanut",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pickled_garlic",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 50,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_sai_ua_sticky_rice",
+      "displayNameTh": "ไส้อั่ว",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 95,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "sausage_casing",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "galangal",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "turmeric_root",
+          "quantity": 1.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 1.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 2,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 0.7,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_nam_prik_noom_veg",
+      "displayNameTh": "น้ำพริกหนุ่มกับผักจิ้ม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "green_chili",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cabbage",
+          "quantity": 65,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_nam_prik_aong_veg",
+      "displayNameTh": "น้ำพริกอ่องกับผักสด",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 60,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "nam_prik_aong_paste",
+          "quantity": 24,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cabbage",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_gaeng_khae_chicken",
+      "displayNameTh": "แกงแคไก่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "chicken_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "flowering_cabbage",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "acacia_shoot",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "khae_paste",
+          "quantity": 23,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 150,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_lap_moo_khua",
+      "displayNameTh": "ลาบหมูคั่ว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 105,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "northern_lap_spices",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 7,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_gaeng_ho_pork",
+      "displayNameTh": "แกงโฮะหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 55,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "glass_noodle",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "bamboo_shoot",
+          "quantity": 55,
+          "unit": "g",
+          "optionGroups": [
+            "sour"
+          ]
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cabbage",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "hang_lay_paste",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_jor_phak_kad_ribs",
+      "displayNameTh": "จอผักกาดซี่โครงหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_spare_rib",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "flowering_cabbage",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fermented_soybean",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 170,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_khao_soi_beef",
+      "displayNameTh": "ข้าวซอยเนื้อตุ๋นพริกคั่ว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "egg_noodles",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "beef_stew_cut",
+          "quantity": 55,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coconut_milk",
+          "quantity": 65,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "khao_soi_paste",
+          "quantity": 21,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pickled_mustard",
+          "quantity": 17,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 145,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 9,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_sai_ua_fried_rice",
+      "displayNameTh": "ข้าวผัดไส้อั่วน้ำพริกหนุ่ม",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "jasmine_rice",
+          "quantity": 145,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "green_chili",
+          "quantity": 38,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 71,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "sausage_casing",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 1.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 11,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 4.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "galangal",
+          "quantity": 1.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "turmeric_root",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 2.5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 10.5,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "sea_salt",
+          "quantity": 0.5,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_khanom_chin_nam_ngiao_crispy_pork",
+      "displayNameTh": "ขนมจีนน้ำเงี้ยวหมูกรอบ",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "rice_vermicelli",
+          "quantity": 115,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 35,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "crispy_pork",
+          "quantity": 46,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "nam_ngiao_paste",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_cotton_flower",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_soybean",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 160,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 4,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_khao_jee_hang_lay",
+      "displayNameTh": "ข้าวเหนียวจี่ไส้แกงฮังเล",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 95,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 60,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "hang_lay_paste",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "ginger",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tamarind_paste",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "peanut",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pickled_garlic",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 32,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "north_khua_ho_grilled_pork",
+      "displayNameTh": "คั่วโฮะหมูย่าง",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 80,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "glass_noodle",
+          "quantity": 34,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "bamboo_shoot",
+          "quantity": 48,
+          "unit": "g",
+          "optionGroups": [
+            "sour"
+          ]
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cabbage",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "hang_lay_paste",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 11,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 8,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    }
+  ]
+}

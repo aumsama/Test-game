@@ -1,0 +1,13 @@
+Resource ID,Category,Tier,Display Name,Purchase Unit,Pieces per Pack,Pack Weight (g),Pack Price (THB),Cost per Piece (THB),ProductPreference Bonus,Storage Class,Quality Points,Expiry,Notes
+packaging_box_foam_t1,Box,Tier 1,กล่องโฟม,pack,100,500,50,0.5,0,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_box_clear_plastic_t2,Box,Tier 2,กล่องพลาสติกใส,pack,100,500,80,0.8,1,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_box_kraft_t3,Box,Tier 3,กล่องกระดาษคราฟต์,pack,100,500,120,1.2,2,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_box_bagasse_t4,Box,Tier 4,กล่องชานอ้อยรักษ์โลก,pack,100,500,200,2,3,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_cup_thin_plastic_t1,Cup,Tier 1,แก้วพลาสติกบาง,pack,100,500,50,0.5,0,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_cup_rigid_plastic_t2,Cup,Tier 2,แก้วพลาสติกแข็ง,pack,100,500,80,0.8,1,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_cup_coated_paper_t3,Cup,Tier 3,แก้วกระดาษเคลือบ,pack,100,500,120,1.2,2,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_cup_pla_t4,Cup,Tier 4,แก้วรักษ์โลก PLA,pack,100,500,200,2,3,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_bag_thin_plastic_t1,Bag,Tier 1,ถุงพลาสติกบาง,pack,100,500,30,0.3,0,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_bag_thick_plastic_t2,Bag,Tier 2,ถุงพลาสติกหนา,pack,100,500,50,0.5,1,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_bag_kraft_paper_t3,Bag,Tier 3,ถุงกระดาษคราฟต์,pack,100,500,100,1,2,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ
+packaging_bag_art_print_t4,Bag,Tier 4,ถุงกระดาษอาร์ตพิมพ์ลาย,pack,100,500,180,1.8,3,Dry,0,None,1 ชิ้น = 5 g; 1 แพ็ก = 100 ชิ้น = 500 g; ไม่มีวันหมดอายุ

@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-131 random events (Aum 2026-12-02, master list /mnt/project-files/aum2-events/random-events-full-v2.md)",
+  "rules": {
+    "maxActiveRandom": 5,
+    "repeatCooldownDays": 7,
+    "majorRepeatCooldownDays": 21,
+    "graceDays": 7,
+    "demandFloorPct": 40,
+    "demandCeilingPct": 180,
+    "wageRequest": { "moraleBelow": 45, "chancePct": 50, "cooldownDays": 15, "raiseThb": 50, "acceptMorale": 2, "refuseMorale": -5 },
+    "rentRaise": { "everyDays": 365, "pct": 5, "warnDays": 30 },
+    "harvestFactorPct": 70,
+    "harvestDays": 120
+  },
+  "weather": {
+    "types": ["sunny", "normal", "drizzle", "thunderstorm", "heavy_rain", "storm", "typhoon", "hail", "hot", "cold", "fog", "dust", "smog"],
+    "defaultRegion": "central",
+    "regions": [
+      { "id": "central", "nameTh": "ภาคกลาง กรุงเทพฯ และปริมณฑล", "datasetRegions": ["กรุงเทพมหานครและปริมณฑล", "ภาคกลาง"], "months": [
+        {"sunny": 22, "normal": 30, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 20, "fog": 8, "dust": 8, "smog": 12},
+        {"sunny": 22, "normal": 30, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 20, "fog": 8, "dust": 8, "smog": 12},
+        {"sunny": 25, "normal": 20, "drizzle": 0, "thunderstorm": 7, "heavy_rain": 2, "storm": 1, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 8, "smog": 6},
+        {"sunny": 26, "normal": 25, "drizzle": 2, "thunderstorm": 10, "heavy_rain": 2, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 2, "smog": 0},
+        {"sunny": 26, "normal": 25, "drizzle": 2, "thunderstorm": 10, "heavy_rain": 2, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 2, "smog": 0},
+        {"sunny": 17, "normal": 29, "drizzle": 17, "thunderstorm": 12, "heavy_rain": 21, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 29, "drizzle": 17, "thunderstorm": 12, "heavy_rain": 21, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 29, "drizzle": 17, "thunderstorm": 12, "heavy_rain": 21, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 26, "drizzle": 17, "thunderstorm": 12, "heavy_rain": 21, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 26, "drizzle": 17, "thunderstorm": 12, "heavy_rain": 21, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 22, "normal": 39, "drizzle": 4, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 15, "fog": 8, "dust": 8, "smog": 4},
+        {"sunny": 22, "normal": 30, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 20, "fog": 8, "dust": 8, "smog": 12}
+      ] },
+      { "id": "north", "nameTh": "ภาคเหนือ", "datasetRegions": ["ภาคเหนือ"], "months": [
+        {"sunny": 18, "normal": 20, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 35, "fog": 12, "dust": 9, "smog": 6},
+        {"sunny": 15, "normal": 26, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 20, "fog": 8, "dust": 12, "smog": 19},
+        {"sunny": 15, "normal": 20, "drizzle": 0, "thunderstorm": 5, "heavy_rain": 2, "storm": 1, "typhoon": 0, "hail": 1, "hot": 25, "cold": 0, "fog": 0, "dust": 12, "smog": 19},
+        {"sunny": 15, "normal": 18, "drizzle": 2, "thunderstorm": 8, "heavy_rain": 2, "storm": 2, "typhoon": 0, "hail": 2, "hot": 30, "cold": 0, "fog": 0, "dust": 9, "smog": 12},
+        {"sunny": 26, "normal": 26, "drizzle": 2, "thunderstorm": 9, "heavy_rain": 2, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 2, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 19, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 19, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 19, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 31, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 19, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 34, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 16, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 22, "normal": 35, "drizzle": 2, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 25, "fog": 12, "dust": 4, "smog": 0},
+        {"sunny": 18, "normal": 23, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 35, "fog": 12, "dust": 8, "smog": 4}
+      ] },
+      { "id": "northeast", "nameTh": "ภาคตะวันออกเฉียงเหนือ", "datasetRegions": ["ภาคตะวันออกเฉียงเหนือ"], "months": [
+        {"sunny": 22, "normal": 19, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 30, "fog": 9, "dust": 11, "smog": 9},
+        {"sunny": 22, "normal": 32, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 15, "fog": 9, "dust": 11, "smog": 11},
+        {"sunny": 22, "normal": 13, "drizzle": 0, "thunderstorm": 7, "heavy_rain": 2, "storm": 1, "typhoon": 0, "hail": 1, "hot": 38, "cold": 0, "fog": 0, "dust": 9, "smog": 7},
+        {"sunny": 22, "normal": 16, "drizzle": 3, "thunderstorm": 11, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 2, "hot": 38, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 26, "normal": 19, "drizzle": 3, "thunderstorm": 11, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 1, "hot": 32, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 13, "heavy_rain": 18, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 13, "heavy_rain": 18, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 32, "drizzle": 16, "thunderstorm": 13, "heavy_rain": 18, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 23, "drizzle": 18, "thunderstorm": 13, "heavy_rain": 22, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 27, "drizzle": 18, "thunderstorm": 13, "heavy_rain": 18, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 22, "normal": 33, "drizzle": 4, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 20, "fog": 9, "dust": 9, "smog": 3},
+        {"sunny": 22, "normal": 23, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 30, "fog": 9, "dust": 9, "smog": 7}
+      ] },
+      { "id": "east", "nameTh": "ภาคตะวันออก", "datasetRegions": ["ภาคตะวันออก"], "months": [
+        {"sunny": 22, "normal": 55, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 10, "fog": 4, "dust": 5, "smog": 4},
+        {"sunny": 22, "normal": 55, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 10, "fog": 4, "dust": 5, "smog": 4},
+        {"sunny": 25, "normal": 28, "drizzle": 0, "thunderstorm": 7, "heavy_rain": 2, "storm": 1, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 4, "smog": 2},
+        {"sunny": 26, "normal": 21, "drizzle": 3, "thunderstorm": 11, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 26, "normal": 21, "drizzle": 3, "thunderstorm": 11, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 17, "normal": 19, "drizzle": 20, "thunderstorm": 13, "heavy_rain": 27, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 19, "drizzle": 20, "thunderstorm": 13, "heavy_rain": 27, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 19, "drizzle": 20, "thunderstorm": 13, "heavy_rain": 27, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 16, "drizzle": 18, "thunderstorm": 13, "heavy_rain": 29, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 20, "drizzle": 18, "thunderstorm": 13, "heavy_rain": 25, "storm": 7, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 22, "normal": 58, "drizzle": 4, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 8, "fog": 4, "dust": 4, "smog": 0},
+        {"sunny": 22, "normal": 55, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 10, "fog": 4, "dust": 5, "smog": 4}
+      ] },
+      { "id": "west", "nameTh": "ภาคตะวันตก", "datasetRegions": ["ภาคตะวันตก"], "months": [
+        {"sunny": 22, "normal": 33, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 22, "fog": 9, "dust": 7, "smog": 7},
+        {"sunny": 22, "normal": 33, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 22, "fog": 9, "dust": 7, "smog": 7},
+        {"sunny": 25, "normal": 24, "drizzle": 0, "thunderstorm": 7, "heavy_rain": 2, "storm": 1, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 7, "smog": 3},
+        {"sunny": 26, "normal": 22, "drizzle": 3, "thunderstorm": 10, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 26, "normal": 22, "drizzle": 3, "thunderstorm": 10, "heavy_rain": 3, "storm": 2, "typhoon": 0, "hail": 1, "hot": 30, "cold": 0, "fog": 0, "dust": 3, "smog": 0},
+        {"sunny": 17, "normal": 27, "drizzle": 17, "thunderstorm": 13, "heavy_rain": 22, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 27, "drizzle": 17, "thunderstorm": 13, "heavy_rain": 22, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 17, "normal": 27, "drizzle": 17, "thunderstorm": 13, "heavy_rain": 22, "storm": 4, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 25, "drizzle": 17, "thunderstorm": 13, "heavy_rain": 22, "storm": 7, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 16, "normal": 25, "drizzle": 17, "thunderstorm": 13, "heavy_rain": 22, "storm": 7, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 22, "normal": 37, "drizzle": 4, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 15, "fog": 9, "dust": 9, "smog": 4},
+        {"sunny": 22, "normal": 33, "drizzle": 0, "thunderstorm": 0, "heavy_rain": 0, "storm": 0, "typhoon": 0, "hail": 0, "hot": 0, "cold": 22, "fog": 9, "dust": 7, "smog": 7}
+      ] },
+      { "id": "south_gulf", "nameTh": "ภาคใต้ฝั่งอ่าวไทย", "datasetRegions": ["ภาคใต้"], "months": [
+        {"sunny": 8, "normal": 35, "drizzle": 16, "thunderstorm": 9, "heavy_rain": 25, "storm": 6, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 28, "normal": 36, "drizzle": 7, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 20, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 28, "normal": 36, "drizzle": 7, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 20, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 28, "normal": 36, "drizzle": 7, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 20, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 20, "normal": 38, "drizzle": 15, "thunderstorm": 11, "heavy_rain": 12, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 20, "normal": 38, "drizzle": 15, "thunderstorm": 11, "heavy_rain": 12, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 20, "normal": 38, "drizzle": 15, "thunderstorm": 11, "heavy_rain": 12, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 20, "normal": 38, "drizzle": 15, "thunderstorm": 11, "heavy_rain": 12, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 20, "normal": 38, "drizzle": 15, "thunderstorm": 11, "heavy_rain": 12, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 35, "drizzle": 16, "thunderstorm": 9, "heavy_rain": 25, "storm": 6, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 35, "drizzle": 16, "thunderstorm": 9, "heavy_rain": 25, "storm": 6, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 35, "drizzle": 16, "thunderstorm": 9, "heavy_rain": 25, "storm": 6, "typhoon": 1, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0}
+      ] },
+      { "id": "south_andaman", "nameTh": "ภาคใต้ฝั่งอันดามัน", "provinces": ["ภูเก็ต", "กระบี่", "พังงา", "ระนอง", "ตรัง", "สตูล"], "months": [
+        {"sunny": 32, "normal": 35, "drizzle": 6, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 18, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 32, "normal": 35, "drizzle": 6, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 18, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 32, "normal": 35, "drizzle": 6, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 18, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 32, "normal": 35, "drizzle": 6, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 18, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 8, "normal": 29, "drizzle": 18, "thunderstorm": 11, "heavy_rain": 28, "storm": 6, "typhoon": 0, "hail": 0, "hot": 0, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 18, "normal": 35, "drizzle": 16, "thunderstorm": 12, "heavy_rain": 15, "storm": 2, "typhoon": 0, "hail": 0, "hot": 2, "cold": 0, "fog": 0, "dust": 0, "smog": 0},
+        {"sunny": 32, "normal": 35, "drizzle": 6, "thunderstorm": 6, "heavy_rain": 3, "storm": 0, "typhoon": 0, "hail": 0, "hot": 18, "cold": 0, "fog": 0, "dust": 0, "smog": 0}
+      ] }
+    ],
+    "effects": {"hot": {"electricityPct": 20}},
+    "stories": {
+      "sunny": ["ฟ้าใสไม่มีเมฆเลย คนออกมาเดินเล่นกันเต็มถนน", "แดดกำลังดี ลมเย็นสบาย วันนี้น่าจะขายของได้คล่อง"],
+      "normal": ["ฟ้าครึ้มนิด ๆ แต่ไม่มีวี่แววว่าฝนจะตก", "อากาศธรรมดาเหมือนทุกวัน ไม่ร้อนไม่หนาว"],
+      "heavy_rain": ["ฝนเทลงมาตั้งแต่ตีห้า ถนนหน้าร้านมีน้ำขังเป็นแอ่ง", "เสียงฝนกระหน่ำหลังคาไม่หยุด คนส่วนใหญ่คงอยู่แต่ในบ้าน"],
+      "hot": ["ยังไม่เจ็ดโมงเช้าแต่ร้อนเหมือนเที่ยงวัน ใคร ๆ ก็มองหาของเย็น ๆ", "ข่าวเช้าบอกว่าวันนี้ร้อนที่สุดของเดือน ปรอทแตะ 40 องศา"],
+      "cold": ["ลมหนาวพัดมาตั้งแต่เมื่อคืน คนเดินผ่านหน้าร้านใส่เสื้อแขนยาวกันหมด", "เช้านี้หนาวจนเห็นไอจากลมหายใจ ของร้อน ๆ น่าจะขายดี"],
+      "storm": ["ฟ้าร้องคำรามทั้งคืน กรมอุตุนิยมวิทยาเตือนให้งดออกจากบ้านถ้าไม่จำเป็น", "ลมแรงจนป้ายร้านข้าง ๆ ปลิว ฝนยังไม่มีทีท่าว่าจะหยุด"],
+      "drizzle": ["ฝนตกปรอยๆ มาตั้งแต่เช้า ไม่หนักแต่ก็ไม่ยอมหยุด คนเดินถือร่มกันทั้งถนน", "ฟ้าสีเทาทั้งวัน ฝนพรำเบาๆ เป็นระยะ ถนนเปียกแต่ยังเดินทางได้สบาย"],
+      "thunderstorm": ["ตอนเช้าแดดยังออกอยู่ แต่ข่าวบอกว่าบ่ายนี้จะมีฝนฟ้าคะนอง ลูกค้าช่วงเย็นอาจหายไปบ้าง", "เมฆดำตั้งเค้ามาแต่ไกล ฟ้าร้องเป็นระยะ บ่ายๆ คงได้เจอฝนหนักสักชั่วโมงสองชั่วโมง"],
+      "typhoon": ["กรมอุตุนิยมวิทยาประกาศเตือนพายุไต้ฝุ่นเข้า ลมแรงและฝนตกหนักทั้งวัน ร้านส่วนใหญ่ในซอยปิดกันหมด", "พายุลูกใหญ่พัดเข้าฝั่งเมื่อคืน ต้นไม้ล้มขวางถนนหลายจุด คนแทบไม่ออกจากบ้าน"],
+      "hail": ["อากาศร้อนอบอ้าวมาหลายวัน จู่ๆ ก็มีพายุฤดูร้อนพร้อมลูกเห็บตกกระหน่ำหลังคา", "ลูกเห็บก้อนเท่าเม็ดลูกแก้วตกลงมาเต็มถนน ใครๆ ก็หลบอยู่ในบ้านรอให้หยุดก่อน"],
+      "fog": ["เช้านี้หมอกลงบางๆ ทั่วเมือง รถเปิดไฟหน้ากันตั้งแต่หกโมง อากาศเย็นสดชื่น", "หมอกขาวคลุมถนนตอนเช้า กว่าจะจางก็เกือบเก้าโมง คนออกจากบ้านช้ากว่าปกติ"],
+      "dust": ["ค่าฝุ่น PM2.5 เริ่มขึ้นสีส้ม ท้องฟ้าดูหม่นๆ หลายคนเริ่มใส่หน้ากากออกจากบ้าน", "แอปเช็กฝุ่นแจ้งเตือนว่าค่าฝุ่นเกินมาตรฐาน คนที่ไม่จำเป็นก็ออกจากบ้านน้อยลงหน่อย"],
+      "smog": ["ท้องฟ้าขมุกขมัว ค่าฝุ่นขึ้นสีแดง คนออกจากบ้านเท่าที่จำเป็น", "หน้ากากอนามัยกลับมาขายดีอีกครั้ง หมอกควันปกคลุมทั้งเมือง"]
+    }
+  },
+  "harvest": [
+    { "parentIngredientId": "holy_basil", "startMonth": 6, "startDay": 1 },
+    { "parentIngredientId": "chili", "startMonth": 12, "startDay": 1 },
+    { "parentIngredientId": "garlic", "startMonth": 2, "startDay": 1 },
+    { "parentIngredientId": "watermelon", "startMonth": 1, "startDay": 1 },
+    { "parentIngredientId": "mango", "startMonth": 3, "startDay": 1 },
+    { "parentIngredientId": "coconut", "startMonth": 3, "startDay": 1 },
+    { "parentIngredientId": "pineapple", "startMonth": 4, "startDay": 1 },
+    { "parentIngredientId": "kiwi", "startMonth": 5, "startDay": 1 },
+    { "parentIngredientId": "dragonfruit", "startMonth": 6, "startDay": 1 },
+    { "parentIngredientId": "banana", "startMonth": 8, "startDay": 1 },
+    { "parentIngredientId": "avocado", "startMonth": 8, "startDay": 1 },
+    { "parentIngredientId": "orange", "startMonth": 10, "startDay": 1 },
+    { "parentIngredientId": "strawberry", "startMonth": 12, "startDay": 1 }
+  ],
+  "supplyCategories": [
+    { "id": "fruit", "nameTh": "ผลไม้", "parents": ["banana", "mango", "watermelon", "pineapple", "strawberry", "orange", "dragonfruit", "avocado", "coconut", "kiwi", "green_mango", "guava", "jackfruit", "makrut_lime_fruit", "calamansi", "passion_fruit_pulp"] },
+    { "id": "meat", "nameTh": "เนื้อสัตว์และไข่", "parents": ["pork_meat", "chicken_meat", "egg", "beef_meat", "chicken_thigh", "crispy_pork", "pork_blood_curd", "pork_spare_rib", "sausage_casing", "shrimp"] },
+    { "id": "vegetable", "nameTh": "ผักและสมุนไพร", "parents": ["holy_basil", "chili", "garlic", "acacia_shoot", "bamboo_shoot", "cabbage", "chinese_kale", "coriander", "cucumber", "dill", "flowering_cabbage", "galangal", "ginger", "green_chili", "green_papaya", "kaffir_lime_leaf", "lemongrass", "lime", "mint_leaf", "napa_cabbage", "onion", "pumpkin", "shallot", "spring_onion", "thai_basil", "thai_eggplant", "tomato", "water_spinach", "wood_ear_mushroom", "yanang_leaf", "yardlong_bean"] },
+    { "id": "dairy", "nameTh": "นมและครีม", "parents": ["milk_base", "cream_cheese", "whipped_cream", "evaporated_milk", "sweetened_condensed_milk", "yogurt"] }
+  ],
+  "calendar": [
+    {
+      "id": "new_year", "icon": "festival_holiday", "nameTh": "วันขึ้นปีใหม่", "tone": "mixed", "startMonth": 12, "startDay": 31, "durationDays": 2, "warnDays": 5,
+      "effects": {"dineInDemandPct": 40, "deliveryDemandPct": -15},
+      "effectTh": "วันขึ้นปีใหม่ ลูกค้าหน้าร้านเพิ่มขึ้น 40% แต่ยอดสั่งเดลิเวอรี่ลดลง 15%",
+      "warnTh": "อีก {days} วันจะถึงวันขึ้นปีใหม่ ลูกค้าหน้าร้านจะเพิ่มขึ้น 40% ควรเตรียมวัตถุดิบในคลังและพนักงานให้พร้อม",
+      "stories": ["ลูกค้าหน้าร้านเพิ่มขึ้นมาก แต่ยอดสั่งเดลิเวอรี่ลดลง"]
+    },
+    {
+      "id": "childrens_day", "icon": "festival_holiday", "nameTh": "วันเด็กแห่งชาติ", "tone": "good", "startMonth": 1, "startDay": 10, "durationDays": 2, "warnDays": 3,
+      "effects": {"dineInDemandPct": 20, "businessMultipliers": {"dessert_cafe": 35, "smoothie": 35}},
+      "effectTh": "วันเด็กแห่งชาติ ลูกค้าหน้าร้านเพิ่มขึ้น 20% ร้านขนมหวานและน้ำปั่นเพิ่มขึ้น 35%",
+      "warnTh": "อีก {days} วันจะถึงวันเด็กแห่งชาติ ลูกค้าครอบครัวจะออกมานอกบ้านมากขึ้น ร้านขนมหวานและน้ำปั่นจะขายดีขึ้น 35%",
+      "stories": ["ครอบครัวพาเด็กออกนอกบ้าน ร้านขนมหวานและน้ำปั่นขายดีขึ้นมาก"]
+    },
+    {
+      "id": "chinese_new_year", "icon": "festival_holiday", "nameTh": "วันตรุษจีน", "tone": "mixed", "yearlyRandomRange": {"month": 2, "from": 1, "to": 10}, "durationDays": 3, "warnDays": 5,
+      "effects": {"dineInDemandPct": 25, "deliveryDemandPct": 10, "categoryPricePct": {"meat": 25, "fruit": 25}},
+      "effectTh": "วันตรุษจีน ลูกค้าหน้าร้านเพิ่มขึ้น 25% แต่ราคาเนื้อสัตว์และผลไม้ในตลาดแพงขึ้น 25%",
+      "warnTh": "อีก {days} วันจะถึงวันตรุษจีน ราคาเนื้อสัตว์และผลไม้ในตลาดจะแพงขึ้น 25% ควรซื้อวัตถุดิบเก็บไว้ล่วงหน้า",
+      "stories": ["ราคาเนื้อสัตว์และผลไม้แพงขึ้น 25% แต่ลูกค้ากลุ่มครอบครัวเพิ่มขึ้น"]
+    },
+    {
+      "id": "valentines_day", "icon": "festival_holiday", "nameTh": "วันวาเลนไทน์", "tone": "good", "startMonth": 2, "startDay": 14, "durationDays": 1, "warnDays": 3,
+      "effects": {"dineInDemandPct": 10, "deliveryDemandPct": 5, "businessMultipliers": {"dessert_cafe": 45, "coffee": 45, "smoothie": 45}},
+      "effectTh": "วันวาเลนไทน์ ร้านกาแฟ ขนมหวาน และน้ำปั่นมีลูกค้าเพิ่มขึ้น 45% ส่วนร้านอาหารทั่วไปเพิ่มขึ้น 10%",
+      "warnTh": "อีก {days} วันจะถึงวันวาเลนไทน์ ร้านกาแฟ ขนมหวาน และน้ำปั่นจะมีลูกค้าเพิ่มขึ้น 45%",
+      "stories": ["ร้านกาแฟ ขนมหวาน และน้ำปั่นมีลูกค้าเพิ่มขึ้นมาก"]
+    },
+    {
+      "id": "summer_break", "icon": "wx_hot", "nameTh": "ช่วงปิดเทอมและอากาศร้อน", "tone": "mixed", "startMonth": 3, "startDay": 20, "durationDays": 7, "warnDays": 3,
+      "effects": {"dineInDemandPct": -10, "deliveryDemandPct": 20, "businessMultipliers": {"smoothie": 30, "dessert_cafe": 30, "coffee": 30}},
+      "effectTh": "ช่วงปิดเทอมและอากาศร้อน ร้านน้ำปั่น กาแฟ และขนมหวานมีลูกค้าเพิ่มขึ้น 30% ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 20%",
+      "warnTh": "อีก {days} วันจะเข้าสู่ช่วงปิดเทอมและอากาศร้อน ร้านน้ำปั่น กาแฟ และขนมหวานจะมีลูกค้าเพิ่มขึ้น 30%",
+      "stories": ["อากาศร้อนจัด ร้านเครื่องดื่มและยอดสั่งเดลิเวอรี่เพิ่มขึ้น ย่านสำนักงานเงียบลง"]
+    },
+    {
+      "id": "songkran", "icon": "festival_holiday", "nameTh": "เทศกาลสงกรานต์", "tone": "mixed", "startMonth": 4, "startDay": 13, "durationDays": 3, "warnDays": 5,
+      "effects": {"businessMultipliers": {"northern_food": 20, "isan_food": 20, "smoothie": 20}, "areaModifier": {"bangkokOfficePct": -30, "provincialPct": 50}},
+      "effectTh": "เทศกาลสงกรานต์ ต่างจังหวัดและแหล่งท่องเที่ยวมีลูกค้าเพิ่มขึ้น 50% ส่วนย่านสำนักงานในกรุงเทพฯ ลดลง 30%",
+      "warnTh": "อีก {days} วันจะถึงเทศกาลสงกรานต์ ต่างจังหวัดจะมีลูกค้าเพิ่มขึ้น 50% แต่ย่านสำนักงานในกรุงเทพฯ จะลดลง 30%",
+      "stories": ["ต่างจังหวัดมีลูกค้าเพิ่มขึ้นมาก แต่ย่านสำนักงานในกรุงเทพฯ เงียบลง"]
+    },
+    {
+      "id": "labor_day", "icon": "festival_holiday", "nameTh": "วันแรงงานแห่งชาติ", "tone": "good", "startMonth": 5, "startDay": 1, "durationDays": 1, "warnDays": 3,
+      "effects": {"dineInDemandPct": 20, "deliveryDemandPct": 10},
+      "effectTh": "วันแรงงานแห่งชาติ ลูกค้าหน้าร้านเพิ่มขึ้น 20% และยอดสั่งเดลิเวอรี่เพิ่มขึ้น 10%",
+      "warnTh": "อีก {days} วันจะถึงวันแรงงานแห่งชาติ ลูกค้าหน้าร้านจะเพิ่มขึ้น 20% และยอดสั่งเดลิเวอรี่เพิ่มขึ้น 10%",
+      "stories": ["วันหยุดกลางสัปดาห์ ลูกค้าหน้าร้านและยอดสั่งเดลิเวอรี่เพิ่มขึ้น"]
+    },
+    {
+      "id": "back_to_school", "icon": "retail_shop", "nameTh": "ช่วงเปิดเทอมใหญ่", "tone": "good", "startMonth": 5, "startDay": 15, "durationDays": 5, "warnDays": 3,
+      "effects": {"dineInDemandPct": 15, "deliveryDemandPct": 15, "businessMultipliers": {"boxed_meal": 30, "pork_skewer": 30, "made_to_order": 30}},
+      "effectTh": "ช่วงเปิดเทอมใหญ่ ร้านข้าวกล่อง หมูปิ้ง และอาหารตามสั่งมีลูกค้าเพิ่มขึ้น 30% และยอดสั่งเดลิเวอรี่เพิ่มขึ้น 15%",
+      "warnTh": "อีก {days} วันจะเปิดเทอมใหญ่ ร้านข้าวกล่อง หมูปิ้ง และอาหารตามสั่งจะมีลูกค้าเพิ่มขึ้น 30%",
+      "stories": ["อาหารจานด่วนช่วงเช้าและกลางวันขายดีขึ้นมาก"]
+    },
+    {
+      "id": "midyear_sale", "icon": "economic_stimulus", "nameTh": "ช่วงลดราคากลางปี", "tone": "good", "startMonth": 6, "startDay": 15, "durationDays": 5, "warnDays": 3,
+      "effects": {"dineInDemandPct": 25, "deliveryDemandPct": 5, "businessMultipliers": {"coffee": 20, "dessert_cafe": 20}, "priceToleranceBonusPct": 5},
+      "effectTh": "ช่วงลดราคากลางปี ลูกค้าหน้าร้านเพิ่มขึ้น 25% ร้านกาแฟและขนมหวานเพิ่มขึ้น 20% และลูกค้ายอมรับราคาสูงขึ้นได้ 5%",
+      "warnTh": "อีก {days} วันจะถึงช่วงลดราคากลางปี ย่านการค้าจะมีลูกค้าเพิ่มขึ้น 25% ร้านกาแฟและขนมหวานเพิ่มขึ้น 20%",
+      "stories": ["ย่านการค้ามีลูกค้ามากขึ้น ร้านกาแฟและขนมหวานขายดีขึ้น"]
+    },
+    {
+      "id": "buddhist_lent", "icon": "festival_holiday", "nameTh": "วันหยุดยาวเข้าพรรษา", "tone": "good", "startMonth": 7, "startDay": 18, "durationDays": 4, "warnDays": 3,
+      "effects": {"dineInDemandPct": 25, "businessMultipliers": {"northern_food": 20, "isan_food": 20, "made_to_order": 20}},
+      "effectTh": "วันหยุดยาวเข้าพรรษา ต่างจังหวัดมีลูกค้าเพิ่มขึ้น 25% ร้านอาหารเหนือ อาหารอีสาน และอาหารตามสั่งเพิ่มขึ้น 20%",
+      "warnTh": "อีก {days} วันจะถึงวันหยุดยาวเข้าพรรษา ต่างจังหวัดจะมีลูกค้าเพิ่มขึ้น 25% และร้านอาหารไทยพื้นถิ่นจะขายดีขึ้น",
+      "stories": ["คนเดินทางไปต่างจังหวัด อาหารไทยและอาหารพื้นถิ่นขายดีขึ้น"]
+    },
+    {
+      "id": "mothers_day", "icon": "festival_holiday", "nameTh": "วันแม่แห่งชาติ", "tone": "good", "startMonth": 8, "startDay": 12, "durationDays": 2, "warnDays": 3,
+      "effects": {"dineInDemandPct": 35, "deliveryDemandPct": -10, "businessMultipliers": {"made_to_order": 15, "isan_food": 15, "northern_food": 15, "dessert_cafe": 15}},
+      "effectTh": "วันแม่แห่งชาติ ลูกค้าหน้าร้านเพิ่มขึ้น 35% แต่ยอดสั่งเดลิเวอรี่ลดลง 10%",
+      "warnTh": "อีก {days} วันจะถึงวันแม่แห่งชาติ ลูกค้ากลุ่มครอบครัวจะมาทานที่ร้านมากขึ้น 35% ควรเตรียมวัตถุดิบให้พร้อม",
+      "stories": ["ครอบครัวพากันมาทานอาหารที่ร้าน อาหารจานหลักขายดีขึ้นมาก"]
+    },
+    {
+      "id": "monsoon_exams", "icon": "wx_heavy_rain", "nameTh": "ช่วงหน้าฝนและสอบปลายภาค", "tone": "mixed", "startMonth": 9, "startDay": 15, "durationDays": 7, "warnDays": 3,
+      "effects": {"dineInDemandPct": -15, "deliveryDemandPct": 35, "businessMultipliers": {"coffee": 25, "boxed_meal": 25}},
+      "effectTh": "ช่วงฝนตกชุกและสอบปลายภาค ลูกค้าหน้าร้านลดลง 15% แต่ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 35% ร้านกาแฟและข้าวกล่องเพิ่มขึ้น 25%",
+      "warnTh": "อีก {days} วันจะเข้าสู่ช่วงฝนตกชุกและสอบปลายภาค หน้าร้านจะลดลง 15% แต่ยอดสั่งเดลิเวอรี่จะเพิ่มขึ้น 35%",
+      "stories": ["หน้าร้านลดลง แต่ยอดสั่งเดลิเวอรี่ ร้านกาแฟ และข้าวกล่องเพิ่มขึ้น"]
+    },
+    {
+      "id": "vegetarian_fest", "icon": "health_trend", "nameTh": "เทศกาลกินเจ", "tone": "mixed", "startMonth": 10, "startDay": 1, "durationDays": 9, "warnDays": 5,
+      "effects": {"businessMultipliers": {"pork_skewer": -30, "isan_food": -25, "northern_food": -20, "smoothie": 25, "coffee": 25, "dessert_cafe": 25}, "categoryPricePct": {"vegetable": 20}},
+      "effectTh": "เทศกาลกินเจ ราคาผักและเต้าหู้แพงขึ้น 20% ร้านหมูปิ้งลดลง 30% อาหารอีสานลดลง 25% อาหารเหนือลดลง 20% แต่ร้านน้ำปั่น กาแฟ และขนมหวานเพิ่มขึ้น 25%",
+      "warnTh": "อีก {days} วันจะถึงเทศกาลกินเจนาน 9 วัน ราคาผักและเต้าหู้จะแพงขึ้น 20% และร้านเนื้อสัตว์จะมีลูกค้าลดลง",
+      "stories": ["นาน 9 วัน ราคาผักแพงขึ้น ร้านเนื้อสัตว์ยอดขายลดลง ร้านเครื่องดื่มและขนมหวานเพิ่มขึ้น"]
+    },
+    {
+      "id": "halloween", "icon": "festival_holiday", "nameTh": "วันฮาโลวีนและปิดเทอมเล็ก", "tone": "good", "startMonth": 10, "startDay": 30, "durationDays": 2, "warnDays": 3,
+      "effects": {"dineInDemandPct": 25, "deliveryDemandPct": 10, "businessMultipliers": {"dessert_cafe": 30, "smoothie": 30, "isan_food": 30}},
+      "effectTh": "วันฮาโลวีนและปิดเทอมเล็ก ลูกค้าหน้าร้านเพิ่มขึ้น 25% ร้านขนมหวาน น้ำปั่น และอาหารอีสานเพิ่มขึ้น 30%",
+      "warnTh": "อีก {days} วันจะถึงวันฮาโลวีนและช่วงปิดเทอมเล็ก ช่วงเย็นลูกค้าจะเพิ่มขึ้น 25% ร้านขนมหวาน น้ำปั่น และอาหารอีสานเพิ่มขึ้น 30%",
+      "stories": ["ช่วงเย็นลูกค้ามากขึ้น ร้านขนมหวาน น้ำปั่น และอาหารอีสานขายดีขึ้น"]
+    },
+    {
+      "id": "double_11", "icon": "shopping_basket", "nameTh": "วันลดราคา 11 พฤศจิกายน", "tone": "mixed", "startMonth": 11, "startDay": 11, "durationDays": 1, "warnDays": 3,
+      "effects": {"deliveryDemandPct": 60, "deliveryMarkupPenaltyMult": 1.5},
+      "effectTh": "วันลดราคา 11 พฤศจิกายน ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 60% ร้านที่ตั้งราคาเดลิเวอรี่สูงกว่าหน้าร้านเกิน 15% จะเสียลูกค้ามากเป็นพิเศษ",
+      "warnTh": "อีก {days} วันจะถึงวันลดราคา 11 พฤศจิกายน ยอดสั่งเดลิเวอรี่จะเพิ่มขึ้น 60% หากตั้งราคาเดลิเวอรี่สูงกว่าหน้าร้านเกิน 15% ยอดสั่งจะลดลงมาก",
+      "stories": ["ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 60% แต่ลูกค้าเปรียบเทียบราคาหนักกว่าปกติ"]
+    },
+    {
+      "id": "loy_krathong", "icon": "festival_holiday", "nameTh": "วันลอยกระทง", "tone": "good", "startMonth": 11, "startDay": 15, "durationDays": 1, "warnDays": 3,
+      "effects": {"dineInDemandPct": 40, "deliveryDemandPct": -10, "businessMultipliers": {"pork_skewer": 20, "smoothie": 20, "isan_food": 20}},
+      "effectTh": "วันลอยกระทง ลูกค้าหน้าร้านเพิ่มขึ้น 40% ร้านหมูปิ้ง น้ำปั่น และอาหารอีสานเพิ่มขึ้น 20% ยอดสั่งเดลิเวอรี่ลดลง 10%",
+      "warnTh": "อีก {days} วันจะถึงวันลอยกระทง ช่วงเย็นและค่ำลูกค้าหน้าร้านจะเพิ่มขึ้น 40% ควรเปิดร้านช่วงค่ำให้เต็มเวลา",
+      "stories": ["ช่วงเย็นและค่ำลูกค้าหน้าร้านเพิ่มขึ้นมาก เปิดร้านช่วงค่ำได้ยอดขายดี"]
+    },
+    {
+      "id": "fathers_day", "icon": "festival_holiday", "nameTh": "วันพ่อแห่งชาติ", "tone": "good", "startMonth": 12, "startDay": 5, "durationDays": 1, "warnDays": 3,
+      "effects": {"dineInDemandPct": 30, "deliveryDemandPct": -10, "businessMultipliers": {"made_to_order": 15, "isan_food": 15, "northern_food": 15, "dessert_cafe": 15}},
+      "effectTh": "วันพ่อแห่งชาติ ลูกค้าหน้าร้านเพิ่มขึ้น 30% แต่ยอดสั่งเดลิเวอรี่ลดลง 10%",
+      "warnTh": "อีก {days} วันจะถึงวันพ่อแห่งชาติ ลูกค้ากลุ่มครอบครัวจะมาทานที่ร้านมากขึ้น 30% ควรเตรียมวัตถุดิบให้พร้อม",
+      "stories": ["ครอบครัวพากันมาทานอาหารที่ร้าน อาหารจานหลักขายดีขึ้นมาก"]
+    },
+    {
+      "id": "year_end_peak", "icon": "tourism_peak", "nameTh": "ช่วงท่องเที่ยวส่งท้ายปี", "tone": "mixed", "startMonth": 12, "startDay": 24, "durationDays": 7, "warnDays": 5,
+      "effects": {"dineInDemandPct": 35, "deliveryDemandPct": 20, "businessMultipliers": {"all": 10}, "categoryPricePct": {"all": 15}},
+      "effectTh": "ช่วงท่องเที่ยวส่งท้ายปี ลูกค้าหน้าร้านเพิ่มขึ้น 35% ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 20% แต่ราคาวัตถุดิบหลักในตลาดแพงขึ้น 15%",
+      "warnTh": "อีก {days} วันจะเข้าสู่ช่วงท่องเที่ยวส่งท้ายปีนาน 7 วัน ลูกค้าจะเพิ่มขึ้นทุกประเภท แต่วัตถุดิบหลักในตลาดจะแพงขึ้น 15%",
+      "stories": ["ลูกค้าเพิ่มขึ้นมากทุกประเภทธุรกิจ แต่วัตถุดิบหลักแพงขึ้น 15%"]
+    },
+    {
+      "id": "payday", "icon": "payday", "nameTh": "วันเงินเดือนออก", "tone": "good", "monthlyDay": 28, "durationDays": 3, "warnDays": 1,
+      "effects": {"dineInDemandPct": 20, "deliveryDemandPct": 20, "priceToleranceBonusPct": 5},
+      "effectTh": "วันเงินเดือนออก ลูกค้าเพิ่มขึ้น 20% ทั้งหน้าร้านและยอดสั่งเดลิเวอรี่ และลูกค้ายอมรับราคาสูงขึ้นได้ 5%",
+      "warnTh": "พรุ่งนี้วันเงินเดือนออก ลูกค้าจะเพิ่มขึ้น 20% ทั้งหน้าร้านและยอดสั่งเดลิเวอรี่",
+      "stories": ["เกิดทุกวันที่ 28 ถึง 30 ของเดือน ลูกค้าเพิ่มขึ้นและยอมรับราคาได้ดีขึ้น"]
+    },
+    {
+      "id": "election", "icon": "election_policy", "nameTh": "วันเลือกตั้ง", "tone": "good", "yearlyRandomInMonth": 3, "durationDays": 1, "warnDays": 5,
+      "effects": {"dineInDemandPct": 15, "deliveryDemandPct": 10},
+      "effectTh": "วันเลือกตั้ง ลูกค้าหน้าร้านเพิ่มขึ้น 15% และยอดสั่งเดลิเวอรี่เพิ่มขึ้น 10%",
+      "warnTh": "อีก {days} วันจะถึงวันเลือกตั้ง ลูกค้าในย่านชุมชนจะออกมานอกบ้านมากขึ้น",
+      "stories": ["สุ่มเกิดปีละ 1 วัน ย่านชุมชนมีลูกค้าเพิ่มขึ้น"]
+    }
+  ],
+  "permanent": [
+    {
+      "id": "rent_raise", "icon": "rent", "nameTh": "ค่าเช่าสถานที่ขึ้น", "tone": "bad",
+      "effectTh": "ค่าเช่าร้านขึ้น 5% ตั้งแต่วันนี้เป็นต้นไป",
+      "stories": ["เจ้าของห้องแถวแวะมาบอกว่าครบปีแล้ว ค่าเช่าต้องขยับขึ้นตามสัญญา", "จดหมายจากเจ้าของที่มาถึงร้าน แจ้งปรับค่าเช่ารอบใหม่ตามรอบสัญญาปีต่อปี"]
+    },
+    {
+      "id": "interest_change", "icon": "interest_rate", "nameTh": "ธนาคารปรับอัตราดอกเบี้ย", "tone": "mixed", "chancePct": 0.3, "warnDays": 7,
+      "effectTh": "ดอกเบี้ยเงินกู้ก้อนใหม่ {direction} 1% ต่อปี หนี้เดิมเท่าเดิม",
+      "stories": ["ข่าวเศรษฐกิจรายงานว่าธนาคารกลางประชุมนโยบายการเงิน ผลคือดอกเบี้ย{direction}", "พนักงานธนาคารโทรมาแจ้งว่าอีกไม่กี่วันอัตราดอกเบี้ยเงินกู้ใหม่จะ{direction}"]
+    },
+    {
+      "id": "labor_claim", "icon": "tax_law", "nameTh": "คำสั่งกรมสวัสดิการและคุ้มครองแรงงาน", "tone": "bad",
+      "effectTh": "ชำระค่าชดเชยและค่าปรับรวม {totalThb} บาท (กำลังใจพนักงานสำนักงานใหญ่ −5)",
+      "stories": [
+        "กรมสวัสดิการและคุ้มครองแรงงาน ได้รับการร้องเรียนจาก คุณ{name} (อดีตพนักงาน{department}) ว่าบริษัทของคุณเลิกจ้างไม่เป็นธรรม เจ้าหน้าที่ตรวจสอบแล้วมีคำสั่งให้ชำระค่าชดเชยเป็นเงิน {severanceThb} บาท พร้อม ค่าปรับตามกฎหมาย {fineThb} บาท (รวม {totalThb} บาท) ทันที (กำลังใจพนักงานสำนักงานใหญ่ −5)"
+      ]
+    },
+    {
+      "id": "mai_ipo_listed", "icon": "business_plan", "nameTh": "เข้าซื้อขายวันแรกในตลาดหลักทรัพย์ mai", "tone": "good",
+      "effectTh": "เปลี่ยนสถานะเป็นบริษัทมหาชนจำกัด เงินระดมทุน IPO เข้าบัญชีบริษัทแล้ว และลดดอกเบี้ยสินเชื่อธนาคารเพิ่ม 1%",
+      "stories": [
+        "ข่าวใหญ่แวดวงธุรกิจอาหาร! บริษัทของคุณลั่นระฆังเปิดซื้อขายวันแรกในตลาดหลักทรัพย์ mai สำเร็จ เงินระดมทุน IPO สุทธิเข้าบัญชีบริษัทเรียบร้อยแล้ว"
+      ]
+    },
+    {
+      "id": "mai_roadshow_cancelled", "icon": "tax_law", "nameTh": "ระงับคำขอยื่นเข้าตลาดหลักทรัพย์ mai ชั่วคราว", "tone": "bad",
+      "effectTh": "ยกเลิกช่วงโรดโชว์ ต้องแก้ไขปัญหาหนี้ค้างหรือคดีแรงงานให้เรียบร้อยก่อนยื่นไฟลิ่งใหม่",
+      "stories": [
+        "สำนักงาน ก.ล.ต. แจ้งระงับคำขอเข้าตลาดหลักทรัพย์ mai ระหว่างช่วงโรดโชว์ เนื่องจากตรวจพบหนี้ค้างชำระ เงินเดือนค้างจ่าย หรือคดีแรงงานที่ยังไม่ครบกำหนด"
+      ]
+    },
+    {
+      "id": "mai_bond_default", "icon": "tax_law", "nameTh": "ผิดนัดชำระดอกเบี้ยหรือเงินต้นหุ้นกู้", "tone": "bad",
+      "effectTh": "ราคาหุ้นร่วงติดพื้น 15% ติดป้ายเตือน C ทันที และความไว้วางใจบอร์ดลด 15 แต้ม",
+      "stories": [
+        "บริษัทไม่สามารถชำระดอกเบี้ยหรือคืนเงินต้นหุ้นกู้ตามกำหนด ตลาดหลักทรัพย์ mai ขึ้นเครื่องหมาย C ทันที ราคาหุ้นร่วงลงแตะระดับต่ำสุดของวัน"
+      ]
+    },
+    {
+      "id": "mai_sec_fine", "icon": "tax_law", "nameTh": "ค่าปรับส่งงบการเงินล่าช้าจาก ก.ล.ต.", "tone": "bad",
+      "effectTh": "ฝ่ายบัญชีดูแลสาขาไม่ครบ 100% ในรอบไตรมาส ถูกปรับ 200,000 บาทและกดดันราคาหุ้น",
+      "stories": [
+        "สำนักงาน ก.ล.ต. มีคำสั่งปรับบริษัท 200,000 บาท เนื่องจากฝ่ายบัญชีจัดทำงบการเงินรายไตรมาสครอบคลุมสาขาไม่ครบทั้งหมด"
+      ]
+    },
+    {
+      "id": "mai_c_warning", "icon": "tax_law", "nameTh": "ตลาดหลักทรัพย์ขึ้นเครื่องหมายเตือน C", "tone": "bad",
+      "effectTh": "ระงับสิทธิ์เพิ่มทุน PO ออกหุ้นกู้ใหม่ และพักสิทธิ์ลดดอกเบี้ยธนาคาร 1% จนกว่าจะแก้ไขครบทุกเงื่อนไข",
+      "stories": [
+        "ตลาดหลักทรัพย์ mai ประกาศขึ้นเครื่องหมาย C เพื่อเตือนนักลงทุน ควรเร่งแก้ไขปัญหาหนี้หุ้นกู้ ฐานะการเงิน หรือสัดส่วนผู้ถือหุ้นรายย่อยให้กลับมาปกติ"
+      ]
+    },
+    {
+      "id": "mai_c_cleared", "icon": "business_plan", "nameTh": "ปลดเครื่องหมายเตือน C สำเร็จ", "tone": "good",
+      "effectTh": "คืนสิทธิ์เพิ่มทุน PO ออกหุ้นกู้ และส่วนลดดอกเบี้ยสินเชื่อธนาคาร 1% ตามปกติ",
+      "stories": [
+        "ตลาดหลักทรัพย์ mai ประกาศปลดเครื่องหมาย C ของบริษัทแล้ว หลังฐานะการเงินและการปฏิบัติตามเกณฑ์กลับมาครบถ้วนตามปกติ"
+      ]
+    }
+  ],
+  "random": [
+    {
+      "id": "food_festival", "group": "customer", "scope": "branch", "icon": "food_festival", "nameTh": "งานเทศกาลอาหาร", "tone": "good", "durationDays": 2, "warnDays": 3, "chancePct": 8, "exclusiveTags": ["demand_up"],
+      "effects": { "trafficPct": { "all": 30 }, "segmentPct": { "food_enthusiast": 20 } },
+      "effectTh": "คนผ่านทำเลเพิ่มขึ้น 30% และนักชิมอยากซื้อเพิ่มอีก 20%",
+      "stories": ["ป้ายงานเทศกาลอาหารติดเต็มเสาไฟ อีกสามวันคนทั้งเมืองจะมารวมกันที่นี่", "นักชิมในกลุ่มออนไลน์นัดกันมาตะลุยกินงานนี้ ร้านที่อยู่ใกล้งานได้เปรียบเต็ม ๆ"]
+    },
+    {
+      "id": "sports_event", "group": "customer", "scope": "branch", "icon": "sports_event", "nameTh": "มหกรรมกีฬา", "tone": "good", "durationDays": 1, "warnDays": 3, "chancePct": 5, "exclusiveTags": ["demand_up"],
+      "effects": { "trafficPct": { "commercial": 25, "community": 25 } },
+      "effectTh": "ย่านการค้าและชุมชนคนเพิ่ม 25%",
+      "stories": ["คืนนี้นัดชิงชนะเลิศ ร้านไหนมีทีวีเปิดเชียร์ คนแน่นแน่นอน", "แฟนบอลใส่เสื้อทีมเดินกันเต็มถนน หิวกันตั้งแต่ก่อนเตะ"]
+    },
+    {
+      "id": "tourism_peak", "group": "customer", "scope": "province", "icon": "tourism_peak", "nameTh": "ท่องเที่ยวคึกคัก", "tone": "good", "durationDays": 7, "warnDays": 2, "chancePct": 5, "exclusiveTags": ["demand_up"],
+      "monthChance": { "months": [11, 12, 1, 2], "pct": 12 },
+      "effects": { "segmentPct": { "tourist": 30 } },
+      "effectTh": "นักท่องเที่ยวมาเพิ่ม 30%",
+      "stories": ["รถทัวร์จอดเรียงหน้าซอย นักท่องเที่ยวถือแผนที่เดินหาของกินกันทั้งวัน", "ไกด์ทัวร์แวะถามว่าร้านไหนอร่อย นักท่องเที่ยวช่วงนี้มากกว่าปกติเยอะ"]
+    },
+    {
+      "id": "economic_stimulus", "group": "customer", "scope": "country", "icon": "economic_stimulus", "nameTh": "มาตรการกระตุ้นเศรษฐกิจ", "tone": "good", "durationDays": 7, "warnDays": 3, "chancePct": 3, "exclusiveTags": ["demand_up"],
+      "effects": { "segmentPct": { "all": 10, "lower_income_family": 20, "blue_collar": 20 } },
+      "effectTh": "ลูกค้าทุกกลุ่มอยากซื้อเพิ่ม 10% ครอบครัวชนชั้นล่างและผู้ใช้แรงงานเพิ่ม 20%",
+      "stories": ["รัฐแจกเงินช่วยค่าครองชีพแล้ว คนแถวนี้มีเงินในกระเป๋ามากขึ้น", "โครงการช่วยจ่ายค่าอาหารรอบใหม่เริ่มแล้ว ลูกค้าเดินเข้าร้านพร้อมรอยยิ้ม"]
+    },
+    {
+      "id": "market_down", "group": "customer", "scope": "country", "icon": "market_down", "nameTh": "ตลาดซบเซา", "tone": "bad", "durationDays": 5, "warnDays": 0, "chancePct": 4, "exclusiveTags": ["demand_down"],
+      "effects": { "segmentPct": { "all": -10 } },
+      "effectTh": "ลูกค้าทุกกลุ่มอยากซื้อลดลง 10%",
+      "stories": ["ช่วงนี้ใคร ๆ ก็บ่นว่าเงินไม่พอใช้ คนเดินผ่านหน้าร้านแต่ไม่ค่อยแวะ", "ร้านข้าง ๆ บอกว่ายอดขายตกทั้งซอย ทุกคนประหยัดกันหมด"]
+    },
+    {
+      "id": "economic_crisis", "group": "customer", "scope": "country", "icon": "economic_crisis", "nameTh": "วิกฤตเศรษฐกิจ", "tone": "bad", "durationDays": 7, "warnDays": 1, "chancePct": 1, "exclusiveTags": ["demand_down"], "majorCooldown": true,
+      "effects": { "segmentPct": { "all": -20 } },
+      "effectTh": "ลูกค้าทุกกลุ่มอยากซื้อลดลง 20%",
+      "stories": ["ข่าวด่วน บริษัทใหญ่หลายแห่งประกาศลดคน คนในย่านเริ่มรัดเข็มขัด", "ตลาดหุ้นร่วงหนัก ทุกบ้านคุยกันแต่เรื่องเก็บเงิน"]
+    },
+    {
+      "id": "epidemic", "group": "customer", "scope": "country", "icon": "epidemic_health", "nameTh": "โรคระบาดและสุขภาพ", "tone": "bad", "durationDays": 7, "warnDays": 1, "chancePct": 1, "exclusiveTags": ["demand_down"], "majorCooldown": true,
+      "conditions": { "awayFromHolidaysDays": 7 },
+      "effects": { "trafficPct": { "all": -30 }, "segmentOverridePct": { "health_conscious": -10 } },
+      "effectTh": "คนผ่านทำเลลดลง 30% คนรักสุขภาพลดแค่ 10%",
+      "stories": ["ไข้หวัดสายพันธุ์ใหม่ระบาด กระทรวงสาธารณสุขขอให้เลี่ยงที่ชุมชน", "โรงเรียนหลายแห่งสั่งปิดชั่วคราว ถนนเงียบลงทันตา"]
+    },
+    {
+      "id": "health_trend", "group": "customer", "scope": "country", "icon": "health_trend", "nameTh": "กระแสรักสุขภาพ", "tone": "good", "durationDays": 7, "warnDays": 0, "chancePct": 6,
+      "effects": { "segmentPct": { "health_conscious": 30 }, "businessPct": { "smoothie": 10 } },
+      "effectTh": "คนรักสุขภาพมาเพิ่ม 30% ร้านน้ำปั่นมีลูกค้าเพิ่มอีก 10%",
+      "stories": ["ดาราดังโพสต์ว่ากินผักผลไม้ทุกวัน คนทั้งโซเชียลแห่ทำตาม", "ฟิตเนสใกล้ ๆ ร้านจัดแคมเปญ 30 วันหุ่นดี คนรักสุขภาพเดินผ่านร้านเพียบ"]
+    },
+    {
+      "id": "viral_trend", "group": "customer", "scope": "branch", "icon": "viral_trend", "nameTh": "กระแสไวรัล", "tone": "good", "durationDays": 3, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["demand_up"],
+      "conditions": { "needsMenu": true },
+      "effects": { "segmentPct": { "all": 20 }, "viralPreferenceBonus": 10 },
+      "effectTh": "ลูกค้าเพิ่มขึ้น 20% และสั่ง{menu}บ่อยขึ้น",
+      "stories": ["มีคนถ่ายคลิป{menu}ของ{shop}ลงโซเชียล ยอดวิวทะลุแสนในคืนเดียว", "แท็ก{shop}ขึ้นเทรนด์ ทุกคนอยากลอง{menu}ให้ได้"]
+    },
+    {
+      "id": "high_competition", "group": "customer", "scope": "branch", "icon": "high_competition", "nameTh": "การแข่งขันสูง", "tone": "bad", "durationDays": 7, "warnDays": 2, "chancePct": 4, "exclusiveTags": ["demand_down"],
+      "effects": { "competitorDelta": 1 },
+      "effectTh": "มีร้านคู่แข่งเพิ่มในทำเล 1 ร้าน",
+      "stories": ["ร้านใหม่หัวมุมถนนติดป้ายว่าอีกสองวันจะเปิด ขายของคล้าย ๆ เรา", "มีคนมาวัดพื้นที่ห้องแถวข้าง ๆ ได้ยินว่าจะเปิดร้านแบบเดียวกัน"]
+    },
+    {
+      "id": "traffic_jam", "group": "customer", "scope": "branch", "icon": "traffic_jam", "nameTh": "จราจรติดขัด", "tone": "bad", "durationDays": 1, "warnDays": 1, "chancePct": 7, "exclusiveTags": ["demand_down"],
+      "effects": { "trafficPct": { "all": -30 } },
+      "effectTh": "คนผ่านทำเลลดลง 30%",
+      "stories": ["พรุ่งนี้เขตปิดถนนซ่อมท่อทั้งวัน รถติดยาว คนผ่านทำเลคงน้อยลง", "มีงานวิ่งมาราธอนผ่านถนนเส้นหลัก ถนนปิดเป็นช่วง ๆ ทั้งวัน"]
+    },
+    {
+      "id": "flood", "group": "customer", "scope": "province", "icon": "flood", "nameTh": "น้ำท่วม", "tone": "bad", "durationDays": 2, "warnDays": 1, "chancePct": 1.5, "exclusiveTags": ["demand_down"], "majorCooldown": true,
+      "conditions": { "startWeatherIn": ["heavy_rain", "storm", "typhoon"] },
+      "regionChance": {"central": {"months": [9, 10, 11], "pct": 2.5}, "north": {"months": [8, 9], "pct": 1.5}, "northeast": {"months": [9, 10], "pct": 1.5}, "east": {"months": [7, 8, 9], "pct": 1.5}, "west": {"months": [9, 10], "pct": 1.5}, "south_gulf": {"months": [11, 12, 1], "pct": 2}, "south_andaman": {"months": [6, 7, 8, 9], "pct": 1.5}},
+      "effects": { "closedDays": 2 },
+      "effectTh": "ร้านเปิดขายไม่ได้ 2 วัน",
+      "stories": ["ฝนตกติดกันจนน้ำเอ่อล้นเข้าซอย ต้องยกของขึ้นที่สูงแล้วปิดร้านก่อน", "ข่าวด่วน เขื่อนเร่งระบายน้ำ ถนนหน้าร้านน้ำสูงถึงเข่า"]
+    },
+    {
+      "id": "earthquake", "group": "customer", "scope": "province", "icon": "earthquake", "nameTh": "แผ่นดินไหว", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 0.5, "exclusiveTags": ["shop_closed"], "majorCooldown": true,
+      "effects": { "trafficPct": { "all": -30 } },
+      "effectTh": "คนผ่านทำเลลดลง 30%",
+      "stories": ["ตึกสั่นไหวเมื่อเช้ามืด ทุกคนวิ่งออกมานอกอาคาร วันนี้คนออกจากบ้านน้อยลง", "แรงสั่นสะเทือนจากประเทศเพื่อนบ้านรู้สึกได้ถึงที่นี่ คนยังตกใจกันอยู่"]
+    },
+    {
+      "id": "long_queue", "group": "customer", "scope": "branch", "icon": "long_queue", "nameTh": "ลูกค้าแน่นและคิวยาว", "tone": "good", "durationDays": 1, "warnDays": 0, "chancePct": 10, "exclusiveTags": ["demand_up"],
+      "effects": { "segmentPct": { "all": 30 } },
+      "effectTh": "ลูกค้ามามากกว่าปกติ 30%",
+      "stories": ["ไม่รู้ใครบอกต่อ เช้านี้คิวหน้าร้านยาวถึงหน้าร้านข้าง ๆ", "รถรับส่งพนักงานโรงงานจอดหน้าร้าน คนลงมาต่อแถวกันทั้งคัน"]
+    },
+    {
+      "id": "ingredient_shortage", "group": "wholesale", "scope": "country", "icon": "ingredient_shortage", "nameTh": "วัตถุดิบขาดแคลน", "tone": "bad", "durationDays": 5, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["price_up"],
+      "effects": { "priceChangePct": 20 },
+      "effectTh": "ราคาวัตถุดิบในตลาดค้าส่งแพงขึ้น 20%",
+      "stories": ["แม่ค้าในตลาดบ่นกันทั้งแผง ของเข้ามาน้อยกว่าทุกวันครึ่งหนึ่ง ใครมาก่อนได้ก่อน", "รถส่งของจากต่างจังหวัดมาไม่ครบ แผงวัตถุดิบหลายแผงเหลือของแค่ครึ่งเดียว"]
+    },
+    {
+      "id": "inflation", "group": "wholesale", "scope": "country", "icon": "inflation", "nameTh": "เงินเฟ้อและของแพง", "tone": "bad", "durationDays": 7, "warnDays": 2, "chancePct": 5, "exclusiveTags": ["price_up"],
+      "effects": { "priceChangePct": 10 },
+      "effectTh": "ราคาวัตถุดิบในตลาดค้าส่งแพงขึ้น 10%",
+      "stories": ["ข่าวเช้ารายงานว่าเงินเฟ้อขึ้นสูงสุดในรอบปี พ่อค้าในตลาดเริ่มติดป้ายราคาใหม่", "ป้าแผงผักกระซิบว่าอีกสองวันจะขึ้นราคาทั้งตลาด ใครจะตุนของก็รีบหน่อย"]
+    },
+    {
+      "id": "fuel_cost", "group": "wholesale", "scope": "country", "icon": "fuel_transport_cost", "nameTh": "ค่าน้ำมันและขนส่ง", "tone": "bad", "durationDays": 5, "warnDays": 0, "chancePct": 6, "exclusiveTags": ["price_up"],
+      "effects": { "priceChangePct": 10 },
+      "effectTh": "ราคาวัตถุดิบในตลาดค้าส่งแพงขึ้น 10%",
+      "stories": ["ราคาน้ำมันขึ้นอีกแล้ว ค่ารถขนของก็ขึ้นตาม ราคาวัตถุดิบในตลาดเลยขยับตาม", "คนขับรถส่งของบ่นว่าเติมน้ำมันเต็มถังแพงขึ้นเกือบร้อย ทุกแผงเลยต้องบวกราคาเพิ่ม"]
+    },
+    {
+      "id": "exchange_rate", "group": "wholesale", "scope": "country", "icon": "exchange_rate", "nameTh": "อัตราแลกเปลี่ยน", "tone": "bad", "durationDays": 7, "warnDays": 2, "chancePct": 3,
+      "effects": { "priceChangePct": 5 },
+      "effectTh": "ราคาวัตถุดิบในตลาดค้าส่งแพงขึ้น 5%",
+      "stories": ["เงินบาทอ่อนค่าลง ของนำเข้าแพงขึ้น แผงเครื่องปรุงเริ่มปรับราคา", "ข่าวเศรษฐกิจบอกว่าค่าเงินผันผวน พ่อค้าส่งเตือนว่าราคาจะขึ้นนิดหน่อยอีกสองวัน"]
+    },
+    {
+      "id": "oversupply", "group": "wholesale", "scope": "country", "icon": "supply_demand", "nameTh": "ผลผลิตล้นตลาด", "tone": "good", "durationDays": 5, "warnDays": 2, "chancePct": 8, "exclusiveTags": ["price_down"],
+      "effects": { "priceChangePct": -15 },
+      "effectTh": "ราคาวัตถุดิบในตลาดค้าส่งถูกลง 15%",
+      "stories": ["ปีนี้ผลผลิตดีเกินคาด ของในตลาดล้นจนแม่ค้าต้องลดราคาเรียกลูกค้า", "ชาวสวนเอาของมาส่งเต็มคันรถ ตลาดค้าส่งประกาศลดราคาทั้งตลาดอีกสองวัน"]
+    },
+    {
+      "id": "late_delivery", "group": "wholesale", "scope": "country", "icon": "late_delivery", "nameTh": "ส่งสินค้าล่าช้า", "tone": "bad", "durationDays": 2, "warnDays": 0, "chancePct": 4,
+      "conditions": { "needsSupplyCategory": true },
+      "effects": { "unavailableCategory": true },
+      "effectTh": "ตลาดค้าส่งไม่มี{category}ขาย",
+      "stories": ["รถขนส่ง{category}เสียกลางทาง ของล็อตนี้จะมาถึงช้าไปสองวัน", "ด่านขนส่งตรวจเข้ม รถ{category}ติดค้างอยู่ แผงในตลาดว่างเปล่า"]
+    },
+    {
+      "id": "power_outage", "group": "shop", "scope": "branch", "icon": "power_outage", "nameTh": "ไฟดับ", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 1.5, "exclusiveTags": ["shop_closed"], "majorCooldown": true,
+      "monthChance": { "months": [6, 7, 8, 9, 10], "pct": 2.5 },
+      "conditions": { "shopCanOpen": true },
+      "effects": { "blockedHours": 2 },
+      "effectTh": "ร้านขายไม่ได้ช่วง {from} ถึง {to}",
+      "stories": ["หม้อแปลงไฟฟ้าหน้าซอยระเบิดดังปัง ไฟดับทั้งแถบ การไฟฟ้าบอกว่าซ่อมราว 2 ชั่วโมง", "ต้นไม้ล้มทับสายไฟ ร้านต้องหยุดขายช่วง {from} ถึง {to}"]
+    },
+    {
+      "id": "water_outage", "group": "shop", "scope": "branch", "icon": "water_outage", "nameTh": "น้ำไม่ไหล", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 1.5, "exclusiveTags": ["shop_closed"], "majorCooldown": true,
+      "conditions": { "shopCanOpen": true, "businesses": ["boxed_meal", "smoothie"] },
+      "effects": { "blockedHours": 3 },
+      "effectTh": "ร้านขายไม่ได้ช่วง {from} ถึง {to}",
+      "stories": ["การประปาซ่อมท่อแตก น้ำไม่ไหลช่วง {from} ถึง {to}", "เปิดก๊อกมามีแต่ลม ประกาศจากเขตบอกว่าน้ำจะกลับมาในอีกสามชั่วโมง"]
+    },
+    {
+      "id": "damaged_goods", "group": "shop", "scope": "branch", "icon": "damaged_goods", "nameTh": "สินค้าเสียหาย", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 1.5, "majorCooldown": true, "instant": true,
+      "hotWeatherChancePct": 2.5,
+      "conditions": { "needsFridgeStock": true },
+      "effects": { "fridgeWastePct": 10 },
+      "effectTh": "ของสดในตู้เย็นเสีย มูลค่า {amount} บาท",
+      "stories": ["เมื่อคืนตู้เย็นตัดไปพักหนึ่ง ของสดบางส่วนเสียต้องทิ้ง", "หนูแอบเข้ามากัดถุงวัตถุดิบในคลัง ต้องคัดทิ้งไปส่วนหนึ่ง"]
+    },
+    {
+      "id": "theft", "group": "shop", "scope": "branch", "icon": "theft", "nameTh": "โจรกรรมและขโมย", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 1, "majorCooldown": true, "instant": true,
+      "conditions": { "needsSalesYesterday": true },
+      "effects": { "cashLossPctOfYesterday": 5, "cashLossMaxThb": 1000 },
+      "effectTh": "เงินสดหายไป {amount} บาท",
+      "stories": ["เช้านี้พบว่ากุญแจลิ้นชักเก็บเงินถูกงัด เงินหายไป {amount} บาท", "กล้องวงจรปิดร้านข้าง ๆ เห็นคนแปลกหน้าป้วนเปี้ยนเมื่อคืน เงินในร้านหายไป {amount} บาท"]
+    },
+    {
+      "id": "energy_cost", "group": "shop", "scope": "country", "icon": "energy_cost", "nameTh": "ค่าไฟและพลังงาน", "tone": "bad", "durationDays": 7, "warnDays": 2, "chancePct": 4,
+      "effects": { "electricityPct": 15 },
+      "effectTh": "ค่าไฟของร้านแพงขึ้น 15%",
+      "stories": ["การไฟฟ้าประกาศปรับค่าไฟชั่วคราว เริ่มอีกสองวัน", "ค่าไฟฟ้าผันแปรขึ้นตามราคาก๊าซ บิลรอบนี้ต้องจ่ายแพงขึ้น"]
+    },
+    {
+      "id": "staff_sick", "group": "staff", "scope": "branch", "icon": "staff_tired", "nameTh": "พนักงานลาป่วย", "tone": "bad", "durationDays": 1, "warnDays": 0, "chancePct": 3, "exclusiveTags": ["morale_down"], "lowMoraleChancePct": 6,
+      "conditions": { "needsEmployees": true },
+      "effects": { "sick": true },
+      "effectTh": "{employee}ไม่มาทำงานวันนี้ และไม่ต้องจ่ายค่าจ้างวันนี้",
+      "stories": ["{employee}โทรมาตั้งแต่ตีห้า เสียงแหบ บอกว่าไข้ขึ้นขอลาหนึ่งวัน", "{employee}ส่งข้อความมาว่าลูกไม่สบาย ต้องพาไปหาหมอ ขอหยุดวันนี้"]
+    },
+    {
+      "id": "high_morale", "group": "staff", "scope": "branch", "icon": "high_morale", "nameTh": "ขวัญกำลังใจสูง", "tone": "good", "durationDays": 1, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["morale_up"], "instant": true,
+      "conditions": { "needsEmployees": true, "profitDays": 3 },
+      "effects": { "moraleAll": 10 },
+      "effectTh": "กำลังใจพนักงานทุกคนเพิ่มขึ้น 10",
+      "stories": ["ยอดขายดีติดกันสามวัน {employee}มาทำงานพร้อมรอยยิ้ม ฮัมเพลงไปด้วย", "ทุกคนในร้านคุยกันสนุก บรรยากาศดีจนลูกค้าทักว่าร้านนี้อบอุ่น"]
+    },
+    {
+      "id": "local_page_review", "group": "customer", "scope": "branch", "icon": "viral_trend", "nameTh": "เพจรีวิวท้องถิ่นพูดถึงร้าน", "tone": "good", "durationDays": 3, "warnDays": 0, "chancePct": 10, "exclusiveTags": ["demand_up"],
+      "effects": {"dineInDemandPct": 30, "deliveryDemandPct": 25},
+      "effectTh": "เพจรีวิวท้องถิ่นแนะนำร้านของคุณ ลูกค้าหน้าร้านเพิ่มขึ้น 30% และยอดสั่งเดลิเวอรี่เพิ่มขึ้น 25% นาน 3 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "office_event_nearby", "group": "customer", "scope": "branch", "icon": "business_plan", "nameTh": "ย่านใกล้เคียงจัดงานประชุม", "tone": "good", "durationDays": 2, "warnDays": 0, "chancePct": 10, "exclusiveTags": ["demand_up"],
+      "effects": {"dineInDemandPct": 25, "businessMultipliers": {"boxed_meal": 20, "coffee": 20}},
+      "effectTh": "มีงานประชุมและสัมมนาใกล้สาขาของคุณ ลูกค้าหน้าร้านเพิ่มขึ้น 25% ร้านข้าวกล่องและกาแฟขายดีขึ้นเป็นพิเศษนาน 2 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "tour_group_visit", "group": "customer", "scope": "province", "icon": "tourism_peak", "nameTh": "กลุ่มนักท่องเที่ยวแวะย่านนี้", "tone": "good", "durationDays": 2, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["demand_up"],
+      "effects": {"dineInDemandPct": 35, "priceToleranceBonusPct": 10},
+      "effectTh": "มีกลุ่มนักท่องเที่ยวแวะมาในย่านนี้ ลูกค้าหน้าร้านเพิ่มขึ้น 35% และยอมรับราคาสูงขึ้นได้ 10% นาน 2 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "delivery_app_promo", "group": "customer", "scope": "country", "icon": "on_time_delivery", "nameTh": "แอปเดลิเวอรี่แจกส่วนลดค่าส่ง", "tone": "good", "durationDays": 3, "warnDays": 0, "chancePct": 12, "exclusiveTags": ["delivery_up"],
+      "effects": {"deliveryDemandPct": 45},
+      "effectTh": "แอปเดลิเวอรี่จัดส่วนลดค่าส่ง ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 45% นาน 3 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "rain_delivery_shift", "group": "customer", "scope": "province", "icon": "wx_heavy_rain", "nameTh": "ฝนตกต่อเนื่องคนไม่ออกจากบ้าน", "tone": "mixed", "durationDays": 2, "warnDays": 0, "chancePct": 10, "exclusiveTags": ["demand_shift"],
+      "conditions": {"startWeatherIn": ["drizzle", "thunderstorm", "heavy_rain", "storm", "typhoon"]},
+      "effects": {"dineInDemandPct": -25, "deliveryDemandPct": 40},
+      "effectTh": "ฝนตกต่อเนื่องทำให้ลูกค้าหน้าร้านลดลง 25% แต่ยอดสั่งเดลิเวอรี่เพิ่มขึ้น 40% นาน 2 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "cool_weather_wave", "group": "customer", "scope": "country", "icon": "wx_cold", "nameTh": "อากาศเย็นลงกะทันหัน", "tone": "mixed", "durationDays": 3, "warnDays": 0, "chancePct": 6, "months": [11, 12, 1, 2],
+      "effects": {"businessMultipliers": {"coffee": 25, "northern_food": 25, "isan_food": 25, "made_to_order": 25, "smoothie": -20}},
+      "effectTh": "อากาศเย็นลง ร้านกาแฟและอาหารร้อนมีลูกค้าเพิ่มขึ้น 25% แต่ร้านน้ำปั่นลดลง 20% นาน 3 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "seasonal_farm_surplus", "group": "wholesale", "scope": "country", "icon": "shopping_basket", "nameTh": "ผลผลิตตามฤดูกาลออกมาก", "tone": "good", "durationDays": 4, "warnDays": 0, "chancePct": 12, "exclusiveTags": ["price_down"],
+      "conditions": {"needsSupplyCategory": true},
+      "effects": {"randomCategoryPricePct": -25},
+      "effectTh": "ผลผลิตในตลาดออกมามาก ราคา{category}ถูกลง 25% นาน 4 วัน เหมาะสำหรับซื้อเก็บไว้ในคลัง",
+      "stories": [""]
+    },
+    {
+      "id": "meat_price_surge", "group": "wholesale", "scope": "country", "icon": "ingredient_shortage", "nameTh": "ราคาเนื้อสัตว์ปรับขึ้นชั่วคราว", "tone": "bad", "durationDays": 4, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["price_up"],
+      "effects": {"categoryPricePct": {"meat": 20}},
+      "effectTh": "ต้นทุนหน้าฟาร์มสูงขึ้น ราคาเนื้อสัตว์ในตลาดแพงขึ้น 20% นาน 4 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "packaging_shortage", "group": "wholesale", "scope": "country", "icon": "late_delivery", "nameTh": "บรรจุภัณฑ์ขาดตลาดชั่วคราว", "tone": "bad", "durationDays": 3, "warnDays": 0, "chancePct": 6, "exclusiveTags": ["price_up"],
+      "effects": {"packagingPricePct": 30},
+      "effectTh": "โรงงานส่งของไม่ทัน ราคาบรรจุภัณฑ์ในตลาดแพงขึ้น 30% นาน 3 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "road_construction", "group": "customer", "scope": "branch", "icon": "traffic_jam", "nameTh": "ซ่อมถนนหน้าร้าน", "tone": "bad", "durationDays": 4, "warnDays": 0, "chancePct": 5, "exclusiveTags": ["demand_down"],
+      "effects": {"dineInDemandPct": -30, "deliveryDemandPct": -10},
+      "effectTh": "มีงานซ่อมถนนบริเวณหน้าร้าน ลูกค้าหน้าร้านลดลง 30% และยอดสั่งเดลิเวอรี่ลดลง 10% นาน 4 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "clean_shop_praise", "group": "customer", "scope": "branch", "icon": "retail_shop", "nameTh": "ลูกค้าชื่นชมความสะอาดของร้าน", "tone": "good", "durationDays": 3, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["demand_up"],
+      "conditions": {"noExpiredWaste": true},
+      "effects": {"dineInDemandPct": 15},
+      "effectTh": "ลูกค้าประทับใจความสะอาดและมาตรฐานของร้าน ลูกค้าหน้าร้านเพิ่มขึ้น 15% นาน 3 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "team_sync_boost", "group": "staff", "scope": "branch", "icon": "high_morale", "nameTh": "ทีมงานเข้าขากันเป็นพิเศษ", "tone": "good", "durationDays": 2, "warnDays": 0, "chancePct": 8, "exclusiveTags": ["morale_up"],
+      "conditions": {"needsEmployees": true, "avgMoraleAtLeast": 70},
+      "effects": {"cookSpeedPct": 15, "moraleAll": 5},
+      "effectTh": "พนักงานทำงานเข้าขากันดีมาก ความเร็วในการทำอาหารเพิ่มขึ้น 15% และกำลังใจเพิ่มขึ้น 5 หน่วยนาน 2 วัน",
+      "stories": [""]
+    },
+    {
+      "id": "rival_price_cut", "group": "customer", "scope": "branch", "icon": "high_competition", "nameTh": "ร้านคู่แข่งในย่านลดราคาแข่ง", "tone": "bad", "durationDays": 4, "warnDays": 0, "chancePct": 6, "exclusiveTags": ["demand_down"],
+      "effects": {"dineInDemandPct": -20, "priceToleranceBonusPct": -5},
+      "effectTh": "ร้านคู่แข่งในย่านนี้จัดลดราคาดึงลูกค้า ลูกค้าหน้าร้านลดลง 20% และลูกค้าเปรียบเทียบราคามากขึ้นนาน 4 วัน",
+      "stories": [""]
+    },
+    {"group": "customer", "warnDays": 0, "stories": ["ร้านเจ้าประจำฝั่งตรงข้ามติดป้ายเซ้ง ลูกค้าเก่าของเขาเริ่มเดินมาทางนี้"], "id": "competitor_closed", "scope": "branch", "icon": "high_competition", "nameTh": "ร้านคู่แข่งปิดตัว", "tone": "good", "durationDays": 7, "chancePct": 0.5, "exclusiveTags": ["demand_up"], "conditions": {"needsCompetitor": true}, "effects": {"competitorDelta": -1}, "effectTh": "ร้านคู่แข่งในทำเลลดลง 1 ร้าน นาน 7 วัน"},
+    {"group": "customer", "warnDays": 0, "stories": ["คนงานก่อสร้างหลายสิบคนเริ่มงานตึกใหม่ข้างร้าน ทุกเที่ยงต้องหาข้าวกิน"], "id": "construction_site_lunch", "scope": "branch", "icon": "business_plan", "nameTh": "ไซต์ก่อสร้างเปิดใกล้ร้าน", "tone": "good", "durationDays": 7, "chancePct": 0.5, "exclusiveTags": ["demand_up"], "conditions": {"marketCategories": ["commercial", "industrial"]}, "effects": {"segmentPct": {"blue_collar": 30}}, "effectTh": "กลุ่มผู้ใช้แรงงานอยากซื้อเพิ่มขึ้น 30% นาน 7 วัน"},
+    {"group": "customer", "warnDays": 5, "stories": ["ศิลปินดังมาเปิดคอนเสิร์ต แฟนเพลงจากต่างจังหวัดมาจองที่พักเต็มเมือง"], "id": "big_concert_province", "scope": "province", "icon": "sports_event", "nameTh": "คอนเสิร์ตใหญ่ในจังหวัด", "tone": "good", "durationDays": 1, "chancePct": 0.3, "exclusiveTags": ["demand_up"], "effects": {"segmentPct": {"university_student": 30, "tourist": 15}}, "effectTh": "นักศึกษาอยากซื้อเพิ่มขึ้น 30% และนักท่องเที่ยวเพิ่มขึ้น 15% วันเดียว"},
+    {"group": "wholesale", "warnDays": 0, "stories": ["โรงงานนมปิดซ่อมเครื่อง ร้านกาแฟทั้งเมืองแย่งกันซื้อนมสด"], "id": "dairy_shortage", "scope": "country", "icon": "ingredient_shortage", "nameTh": "นมและครีมขาดตลาด", "tone": "bad", "durationDays": 3, "chancePct": 0.3, "exclusiveTags": ["price_up"], "effects": {"categoryPricePct": {"dairy": 20}}, "effectTh": "ราคานมและครีมในตลาดค้าส่งแพงขึ้น 20% นาน 3 วัน"},
+    {"group": "customer", "warnDays": 3, "stories": ["เสียงกลองยาวดังทั้งหมู่บ้าน คนกลับบ้านมาร่วมงานบุญ ส้มตำไก่ย่างขายดีทุกร้าน"], "id": "rocket_festival", "scope": "province", "icon": "festival_holiday", "nameTh": "งานบุญบั้งไฟ", "tone": "good", "durationDays": 3, "chancePct": 0, "regionChance": {"northeast": {"months": [5], "pct": 4}}, "exclusiveTags": ["demand_up"], "effects": {"trafficPct": {"community": 20}, "businessMultipliers": {"isan_food": 30}}, "effectTh": "ร้านอาหารอีสานมีลูกค้าเพิ่มขึ้น 30% และย่านชุมชนคนเพิ่มขึ้น 20% นาน 3 วัน"},
+    {"group": "customer", "warnDays": 2, "stories": ["ยอดดอยมีหมอกขาว นักท่องเที่ยวขับรถขึ้นเหนือกันเป็นขบวน"], "id": "north_cool_season_trip", "scope": "province", "icon": "tourism_peak", "nameTh": "ฤดูหนาวขึ้นดอย", "tone": "good", "durationDays": 7, "chancePct": 0, "regionChance": {"north": {"months": [12, 1], "pct": 4}}, "exclusiveTags": ["demand_up"], "effects": {"segmentPct": {"tourist": 30}, "businessMultipliers": {"northern_food": 15}}, "effectTh": "นักท่องเที่ยวเพิ่มขึ้น 30% และร้านอาหารเหนือมีลูกค้าเพิ่มอีก 15% นาน 7 วัน"},
+    {"group": "customer", "warnDays": 3, "stories": ["ร้านกาแฟเครือใหญ่ติดป้ายเปิดใหม่เยื้องร้าน แจกแก้วฟรีสามวันแรก"], "id": "coffee_chain_opens", "scope": "branch", "icon": "high_competition", "nameTh": "ร้านกาแฟเครือใหญ่มาเปิดใกล้ร้าน", "tone": "bad", "durationDays": 7, "chancePct": 0.3, "exclusiveTags": ["demand_down"], "conditions": {"businesses": ["coffee"]}, "effects": {"businessMultipliers": {"coffee": -15}}, "effectTh": "ลูกค้าร้านกาแฟของคุณลดลง 15% นาน 7 วัน"}
+  ],
+  "wageRequest": {
+    "id": "wage_request", "icon": "wage_raise", "nameTh": "พนักงานขอขึ้นค่าแรง", "tone": "choice",
+    "effectTh": "{employee}ขอค่าจ้างเพิ่มวันละ 50 บาท",
+    "acceptTh": "ยอมจ่าย", "acceptNoteTh": "กำลังใจเพิ่ม 2",
+    "refuseTh": "ไม่ยอม", "refuseNoteTh": "กำลังใจลด 5",
+    "stories": ["{employee}ยืนรออยู่หน้าร้าน บอกว่าค่าครองชีพสูงขึ้นมาก ขอค่าจ้างเพิ่มวันละ 50 บาท", "{employee}พูดตรง ๆ ว่าถ้าไม่ได้ขึ้นค่าจ้าง ก็คงไม่มีกำลังใจทำงาน"]
+  }
+}

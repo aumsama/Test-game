@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "source": "file 06 §17 (operating hours) and §18 / CHG-034, CHG-035; file 02 Procedural Market Area Generation",
+  "categoryShares": {
+    "bangkok_metro": [15, 30, 25, 10, 20],
+    "industrial_city": [10, 20, 25, 35, 10],
+    "regional_hub": [20, 30, 30, 10, 10],
+    "tourism_city": [10, 20, 20, 5, 45],
+    "border_trade": [10, 40, 25, 15, 10],
+    "agri_community": [15, 25, 40, 10, 10]
+  },
+  "tierShares": {
+    "bangkok_metro": [20, 30, 50],
+    "industrial_city": [20, 35, 45],
+    "regional_hub": [15, 35, 50],
+    "tourism_city": [15, 30, 55],
+    "border_trade": [15, 30, 55],
+    "agri_community": [10, 30, 60]
+  },
+  "provinceGroups": {
+    "bangkok_metro": ["กรุงเทพมหานคร", "นนทบุรี", "ปทุมธานี", "สมุทรปราการ", "สมุทรสาคร", "นครปฐม"],
+    "industrial_city": ["ชลบุรี", "ระยอง", "ฉะเชิงเทรา", "ปราจีนบุรี", "พระนครศรีอยุธยา", "สระบุรี", "ลำพูน"],
+    "regional_hub": [
+      "นครราชสีมา",
+      "ขอนแก่น",
+      "อุดรธานี",
+      "อุบลราชธานี",
+      "สกลนคร",
+      "บุรีรัมย์",
+      "นครสวรรค์",
+      "พิษณุโลก",
+      "ลำปาง",
+      "นครศรีธรรมราช",
+      "ตรัง",
+      "สงขลา",
+      "ยะลา"
+    ],
+    "tourism_city": [
+      "เชียงใหม่",
+      "เชียงราย",
+      "แม่ฮ่องสอน",
+      "น่าน",
+      "สุโขทัย",
+      "เลย",
+      "กาญจนบุรี",
+      "นครนายก",
+      "สมุทรสงคราม",
+      "เพชรบุรี",
+      "ประจวบคีรีขันธ์",
+      "ตราด",
+      "สุราษฎร์ธานี",
+      "พังงา",
+      "ภูเก็ต",
+      "กระบี่",
+      "สตูล"
+    ],
+    "border_trade": ["ตาก", "หนองคาย", "บึงกาฬ", "นครพนม", "มุกดาหาร", "สระแก้ว", "ระนอง", "นราธิวาส"],
+    "agri_community": [
+      "ศรีสะเกษ",
+      "สุรินทร์",
+      "ร้อยเอ็ด",
+      "ชัยภูมิ",
+      "กาฬสินธุ์",
+      "มหาสารคาม",
+      "ยโสธร",
+      "หนองบัวลำภู",
+      "อำนาจเจริญ",
+      "เพชรบูรณ์",
+      "กำแพงเพชร",
+      "พิจิตร",
+      "พะเยา",
+      "แพร่",
+      "อุตรดิตถ์",
+      "อุทัยธานี",
+      "ลพบุรี",
+      "ชัยนาท",
+      "อ่างทอง",
+      "สิงห์บุรี",
+      "ราชบุรี",
+      "สุพรรณบุรี",
+      "จันทบุรี",
+      "ปัตตานี",
+      "พัทลุง",
+      "ชุมพร"
+    ]
+  },
+  "tierWeight": { "high": 3, "medium": 2, "low": 1 },
+  "rentDivisor": { "high": 6, "medium": 8, "low": 9 },
+  "competitorOdds": {
+    "high": [[4, 20], [5, 30], [6, 30], [7, 20]],
+    "medium": [[3, 20], [4, 60], [5, 20]],
+    "low": [[2, 20], [3, 60], [4, 20]]
+  },
+  "depositMultiplier": 60,
+  "shopSizes": [
+    { "sqm": 12, "legacySqm": 10, "gridColumns": 15, "gridRows": 5, "counterLimit": 2, "rentMultiplier": 0.8, "serviceStyle": "takeaway", "employeeSlots": 2, "tablePoints": 0, "seatingElectricityUnitsPerOpenHour": 0 },
+    { "sqm": 24, "legacySqm": 20, "gridColumns": 15, "gridRows": 10, "counterLimit": 3, "rentMultiplier": 1.2, "serviceStyle": "dine_in", "employeeSlots": 4, "tablePoints": 3, "seatingElectricityUnitsPerOpenHour": 3 },
+    { "sqm": 48, "legacySqm": 40, "gridColumns": 20, "gridRows": 15, "counterLimit": 5, "rentMultiplier": 1.8, "serviceStyle": "dine_in", "employeeSlots": 6, "tablePoints": 6, "seatingElectricityUnitsPerOpenHour": 6 },
+    { "sqm": 80, "legacySqm": 80, "gridColumns": 25, "gridRows": 20, "counterLimit": 8, "rentMultiplier": 2.4, "serviceStyle": "dine_in", "employeeSlots": 9, "tablePoints": 12, "seatingElectricityUnitsPerOpenHour": 12 }
+  ],
+  "trafficPerAreaSlot": 10000,
+  "allowedHours": {
+    "education": { "open": "07:00", "close": "21:00" },
+    "commercial": { "open": "07:00", "close": "24:00" },
+    "community": { "open": "07:00", "close": "22:00" },
+    "industrial": { "open": "07:00", "close": "21:00" },
+    "tourism": { "open": "07:00", "close": "24:00" }
+  }
+}

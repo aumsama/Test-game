@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-214 (Aum 2026-12-12, /mnt/project-files/aum2-global/holding-franchise-qc-proposal-v1.md parts 1 and 5): QC score 0-100 for branches the player does not run by hand; one HQ quota for every kind of branch",
+  "minScore": 0,
+  "maxScore": 100,
+  "startScore": {
+    "managedUnits": 80,
+    "thaiFranchise": 90,
+    "international": 90
+  },
+  "dailyGainWhenCovered": 1,
+  "dailyLossPerShortfall": 3,
+  "strictCountryLossMultiplier": 1.5,
+  "brandDrag": [
+    { "below": 50, "dropPerDay": 4 },
+    { "below": 70, "dropPerDay": 2 }
+  ],
+  "ownBranches": {
+    "lookbackDays": 7,
+    "offStandardMultiplier": 2
+  },
+  "hqQuotaBranchesPerUnit": {
+    "owned": 1,
+    "managedUnits": 3,
+    "thaiFranchise": 5,
+    "intlDirect": 3,
+    "intlJointVenture": 5,
+    "intlMasterFranchise": 8
+  },
+  "display": {
+    "goodFrom": 80,
+    "warnBelow": 70
+  }
+}

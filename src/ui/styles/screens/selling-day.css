@@ -1,0 +1,128 @@
+/* Selling day. */
+
+/* ---------- Selling day — AUM2-CHG-087 ---------- */
+.day-clock { align-items: stretch; padding: 8px 12px; gap: 2px; }
+.day-clock__top { display: flex; justify-content: space-between; align-items: center; }
+.day-clock__date { font-weight: 700; color: #2b2350; font-size: calc(var(--type-label) * 0.9); }
+.weather-pill { background: #fff3c4; border: 2px solid #e0a800; color: #a06f00; border-radius: 999px; padding: 1px 10px; font-weight: 700; font-size: calc(var(--type-label) * 0.85); }
+.weather-pill--normal { background: #eef0f6; border-color: #8a93ad; color: #4a5370; }
+.weather-pill--heavy_rain,
+.weather-pill--drizzle,
+.weather-pill--thunderstorm,
+.weather-pill--typhoon,
+.weather-pill--hail { background: #dcecff; border-color: #4a7fd0; color: #24508f; }
+.weather-pill--fog,
+.weather-pill--dust { background: #eef0f6; border-color: #8a93ad; color: #4a5370; }
+.day-clock__time { text-align: center; font-size: calc(var(--type-number) * 1.8); font-weight: 700; color: #2340a0; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.day-progress { height: 14px; border: 2px solid var(--color-ink); border-radius: 99px; background: #eef0f6; overflow: hidden; }
+.day-progress i { display: block; height: 100%; background: linear-gradient(90deg, #8fa8ff, #5b6fb5); transition: width 0.4s; }
+.day-progress__labels { display: flex; justify-content: space-between; font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.day-shop { padding: 8px 12px; gap: 4px; }
+.open-pill { background: #d6f5e3; border: 2px solid #3bb36f; color: #1d7a45; border-radius: 999px; padding: 0 10px; font-size: calc(var(--type-label) * 0.85); white-space: nowrap; }
+.open-pill--closed { background: #eceaf2; border-color: #9a97a8; color: #5a5768; }
+.day-shop__hours { margin: 0; font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.day-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.day-stats div { background: #faf7f1; border: 2px solid #e3d9c8; border-radius: 10px; padding: 4px 8px; display: flex; flex-direction: column; }
+.day-stats small { font-size: calc(var(--type-label) * 0.85); color: var(--color-ink-soft); }
+.day-stats b { font-size: calc(var(--type-number) * 0.8); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.day-log { flex: 1 1 0; min-height: 0; padding: 8px 12px; gap: 4px; overflow: hidden; display: flex; flex-direction: column; }
+.day-log__list { list-style: none; margin: 0; padding: 0; overflow-y: auto; min-height: 0; scrollbar-width: none; }
+.day-log__list::-webkit-scrollbar { display: none; }
+.day-log__row { display: grid; grid-template-columns: 52px 1fr 1fr auto; gap: 6px; padding: 5px 0; border-bottom: 1.5px dashed #e3d9c8; font-size: calc(var(--type-label) * 0.85); }
+.day-log__row b { color: #2340a0; font-variant-numeric: tabular-nums; text-align: right; }
+.day-log__h { font-weight: 700; color: #2b2350; font-variant-numeric: tabular-nums; }
+/* All branches bar and list (AUM2-CHG-135): one tappable row above the shop card. */
+.day-all { flex-direction: row; align-items: center; gap: 8px; padding: 6px 12px; font: inherit; text-align: left; cursor: pointer; }
+.day-all:active { transform: translateY(3px); box-shadow: 0 0 0 #100a07; }
+.day-all__text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.day-all__label { font-size: calc(var(--type-label) * 0.9); }
+.day-all__count { font-size: calc(var(--type-label) * 0.78); color: var(--color-ink-soft); }
+.day-all__sum { font-size: calc(var(--type-number) * 0.85); color: #2340a0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.day-all-list { max-height: 80vh; display: flex; flex-direction: column; }
+.day-all-list__rows { overflow-y: auto; min-height: 0; }
+.day-all-list__name { display: flex; flex-direction: column; min-width: 0; }
+.day-all-list__name small { font-size: calc(var(--type-label) * 0.75); }
+.day-all-list__open { color: #1d7a45; }
+.day-all-list__closed { color: var(--color-ink-soft); }
+/* AUM2-CHG-138: with the player at no branch, every branch in place of the shop scene. */
+.day-all-panel { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
+.day-all--flat { display: flex; cursor: default; padding: 0; }
+.day-all--flat:active { transform: none; }
+.day-all-panel__note { margin: 0; font-size: calc(var(--type-label) * 0.8); color: var(--color-ink-soft); }
+.day-all-panel__rows { flex: 1 1 auto; background: #efe4d3; border: 2px solid #ddd0bc; border-radius: 12px; padding: 4px 10px; }
+.day-all-panel__rows .sum-row { background: #fffaf3; border: 2px solid var(--color-ink); border-radius: 10px; padding: 6px 10px; margin: 4px 0; }
+.day-all-panel__rows .sum-row:last-child { border-bottom: 2px solid var(--color-ink); }
+
+/* Compact visual refresh: original SellingDayScreen JSX and data stay intact.
+   Keep the existing game colours, controls, labels, clock and all branch modes. */
+.shell > .shell__body--fixed.shell__body--compact:has(> .day-clock.info-card) {
+  padding: 6px 8px calc(8px + var(--safe-bottom));
+  gap: 7px;
+}
+.shell__body:has(> .day-clock) > :is(.day-clock, .day-shop, .day-all) { flex-shrink: 0; }
+.day-clock, .day-shop, .day-log, .day-all, .day-all-panel {
+  border-radius: 12px;
+  box-shadow: 0 3px 0 #100a07;
+}
+.day-clock {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  column-gap: 12px;
+  row-gap: 3px;
+  padding: 6px 10px 7px;
+  background: #f6e6c9;
+}
+.day-clock__top { grid-column: 1 / -1; gap: 6px; align-items: center; flex-wrap: wrap; }
+.day-clock__date { flex: none; }
+.day-clock .day-clock__right { flex: 1 1 auto; min-width: 0; flex-wrap: wrap; justify-content: flex-end; }
+.day-clock .weather-pill { padding: 1px 7px; white-space: normal; }
+.day-clock .ev-mini { flex: none; }
+.day-clock__time { grid-column: 1; grid-row: 2 / 4; align-self: center; text-align: left; font-size: calc(var(--type-number) * 1.8); line-height: 1.1; }
+.day-progress { grid-column: 2; grid-row: 2; align-self: end; height: 12px; border-color: #776548; background: #fff9eb; }
+.day-progress i { background: linear-gradient(90deg, #88b5f1, #416cc0); }
+.day-progress__labels { grid-column: 2; grid-row: 3; align-self: start; gap: 4px; }
+.day-shop { padding: 7px 9px 8px; gap: 4px; }
+.day-shop .info-card__title { align-items: center; gap: 5px; overflow-wrap: anywhere; }
+.day-shop .open-pill { flex: none; padding: 1px 7px; }
+.day-shop__hours { margin-bottom: 2px; }
+.day-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+.day-stats > div { min-width: 0; padding: 4px 7px; gap: 1px; border-radius: 8px; border-width: 1px 1px 1px 4px; border-color: #d8c7ae; background: #fff9ee; }
+.day-stats > div:nth-child(1) { background: #dceee8; border-color: #aacfc4 #aacfc4 #aacfc4 #228477; }
+.day-stats > div:nth-child(1) b { color: #156d60; }
+.day-stats > div:nth-child(2) { background: #e1ebfb; border-color: #b8cce8 #b8cce8 #b8cce8 #4977b6; }
+.day-stats > div:nth-child(2) b { color: #2340a0; }
+.day-stats > div:nth-child(3) { border-left-color: #bd924c; }
+.day-stats > div:nth-child(4) { background: #f9e5df; border-color: #e5c4b9 #e5c4b9 #e5c4b9 #bf6650; }
+.day-stats > div:nth-child(4) b { color: #a13c27; }
+.day-stats b { overflow-wrap: anywhere; }
+.day-log { min-height: 0; padding: 4px 6px 6px; gap: 3px; }
+.day-log .info-card__title { flex: none; background: #d6e4f7; border: 1px solid #a4bcdf; border-radius: 7px; padding: 4px 8px; color: #203f73; }
+.day-log__list { flex: 1 1 auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.day-log__row { grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto; align-items: center; gap: 5px; padding: 4px 5px; border-bottom: 1px solid #dfd2be; }
+.day-log__row:not(.day-log__row--blocked):nth-child(even) { background: #fff9ef; }
+.day-log__row > span, .day-log__row > b { min-width: 0; overflow-wrap: anywhere; }
+.day-log__row > b { max-width: 33cqw; }
+.day-log__row--blocked { border-radius: 4px; }
+.day-all { background: #e0eee9; border-color: #235e57; padding: 5px 9px; gap: 6px; }
+.day-all__text { min-width: 0; }
+.day-all__sum { color: #156d60; white-space: normal; overflow-wrap: anywhere; text-align: right; min-width: 0; max-width: 47%; }
+.day-all .info-card__link { flex: none; }
+.day-all-panel { padding: 7px 8px; gap: 5px; }
+.day-all--flat { background: none; padding: 0; box-shadow: none; }
+.day-all-panel__rows { padding: 3px 5px; border: 1px solid #d6c4aa; border-radius: 8px; }
+.day-all-panel__rows .sum-row { border: 1px solid #d7c9b5; border-left: 3px solid #ad9777; border-radius: 6px; padding: 5px 7px; margin: 3px 0; }
+.day-all-panel__rows .sum-row:last-child { border-bottom: 1px solid #d7c9b5; }
+.day-all-list__rows .sum-row { align-items: center; }
+.day-all-list__name { overflow-wrap: anywhere; }
+.day-all-list__rows .sum-row > b { min-width: 0; text-align: right; max-width: 48%; overflow-wrap: anywhere; color: #2340a0; }
+.day-all-list .sum-row { padding: 6px 4px; border-bottom: 1px solid #dfd2be; }
+.day-all-list .sum-row:nth-child(even) { background: #fff9ef; }
+/* Keep every existing field reachable on short screens; the header remains outside
+   the scroll region and the existing footer stays at its bottom edge. */
+@media (max-height: 700px) {
+  .shell > .shell__body--fixed.shell__body--compact:has(> .day-clock.info-card) { overflow-y: auto; overscroll-behavior: contain; }
+  .shell__body:has(> .day-clock) > .day-log { flex: 1 0 145px; }
+  .shell__body:has(> .day-clock) > .day-all-panel { flex: 1 0 180px; }
+  .shell__body:has(> .day-clock) > .form-foot { position: sticky; bottom: 0; z-index: 1; background: #33271f; padding-top: 3px; }
+}

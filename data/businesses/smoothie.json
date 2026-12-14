@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "smoothie",
+  "order": 3,
+  "text": {
+    "name": "ร้านน้ำปั่น",
+    "cardBody": "น้ำผลไม้ปั่นสดๆ เย็นชื่นใจ",
+    "sellUnit": "แก้ว",
+    "noEquipment": "ติดตั้งเครื่องปั่นอย่างน้อย 1 เครื่องก่อน"
+  },
+  "serviceStyle": "takeaway",
+  "productionFamilies": ["blender", "juicer"],
+  "shop": {
+    "counterExtraFamilies": ["foam_mixer"]
+  },
+  "service": {
+    "fixedMin": 0.5,
+    "controllableMin": 1.0
+  },
+  "market": {
+    "source": "file 06 §17 control column (น้ำปั่น), Integer Basket, Product Preference; file 06 §10 weather",
+    "purchasePropensityPct": {
+      "school_student": 20,
+      "white_collar": 16,
+      "blue_collar": 11,
+      "lower_income_family": 10,
+      "middle_income_family": 17,
+      "food_enthusiast": 18,
+      "health_conscious": 26,
+      "tourist": 20,
+      "homemaker": 13,
+      "university_student": 24,
+      "wealthy_family": 17,
+      "senior_citizen": 11
+    },
+    "basketPct": {
+      "school_student": [[1, 95], [2, 5]],
+      "white_collar": [[1, 91], [2, 9]],
+      "blue_collar": [[1, 92], [2, 8]],
+      "lower_income_family": [[2, 70], [3, 25], [4, 5]],
+      "middle_income_family": [[2, 70], [3, 25], [4, 5]],
+      "food_enthusiast": [[1, 85], [2, 15]],
+      "health_conscious": [[1, 88], [2, 12]],
+      "tourist": [[1, 80], [2, 20]],
+      "homemaker": [[1, 82], [2, 16], [3, 2]],
+      "university_student": [[1, 87], [2, 13]],
+      "wealthy_family": [[2, 70], [3, 25], [4, 5]],
+      "senior_citizen": [[1, 97], [2, 3]]
+    },
+    "weatherDeltaHundredths": {
+      "sunny": 20,
+      "normal": 0,
+      "drizzle": -11,
+      "thunderstorm": -30,
+      "heavy_rain": -35,
+      "storm": -50,
+      "typhoon": -85,
+      "hail": -68,
+      "hot": 35,
+      "cold": -20,
+      "fog": -12,
+      "dust": -8,
+      "smog": -15
+    },
+    "productPreference": {
+      "banana_smoothie": [12, 10, 14, 14, 10, 10, 10, 10, 12, 10, 10, 14],
+      "mango_smoothie": [14, 12, 10, 10, 14, 14, 10, 14, 12, 14, 12, 12],
+      "watermelon_smoothie": [10, 10, 12, 12, 12, 10, 12, 12, 10, 10, 10, 10],
+      "pineapple_smoothie": [10, 10, 10, 10, 10, 12, 12, 12, 10, 10, 10, 10],
+      "strawberry_smoothie": [14, 10, 10, 10, 10, 12, 10, 10, 10, 14, 14, 10],
+      "orange_smoothie": [10, 14, 10, 12, 12, 10, 14, 10, 14, 12, 10, 12],
+      "dragonfruit_smoothie": [10, 10, 10, 10, 10, 12, 14, 10, 10, 10, 12, 10],
+      "avocado_smoothie": [10, 12, 10, 10, 10, 14, 14, 10, 10, 12, 14, 10],
+      "coconut_smoothie": [10, 10, 12, 10, 12, 10, 10, 14, 12, 10, 10, 12],
+      "kiwi_smoothie": [10, 10, 10, 10, 10, 12, 12, 10, 10, 12, 12, 10],
+      "pineapple_coconut_smoothie": [12, 10, 12, 12, 12, 14, 12, 14, 12, 12, 14, 10],
+      "mango_yogurt_smoothie": [12, 12, 10, 10, 14, 14, 14, 12, 12, 14, 14, 12],
+      "mango_sticky_rice_smoothie": [14, 14, 10, 10, 14, 14, 8, 16, 12, 14, 14, 8],
+      "banana_coconut_smoothie": [12, 12, 10, 12, 14, 14, 10, 14, 14, 12, 12, 12],
+      "pineapple_basil_smoothie": [10, 14, 10, 10, 12, 14, 14, 14, 10, 12, 14, 10],
+      "jackfruit_pandan_smoothie": [12, 12, 10, 10, 14, 14, 8, 14, 14, 12, 14, 10],
+      "passion_coconut_smoothie": [12, 14, 10, 10, 14, 14, 14, 14, 12, 14, 14, 10],
+      "guava_chili_salt_cold_press_juice": [12, 14, 10, 10, 12, 14, 14, 14, 12, 14, 12, 8],
+      "pineapple_ginger_cold_press_juice": [8, 14, 8, 8, 12, 14, 16, 14, 12, 12, 14, 10],
+      "watermelon_lime_mint_cold_press_juice": [14, 14, 12, 12, 14, 12, 14, 14, 14, 14, 12, 12],
+      "tangerine_passion_cold_press_juice": [12, 14, 8, 8, 14, 14, 16, 16, 12, 14, 14, 10],
+      "green_mango_pineapple_cold_press_juice": [10, 12, 8, 8, 12, 16, 14, 14, 12, 12, 14, 8]
+    }
+  }
+}

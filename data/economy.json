@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "source": "file 06 §1, §7, §8, §11 and file 03 (loan, debt status, credit, emergency money, restructuring, forced sale, Game Over, clock, stamina)",
+  "startingSheet": { "cashThb": 50000, "loanPrincipalThb": 5000000 },
+  "inflation": { "annualRatePct": 2.5 },
+  "tenureRaise": { "annualPct": 10, "maxMultiplier": 2, "everyDays": 365 },
+  "utilities": { "electricityRateThbPerUnit": 5, "waterRateThbPerUnit": 10 },
+  "baseRates": {
+    "preparationWaste": 0.1,
+    "foodExecutionError": 0.025,
+    "operationalError": 0.05,
+    "serviceError": 0.025,
+    "traitPowerPerPoint": 0.05
+  },
+  "service": { "serPowerPerPoint": 0.05 },
+  "clock": { "dayStartHour": 5, "dayEndHour": 24, "maxOpenHours": 12, "marketVisitHours": 0, "daysPerYear": 365, "startYearShort": 69 },
+  "loan": { "annualInterestPct": 15, "lateFeeThb": 100, "defaultTermYears": 10 },
+  "debtStatusMinDays": [
+    ["bad_debt", 31],
+    ["serious_default", 21],
+    ["past_due", 8],
+    ["falling_behind", 1],
+    ["normal", 0]
+  ],
+  "credit": {
+    "scoreStart": 30,
+    "scoreMax": 100,
+    "paidStreakDays": 5,
+    "penaltySeriousFromDay": 21,
+    "limitPerPointThb": 10000,
+    "baseRatePct": 15,
+    "ratePctPerMissingPoint": 0.1,
+    "termDays": 365,
+    "minThb": 10000,
+    "stepThb": 10000,
+    "repeatWaitDays": 30,
+    "limitShare": { "normal": 1, "falling_behind": 1, "past_due": 0.5, "serious_default": 0.25, "bad_debt": 0 }
+  },
+  "emergency": { "amountsThb": [10000, 30000, 50000], "annualRatePct": 24, "termDays": 60 },
+  "restructure": {
+    "extendYears": 5,
+    "feeWaiverBasePct": 50,
+    "feeWaiverPctPerNeg": 5,
+    "creditPenalty": 10,
+    "creditBanDays": 60,
+    "cooldownDays": 60
+  },
+  "forcedSale": { "everyDays": 7, "sharePct": 70 },
+  "gameOver": { "cheapestMenuSets": 10 },
+  "newBranch": { "minDay": 31, "minCashThb": 100000 },
+  "marketing": {
+    "dailyFeeThb": { "flyer_distribution": 500, "social_media_ads": 2000, "menu_promotion": 50, "membership_program": 500 },
+    "feeIdOrder": ["flyer_distribution", "menu_promotion", "membership_program", "social_media_ads"],
+    "flyerAttractionA": 11000,
+    "socialAudiencePct": 30,
+    "socialIntent": { "num": 6, "den": 5 },
+    "influencer": { "costThb": 30000, "reputation": 20, "days": 30 },
+    "menuPromotionPreferenceBonus": 2,
+    "storeDiscountRatesPct": [5, 10, 15, 20],
+    "membership": { "extraPct": 20, "discountPct": 20 },
+    "delivery": {
+      "audiencePct": 30,
+      "familyPropensityBonusPct": 10,
+      "familySegments": ["lower_income_family", "middle_income_family", "wealthy_family"],
+      "platformFeePct": 30,
+      "maxMarkupPct": 35,
+      "markupStepPct": 5,
+      "referenceTolerancePct": 115
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-223 (Aum 2026-12-13 11:50 BKK 'เริ่ม'): caps on skill, head office and resale bonuses from the economy rebalance plan PR1",
+  "resaleMaxPctOfPurchasePrice": 85,
+  "admRentDiscountMaxPct": 25,
+  "opsExpiredRecoveryMaxPct": 60,
+  "preparationWasteFloorPct": 2.5,
+  "mktMarketingCostDiscountMaxPct": 40,
+  "marketingBoostMaxMultiplier": 1.6,
+  "purchasingDiscountMaxPct": 8,
+  "hqTrainingDiscountMaxPct": 50,
+  "hqTrainingMinThb": 900,
+  "ownBranchSameProvinceCompetitorWeight": 0.5
+}

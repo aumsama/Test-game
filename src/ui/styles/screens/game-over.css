@@ -1,0 +1,7 @@
+/* Game Over Screen (AUM2-CHG-098, mockup approved by Aum 2026-11-30): dark page, finance-style cards. */
+.game-over { background: #2a1a12; display: flex; flex-direction: column; }
+.game-over__head { text-align: center; padding: 22px 16px 10px; color: #fff; }
+.game-over__title { font-size: 2.12rem; font-weight: 800; letter-spacing: 1px; color: #f87171; }
+.game-over__heading { font-size: 1.32rem; font-weight: 800; margin-top: 2px; }
+.game-over__sub { font-size: 1rem; opacity: 0.85; }
+.game-over__frame { flex: 1; min-height: 0; overflow: auto; }

@@ -1,0 +1,879 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "isan_food",
+  "source": "CHG-062 Product Register (data/CHG062/AUM2_Approved_Product_Register_CHG062.md) + file 08 §28 compatibility; eggs are kept in g-eq (60 g per egg, file 06 §19). A menu may carry unlockPriceThb (AUM2-CHG-149, design v4 5.5): it is locked until paid for; menus without it are open from the start. Menus added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/).",
+  "products": [
+    {
+      "productId": "isan_som_tam_thai",
+      "displayNameTh": "ส้มตำไทย",
+      "sellUnit": "box",
+      "equipmentFamily": "mortar",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "green_papaya",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 28,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 14,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "peanut",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_shrimp",
+          "quantity": 7,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_som_tam_pla_ra",
+      "displayNameTh": "ส้มตำปลาร้า",
+      "sellUnit": "box",
+      "equipmentFamily": "mortar",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "green_papaya",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 28,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_fish_sauce",
+          "quantity": 28,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_tam_taeng_pla_ra",
+      "displayNameTh": "ตำแตงปลาร้า",
+      "sellUnit": "box",
+      "equipmentFamily": "mortar",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "cucumber",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_fish_sauce",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_larb_moo",
+      "displayNameTh": "ลาบหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 105,
+          "unit": "g",
+          "optionGroups": [
+            "ground"
+          ]
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 17,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 25,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_nam_tok_moo",
+      "displayNameTh": "น้ำตกหมูย่าง",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 110,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 13,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 18,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_gai_yang_sticky_rice",
+      "displayNameTh": "ไก่ย่าง",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "chicken_thigh",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_sup_no_mai",
+      "displayNameTh": "ซุปหน่อไม้",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "bamboo_shoot",
+          "quantity": 140,
+          "unit": "g",
+          "optionGroups": [
+            "boiled"
+          ]
+        },
+        {
+          "parentIngredientId": "yanang_leaf",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_fish_sauce",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "sesame",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_tom_saep_pork_ribs",
+      "displayNameTh": "ต้มแซ่บซี่โครงหมู",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_spare_rib",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 220,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "galangal",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 28,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 17,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_gaeng_om_gai",
+      "displayNameTh": "แกงอ่อมไก่",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "chicken_thigh",
+          "quantity": 95,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "thai_eggplant",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dill",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_fish_sauce",
+          "quantity": 22,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 160,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_moo_dad_deaw_sticky_rice",
+      "displayNameTh": "หมูแดดเดียว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 110,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "coriander",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 18,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "cooking_oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_larb_grilled_puffball",
+      "displayNameTh": "ลาบเห็ดเผาะย่าง",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "puffball_mushroom",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "spring_onion",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 12,
+          "unit": "ml"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_som_tam_corn_salted_egg",
+      "displayNameTh": "ส้มตำข้าวโพดย่างไข่เค็ม",
+      "sellUnit": "box",
+      "equipmentFamily": "mortar",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "sweet_corn",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "salted_egg",
+          "quantity": 60,
+          "unit": "g",
+          "displayQuantity": 1,
+          "displayUnit": "egg"
+        },
+        {
+          "parentIngredientId": "tomato",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "garlic",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "palm_sugar",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "peanut",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_khao_jee_nam_tok",
+      "displayNameTh": "ข้าวจี่ไส้หมูน้ำตก",
+      "sellUnit": "box",
+      "equipmentFamily": "grill",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "sticky_rice",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "pork_meat",
+          "quantity": 65,
+          "unit": "g",
+          "optionGroups": [
+            "cut"
+          ]
+        },
+        {
+          "parentIngredientId": "egg",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "mint_leaf",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_gaeng_om_beef",
+      "displayNameTh": "แกงอ่อมเนื้อตุ๋น",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "beef_stew_cut",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "thai_eggplant",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "yardlong_bean",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "dill",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "chili",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fermented_fish_sauce",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 180,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    },
+    {
+      "productId": "isan_tom_saep_mushroom",
+      "displayNameTh": "ต้มแซ่บเห็ดรวมข้าวคั่ว",
+      "sellUnit": "box",
+      "equipmentFamily": "stove",
+      "recipeSlots": [
+        {
+          "parentIngredientId": "oyster_mushroom",
+          "quantity": 55,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "straw_mushroom",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "king_oyster_mushroom",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "drinking_water",
+          "quantity": 220,
+          "unit": "ml",
+          "excludeOptions": [
+            "drinking_water_mineral"
+          ],
+          "restrictionReason": "เมนูต้ม แกง ผัด และของหวานใช้น้ำสะอาดปกติ"
+        },
+        {
+          "parentIngredientId": "lemongrass",
+          "quantity": 14,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "galangal",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "kaffir_lime_leaf",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "shallot",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "lime",
+          "quantity": 22,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "fish_sauce",
+          "quantity": 14,
+          "unit": "ml"
+        },
+        {
+          "parentIngredientId": "dried_chili_flakes",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "parentIngredientId": "roasted_rice_powder",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "requiresBox": true,
+      "requiresBag": true,
+      "requiresCup": false
+    }
+  ]
+}

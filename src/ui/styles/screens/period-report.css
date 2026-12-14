@@ -1,0 +1,336 @@
+/* Monthly, quarterly, and yearly financial reports screen & entry cards (AUM2-CHG-212). */
+.prep-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.prep-tab {
+  padding: 8px 6px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 2px 0 rgba(44, 33, 24, 0.25);
+}
+
+.prep-tab--on {
+  background: linear-gradient(180deg, #5e94e6 0%, #3567bd 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 0 rgba(24, 48, 92, 0.4);
+}
+
+.prep-nav-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 3px solid var(--color-ink);
+  background: #f9f3e7;
+  box-shadow: 0 3px 0 rgba(44, 33, 24, 0.3);
+}
+
+.prep-nav-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 2px solid var(--color-ink);
+  background: linear-gradient(180deg, #5e94e6 0%, #3567bd 100%);
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.prep-nav-btn:disabled {
+  background: #d2c6b6;
+  color: #8b7a68;
+  border-color: #9e8f7e;
+  cursor: default;
+}
+
+.prep-nav-mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  text-align: center;
+}
+
+.prep-nav-title {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--color-ink);
+  line-height: 1.15;
+}
+
+.prep-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-ink);
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.prep-status-pill--live {
+  background: #fff1b8;
+  color: #5c3a00;
+  border-color: #8c5c00;
+}
+
+.prep-status-pill--closed {
+  background: #dcf5e3;
+  color: #175c2c;
+  border-color: #2e8b47;
+}
+
+.prep-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.prep-kpi-box {
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.prep-kpi-box--good {
+  background: #edf9f0;
+  border-color: #2e8b47;
+}
+
+.prep-kpi-box--bad {
+  background: #fdeeed;
+  border-color: #b42318;
+}
+
+.prep-kpi-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--color-ink-soft);
+}
+
+.prep-kpi-val {
+  font-size: 1.18rem;
+  font-weight: 900;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.prep-kpi-box--good .prep-kpi-val {
+  color: #14632c;
+}
+
+.prep-kpi-box--bad .prep-kpi-val {
+  color: #a61d14;
+}
+
+.prep-delta {
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.prep-delta--up {
+  background: #dcf5e3;
+  color: #14632c;
+}
+
+.prep-delta--down {
+  background: #fde2df;
+  color: #a61d14;
+}
+
+.prep-delta--flat {
+  background: #ece3d5;
+  color: #5a4636;
+}
+
+/* Interactive bar chart */
+.prep-chart {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 6px;
+  align-items: end;
+  padding: 10px 6px 6px;
+  border-radius: 12px;
+  border: 2px solid #d6c8b6;
+  background: #fffaf2;
+  min-height: 148px;
+}
+
+.prep-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 2px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.prep-bar-col--on {
+  background: #e8f1ff;
+  border-color: #3567bd;
+}
+
+.prep-bar-val {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--color-ink);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.prep-bar-pair {
+  height: 86px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+}
+
+.prep-bar {
+  width: 42%;
+  max-width: 16px;
+  min-height: 4px;
+  border-radius: 5px 5px 2px 2px;
+  border: 1.5px solid var(--color-ink);
+}
+
+.prep-bar--rev {
+  background: linear-gradient(180deg, #74a9f5 0%, #3b76d4 100%);
+}
+
+.prep-bar--profit {
+  background: linear-gradient(180deg, #52c972 0%, #2a9648 100%);
+}
+
+.prep-bar--loss {
+  background: linear-gradient(180deg, #f2746b 0%, #c93328 100%);
+}
+
+.prep-bar-lbl {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--color-ink-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.prep-bar-col--on .prep-bar-lbl {
+  color: #1f4d99;
+}
+
+.prep-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--color-ink-soft);
+}
+
+.prep-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.prep-legend-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  border: 1.5px solid var(--color-ink);
+  display: inline-block;
+}
+
+.prep-legend-dot--rev { background: #3b76d4; }
+.prep-legend-dot--profit { background: #2a9648; }
+.prep-legend-dot--loss { background: #c93328; }
+
+.prep-chart-hint {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-ink-soft);
+  text-align: center;
+}
+
+/* Entry banner on FinanceScreen & closing card on DaySummaryScreen */
+.prep-entry-btn {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--color-ink);
+  background: linear-gradient(180deg, #5e94e6 0%, #3567bd 100%);
+  color: #fff;
+  font-size: var(--type-body);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 3px 0 rgba(24, 48, 92, 0.45);
+}
+
+.prep-close-card {
+  border-color: #8c5c00;
+  background: linear-gradient(180deg, #fffdf6 0%, #f9f0d8 100%);
+}
+
+.prep-close-head {
+  background: linear-gradient(180deg, #ffe285 0%, #f2bc3f 100%) !important;
+  color: #3a2300 !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.prep-close-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.prep-close-tag {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1.5px solid #5c3a00;
+  background: #3a2300;
+  color: #ffe380;
+  font-size: 0.78rem;
+  font-weight: 800;
+}

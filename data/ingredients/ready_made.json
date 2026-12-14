@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "category": "ready_made",
+  "nameTh": "ของสำเร็จรูปและท็อปปิ้ง",
+  "source": "file 06 §14 (pork-shop Balance AUM2-CHG-048, names CHG-046; meat catalog CHG-045) and §19 (CHG-062 options); options added by AUM2-CHG-156 come from AUM2_45_Menus.xlsx (collab/source-data/menus-45/), crispy pork and mineral water from Aum 2026-12-06",
+  "options": [
+    {
+      "optionId": "wafer_basic",
+      "parentIngredientId": "wafer",
+      "displayNameTh": "เวเฟอร์",
+      "storageClass": "dry",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 120,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "pearl_ready_to_use_basic",
+      "parentIngredientId": "tapioca_pearl",
+      "displayNameTh": "ไข่มุกพร้อมใช้",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 60,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "fruit_jelly_basic",
+      "parentIngredientId": "fruit_jelly",
+      "displayNameTh": "เยลลี่ผลไม้พร้อมใช้",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 100,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 1
+    },
+    {
+      "optionId": "lod_chong_pandan",
+      "parentIngredientId": "lod_chong",
+      "displayNameTh": "ลอดช่องใบเตย",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 75,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "coconut_ice_cream_basic",
+      "parentIngredientId": "coconut_ice_cream",
+      "displayNameTh": "ไอศกรีมกะทิ",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 128,
+      "stars": 1,
+      "starMultiplier": 0.4,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "crispy_pork_regular",
+      "parentIngredientId": "crispy_pork",
+      "displayNameTh": "หมูกรอบ",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 280,
+      "stars": 2,
+      "starMultiplier": 0.5,
+      "impactMultiplier": 2
+    },
+    {
+      "optionId": "crispy_pork_lean",
+      "parentIngredientId": "crispy_pork",
+      "displayNameTh": "หมูกรอบมันน้อย",
+      "storageClass": "fresh",
+      "purchaseUnit": "kg",
+      "recipeUnit": "g",
+      "basePriceThb": 360,
+      "stars": 3,
+      "starMultiplier": 0.6,
+      "impactMultiplier": 2
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+.phone-order-backdrop { padding-bottom: calc(12px + var(--safe-bottom)); }
+.modal-card.phone-order { height: 100%; max-height: 100%; gap: 8px; }
+.phone-order > .sheet-card__scroll { flex: 1 1 0; }
+.phone-order__branch { color: var(--color-ink-soft); text-align: center; font-size: var(--type-label); }
+.phone-order > .segmented { flex: 0 0 auto; }
+.phone-order__target, .phone-order__material {
+  border: 2px solid var(--color-ink);
+  border-radius: 10px;
+  background: #fffaf0;
+  color: var(--color-ink);
+  font-size: var(--type-label);
+}
+.phone-order__target { padding: 6px 9px; }
+.phone-order__target input[type=number] {
+  width: 64px;
+  min-height: 44px;
+  padding: 3px;
+  color: var(--color-ink);
+  background: #fff;
+  text-align: center;
+  font-size: max(16px, var(--type-body));
+  border: 2px solid var(--color-ink);
+  border-radius: 7px;
+}
+.phone-order__pair { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 5px; padding: 3px 0; }
+.phone-order__pair > :last-child { text-align: right; margin: 0; font-variant-numeric: tabular-nums; }
+.phone-order__pair small, .phone-order__item-heading small { display: block; font-size: .85em; color: var(--color-ink-soft); }
+.phone-order__item-heading {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: #f2dfbf;
+  color: var(--color-ink);
+  text-align: left;
+  font-size: inherit;
+}
+.phone-order__quantity { white-space: nowrap; border-radius: 5px; padding: 3px 5px; background: #fff3da; }
+.phone-order__quantity--enough { background: #def1dd; color: #264e2d; }
+.phone-order__breakdown { border-top: 1px solid #c9af90; padding: 5px 8px; }
+.phone-order__lines { margin: 4px 0 0; padding-top: 4px; border-top: 1px dashed #b39a79; }
+.phone-order__emphasis { color: #214b8d; font-weight: 800; }
+.phone-order__include { display: flex; align-items: center; gap: 7px; min-height: 42px; }
+.phone-order__include input { width: 17px; height: 17px; accent-color: #2a5cd4; }
+.phone-order .cart-notice { margin: 5px 0 0; }
+.phone-order__repeat { background: #e4efd9; }
+.phone-order__repeat .phone-order__include { font-weight: 750; }
+.phone-order__repeat p { color: var(--color-ink-soft); }
+/* Pictures (Aum 2026-12-07): menu rows on the plan tab and item heads on the review tab. */
+.modal-card.phone-order .phone-order__pic { position: relative; flex: none; width: 44px; height: 44px; border-radius: 8px; background: transparent; }
+.phone-order__pair--pic { grid-template-columns: 44px minmax(0, 1fr) auto; gap: 8px; }
+.phone-order__addon-head { margin-top: 6px; }

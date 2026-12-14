@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "source": "AUM2-CHG-191 & AUM2-CHG-193 (Stage 3A mai stock market Phase A + Phase B, Aum 2026-12-09): 7-criterion IPO (20.00–35.00% DragSlider), 30d roadshow, daily +-15% pricing, 90d history; Phase B: owner buy/sell (180d Silent Period, >=15% Free Float, 0.15% broker fee), PO capital raise (0.01–100.00%, 1/yr, -10% discount, 2% fee), Corporate Bonds (3y 5.0% / 5y 5.5%, cap 50% net assets, max 5 bonds, 1% early call fee, default -15% floor + C warning + -15 trust), SEC late-filing fine (200k THB), C warning & Hostile Takeover.",
+  "requirements": {
+    "minCompanyDays": 365,
+    "minBranches": 30,
+    "minRegions": 3,
+    "minCapitalThb": 30000000,
+    "minNetAssetsThb": 30000000,
+    "profitQuarters": 4,
+    "minAnnualProfitThb": 10000000,
+    "laborCleanDays": 90,
+    "boardQuickApproveTrust": 60
+  },
+  "ipo": {
+    "tickerMinLen": 3,
+    "tickerMaxLen": 6,
+    "floatPctMin": 20,
+    "floatPctMax": 35,
+    "floatPctStep": 0.01,
+    "roadshowDays": 30,
+    "fixedFeeThb": 500000,
+    "feeRatePct": 2,
+    "bankLoanDiscountPct": 1.0,
+    "silentPeriodDays": 180,
+    "minPublicFloatPct": 15
+  },
+  "pricing": {
+    "peBase": 10,
+    "peMin": 8,
+    "peMax": 14,
+    "dailyLimitPct": 15,
+    "meanReversionRate": 0.08,
+    "dailyNoisePct": 2.5,
+    "historyKeepDays": 90
+  },
+  "boardVote": {
+    "acceptTrustDelta": 8,
+    "declineTrustDelta": -4
+  },
+  "trading": {
+    "brokerFeePct": 0.15,
+    "minTradePct": 0.01,
+    "maxTradePct": 100,
+    "bigSaleThresholdPct": 2.0,
+    "bigSalePriceImpactPct": -4.0,
+    "bigSaleTrustDelta": -4,
+    "buySupportThresholdPct": 1.0,
+    "buySupportPriceImpactPct": 2.0,
+    "buySupportTrustDelta": 2
+  },
+  "publicOffering": {
+    "cooldownDays": 365,
+    "minPct": 0.01,
+    "maxPct": 100,
+    "discountPct": 10.0,
+    "feeRatePct": 2.0
+  },
+  "bonds": {
+    "terms": [
+      { "id": "3y", "years": 3, "days": 1095, "ratePct": 5.0 },
+      { "id": "5y", "years": 5, "days": 1825, "ratePct": 5.5 }
+    ],
+    "maxNetAssetsRatio": 0.5,
+    "maxActiveBonds": 5,
+    "minIssueThb": 100000,
+    "couponIntervalDays": 90,
+    "earlyRedeemFeePct": 1.0,
+    "defaultPriceDropPct": -15.0,
+    "defaultTrustDelta": -15
+  },
+  "governance": {
+    "secLateFilingFineThb": 200000,
+    "secFinePriceImpactPct": -3.0,
+    "cWarningLossQuarters": 3
+  },
+  "setUplift": {
+    "minDaysOnMai": 90,
+    "minOwnedBranches": 100,
+    "minOwnedRegions": 5,
+    "minCapitalThb": 300000000,
+    "minNetAssetsThb": 500000000,
+    "minAnnualProfitThb": 60000000,
+    "minValuationThb": 1000000000,
+    "maxPublicFloatPct": 50,
+    "secondaryFeeRatePct": 2.0,
+    "bankLoanDiscountPct": 2.0,
+    "peBase": 14,
+    "peMin": 11,
+    "peMax": 18
+  },
+  "exitVictory": {
+    "multiples": {
+      "private": [1.1, 1.25],
+      "mai": [1.15, 1.3],
+      "set": [1.2, 1.35]
+    },
+    "growthBrandVoteMinMultiple": 1.25,
+    "negBonusPerPointPct": 1,
+    "negBonusMaxPct": 15,
+    "dissentTrustPenalty": 5
+  }
+}

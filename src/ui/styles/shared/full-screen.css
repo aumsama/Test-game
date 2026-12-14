@@ -1,0 +1,15 @@
+/* Full-screen cards on screens with the app Header (AUM2-CHG-096 / CHG-097). Loaded after the screen files on purpose. */
+/* Full-screen cards (AUM2-CHG-096, Aum 2026-11-30): on screens with the app Header and Bottom Navigation the content
+   fills the whole space between the two bars, so the kitchen picture is never seen behind them. */
+.shell { background: #33271f; }
+.shell > .shell__body--fixed { padding: 0; gap: 0; }
+.shell > .shell__body--fixed > .ov-panel { border: 0; border-radius: 0; box-shadow: none; }
+.shell > .shell__body--fixed > .scroll-frame { border: 0; border-radius: 0; box-shadow: none; }
+.shell > .shell__body--fixed > .fin-frame { padding: 10px; gap: 12px; }
+.shell > .shell__body--fixed:has(> .info-card:not(.ov-panel)) { padding: 10px; gap: 10px; }
+/* Form screens with the app Header (AUM2-CHG-097, Aum 2026-11-30): Storage, Marketing, Menu, Wholesale Market,
+   Sell Price and Daily Summary use the new header; the content fills the screen on dark brown, no kitchen picture. */
+.screen.screen--head { padding: 0 0 calc(8px + var(--safe-bottom)) !important; gap: 8px; background: #33271f; }
+.screen--head > :not(.game-header):not(.scroll-frame) { margin-left: 10px; margin-right: 10px; }
+.screen--head > .scroll-frame { border: 0; border-radius: 0; box-shadow: none; padding: 4px 10px calc(10px + var(--kb-inset)); }
+.screen--head .form-foot > .text-label { background: none; }

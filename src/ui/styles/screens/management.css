@@ -1,0 +1,129 @@
+/* Management screen: manager, employee and their slots (AUM2-CHG-125). */
+.portrait {
+  position: relative; display: inline-block; flex: 0 0 auto; overflow: hidden;
+  border: 3px solid var(--color-ink); border-radius: 18px; background: #fff;
+}
+.portrait--empty { display: inline-grid; place-items: center; border-style: dashed; background: #f6efe3; }
+.portrait__plus { font-size: 1.6rem; line-height: 1; color: var(--color-ink-soft); }
+.portrait__img { position: absolute; left: 50%; transform: translateX(-50%); width: auto; max-width: none; }
+.person-name__part { white-space: nowrap; }
+.portrait--face { background: linear-gradient(180deg, #fff6e6 0%, #ffe2b8 100%); }
+.portrait__face { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.portrait .asset-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; font-size: 9px; }
+.portrait .asset-placeholder__code { display: none; }
+
+.mg-panel { display: flex; flex-direction: column; gap: 10px; }
+.mg-wage-rule { gap: 6px; }
+.mg-wage-rule .text-label { color: var(--color-ink-soft); }
+.mg-wage-rule .field-input { width: 100%; min-height: 44px; background: #fffaf3; }
+.mg-card { display: flex; flex-direction: column; gap: 10px; }
+.mg-note { margin: 0; }
+.mg-bad { color: #c0392b; }
+.mg-slot {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
+  padding: 0; border: 0; background: none; font: inherit; color: inherit;
+}
+button.mg-slot { cursor: pointer; }
+button.mg-slot:disabled { cursor: default; }
+.mg-slot__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.mg-slot__name { font-size: calc(var(--type-body) * 1.05); font-weight: 700; }
+.mg-slot__sub { font-size: calc(var(--type-label) * 0.9); color: var(--color-ink-soft); }
+.mg-morale { display: flex; flex-direction: column; gap: 4px; }
+.mg-morale__label { font-size: calc(var(--type-label) * 0.95); }
+.mg-morale__bar { position: relative; height: 12px; border: 2px solid var(--color-ink); border-radius: 8px; background: #fff; overflow: hidden; }
+.mg-morale__fill { position: absolute; inset: 0 auto 0 0; background: #22b35e; }
+.mg-morale__mark { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--color-ink); }
+.mg-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.mg-actions .btn { flex: 1 1 0; }
+.mg-pick { display: flex; flex-direction: row; align-items: center; gap: 12px; text-align: left; }
+.mg-pick__text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.mg-pick__name { font-weight: 700; }
+.mg-pick__go { flex: 0 0 auto; padding: 6px 14px; border: 2px solid var(--color-ink); border-radius: 999px; font-weight: 700; box-shadow: 0 2px 0 var(--color-ink); }
+
+/* Shop Overview card: manager and employee rows above the marketing list. */
+.mg-ov { cursor: default; border-top: 0; padding-top: 0; }
+.mg-ov__row { display: flex; align-items: center; gap: 10px; width: 100%; padding: 6px 0; border-top: 1.5px solid #ddd0bc; }
+.mg-ov__text { display: flex; flex-direction: column; flex: 1; min-width: 0; font-size: calc(var(--type-label) * 0.95); }
+.mg-ov__label { font-weight: 700; }
+.mg-ov__marketing { display: block; width: 100%; padding: 6px 0 0; border-top: 1.5px solid #ddd0bc; }
+.mg-ov__sub { margin: 0 0 4px; font-size: calc(var(--type-label) * 0.95); font-weight: 700; }
+.mg-ov .portrait { border-width: 2px; border-radius: 11px; }
+
+.mg-yesterday {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 0;
+}
+.mg-yesterday__line { font-size: calc(var(--type-label) * 0.95); color: var(--color-ink); line-height: 1.2; }
+.mg-bonus-note { font-size: calc(var(--type-label) * 0.9); color: var(--color-ink-soft); }
+
+/* พนักงาน tab: one card per person; the employee card carries a darker inset with the numbers. */
+.mg-person { gap: 10px; padding: 12px; }
+.mg-person__top { display: flex; align-items: center; gap: 14px; }
+.mg-person__portrait { padding: 0; border: 0; background: none; line-height: 0; cursor: pointer; }
+.mg-person__portrait:disabled { cursor: default; }
+.mg-person__text { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; flex: 1; }
+.mg-person__name { color: var(--color-ink); font-size: calc(var(--type-body) * 1.2); font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.mg-person__btn { min-height: 34px; padding: 2px 12px; font-size: calc(var(--type-label) * 0.9); box-shadow: 0 2px 0 var(--color-ink); }
+.mg-person__side { flex: 0 0 auto; max-width: 42%; text-align: center; }
+.mg-missing { color: #c0392b; font-weight: 700; font-size: calc(var(--type-label) * 0.95); line-height: 1.2; }
+.mg-role { display: inline-flex; align-items: center; gap: 5px; padding: 2px 10px 2px 4px; border: 2px solid var(--color-ink); border-radius: 999px; color: var(--color-ink); font-size: calc(var(--type-label) * 0.9); font-weight: 800; }
+.mg-role--manager { background: #ffd9a0; }
+.mg-role--staff { background: #bfe3ff; }
+.mg-role__icon { width: 22px; height: 22px; object-fit: contain; }
+.mg-tag { padding: 2px 10px; border-radius: 8px; font-size: calc(var(--type-label) * 0.9); font-weight: 700; color: #fff; }
+.mg-tag--ok { background: #22a355; }
+.mg-tag--bad { background: #c0392b; }
+.mg-inset { display: flex; flex-direction: column; gap: 10px; padding: 10px; border: 2px solid #b9a581; border-radius: 12px; background: #e6d8bd; }
+.mg-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; }
+.mg-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; padding: 6px 4px; border: 2px solid var(--color-ink); border-radius: 10px; background: #fff; text-align: center; }
+.mg-tile__value { display: inline-flex; align-items: center; gap: 4px; color: var(--color-ink); font-size: calc(var(--type-body) * 1.2); font-weight: 800; line-height: 1.15; white-space: nowrap; }
+.mg-tile__icon { width: 18px; height: 18px; object-fit: contain; }
+.mg-tile__label { color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.85); line-height: 1.2; }
+.mg-morale { gap: 6px; }
+.mg-morale__head { display: flex; align-items: center; gap: 6px; color: var(--color-ink); }
+.mg-morale__icon { width: 26px; height: 26px; object-fit: contain; }
+.mg-morale__label { flex: 1; font-weight: 700; font-size: calc(var(--type-label) * 0.95); }
+.mg-morale__value { font-size: calc(var(--type-label) * 0.95); }
+.mg-morale__bar { height: 16px; }
+.mg-alert { margin: 0; padding: 6px 10px; border-left: 5px solid #e08a1e; border-radius: 6px; background: #fff3cf; color: var(--color-ink); font-size: calc(var(--type-label) * 0.95); line-height: 1.25; }
+.mg-alert--bad { border-left-color: #c0392b; background: #fde3de; }
+.mg-bonus-note { margin: 0; text-align: center; color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.85); }
+/* Coloured buttons for the พนักงาน tab: green to add someone, red to let someone go. */
+.mg-btn { color: #fff; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); }
+.mg-btn--go { background: linear-gradient(180deg, #5fd48a 0%, #22a355 55%, #17803f 100%); }
+.mg-btn--stop { background: linear-gradient(180deg, #ff8a7a 0%, #d9443a 55%, #a82a22 100%); }
+.mg-btn:hover:not(:disabled) { filter: brightness(1.05); }
+.mg-btn--neutral { background: linear-gradient(180deg, #8c98a8 0%, #66748a 55%, #4b586b 100%); }
+.mg-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.mg-chip { padding: 1px 8px; border: 2px solid var(--color-ink); border-radius: 999px; background: #fff; color: var(--color-ink); font-size: calc(var(--type-label) * 0.85); font-weight: 700; white-space: nowrap; }
+.mg-pick__go { font-size: calc(var(--type-label) * 1); white-space: nowrap; }
+
+/* Duties (who runs which machine), locked slots, training and duty lists. */
+.mg-duties { display: flex; flex-direction: column; gap: 6px; }
+.mg-duties__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--color-ink); font-size: calc(var(--type-label) * 0.95); }
+.mg-duties__btn { min-height: 34px; padding: 2px 12px; font-size: calc(var(--type-label) * 0.9); box-shadow: 0 2px 0 var(--color-ink); }
+.mg-duties__none { color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.9); }
+.mg-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mg-person__hint { color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.9); line-height: 1.25; }
+.mg-pick__btn { flex: 0 0 auto; min-height: 40px; padding: 4px 14px; font-size: calc(var(--type-label) * 0.95); }
+.mg-duty { display: flex; flex-direction: row; align-items: center; gap: 12px; text-align: left; }
+.mg-duty--on { background: #e4f6e9; border-color: #22a355; }
+.mg-duty__check { flex: 0 0 auto; display: inline-grid; place-items: center; width: 30px; height: 30px; border: 3px solid var(--color-ink); border-radius: 8px; background: #fff; color: #22a355; font-size: 1.2rem; font-weight: 800; }
+/* ย้ายสาขา (AUM2-CHG-136): teal like the other branch buttons, across the whole row under the four buttons. */
+.mg-btn--move { background: linear-gradient(180deg, #4fc7c0 0%, #1e9a93 55%, #157570 100%); }
+.mg-actions .mg-actions__wide { grid-column: 1 / -1; }
+/* ทำเลร้าน (AUM2-CHG-137): ย้ายร้าน and ปิดสาขา under the market overview, and the close confirmation. */
+.bp-card { display: flex; flex-direction: column; gap: 8px; }
+.bp-card__title { margin: 0; font-size: var(--type-body); }
+.bp-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.bp-modal { max-height: 88vh; display: flex; flex-direction: column; }
+.bp-modal__body { overflow-y: auto; min-height: 0; flex: 1 1 auto; }
+.bp-list { display: flex; flex-direction: column; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.bp-row { display: flex; justify-content: space-between; gap: 8px; padding: 6px 10px; border-radius: 10px; background: #fffaf3; border: 2px solid #ddd0bc; font-size: calc(var(--type-label) * 0.95); }
+.bp-row--block { flex-direction: column; }
+.bp-row--warn { border-color: #e08a1e; background: #fff1dc; }
+.bp-row--bad { border-color: #c0392b; background: #fde6e2; }
+.bp-names { color: var(--color-ink-soft); font-size: calc(var(--type-label) * 0.85); }
+.bp-sub { display: flex; justify-content: space-between; gap: 8px; font-size: calc(var(--type-label) * 0.9); }

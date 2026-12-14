@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "source": "Aum, project thread 2026-12-13 13:36 BKK (AUM2-CHG-224): labor and overhead costs from Aum's rebalance spec phase 2; social security from the first employee as in real life",
+  "socialSecurity": { "ratePct": 5, "capPerPersonPerMonthThb": 875 },
+  "serviceCharge": { "staffSharePct": 70, "staffMorale": 1 },
+  "maintenance": { "activePctPerMonth": 1.5, "fullyDepreciatedPctPerMonth": 4 },
+  "posSystemPerBranchPerMonthThb": 2000,
+  "auditFeePerYearThb": { "company": 60000, "mai": 400000, "set": 1000000 }
+}

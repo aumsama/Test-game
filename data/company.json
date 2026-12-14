@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "source": "Aum, project thread 2026-12-03 10:54-13:09 BKK (company registration AUM2-CHG-143, company money AUM2-CHG-144, one recipe set AUM2-CHG-145, head office staff and company value AUM2-CHG-146); design /mnt/project-files/aum2-company/company-phase-design-v4.md part 2; DBD registration fee rates",
+  "requirements": {
+    "minLevel": 20,
+    "minBranches": 5
+  },
+  "capital": {
+    "minThb": 1000000,
+    "stepThb": 100000
+  },
+  "shareParValueThb": 10,
+  "fees": {
+    "memorandum": {
+      "perStepThb": 50,
+      "stepThb": 100000,
+      "minThb": 500,
+      "maxThb": 25000
+    },
+    "registration": {
+      "perStepThb": 500,
+      "stepThb": 100000,
+      "minThb": 5000,
+      "maxThb": 250000
+    }
+  },
+  "advisorFeeThb": 20000,
+  "office": {
+    "seatRentPerMonthThb": 5000,
+    "minSeats": 10,
+    "seatStep": 10,
+    "depositMonths": 3,
+    "setupPerSeatThb": 20000
+  },
+  "ceoMovableSkills": [
+    "FOOD",
+    "SER",
+    "END"
+  ],
+  "capitalIncreaseFee": {
+    "perStepThb": 500,
+    "stepThb": 100000
+  },
+  "ownerMoney": {
+    "salaryStepThb": 5000,
+    "dividendPctStep": 0.5,
+    "transferStepThb": 10000,
+    "loanCapCapitalRatio": 0.5,
+    "loanAnnualRatePct": 6
+  },
+  "menu": {
+    "salesLookbackDays": 30
+  },
+  "headOffice": {
+    "candidatesPerDay": 3,
+    "candidateLevelRange": [1, 3],
+    "maxLevel": 5,
+    "salaryBaseThb": 25000,
+    "salaryPerLevelThb": 10000,
+    "trainingDays": 15,
+    "trainingCostThb": 2000,
+    "onboardingDays": 7,
+    "bonusThb": 500,
+    "departments": ["accounting", "purchasing", "logistics", "hr", "marketing", "operations", "research"],
+    "hiringDepartments": ["accounting", "purchasing", "logistics", "hr", "marketing", "operations", "research"],
+    "seatStep": 10,
+    "morale": {
+      "start": 50,
+      "max": 100,
+      "fullAt": 50,
+      "profitDay": 1,
+      "bonus": 1,
+      "salaryOverdueDay": -2
+    },
+    "termination": {
+      "noticeDays": 30,
+      "unpaidMoralePenalty": -8,
+      "laborClaimChancePct": 80,
+      "laborClaimFineMinThb": 20000,
+      "laborClaimFineRate": 0.5,
+      "laborClaimDaysRange": [7, 30],
+      "laborClaimMoralePenalty": -5
+    },
+    "deptPolicies": {
+      "cashReserveOptionsThb": [0, 100000, 300000, 500000, 1000000],
+      "hrMinSkillOptions": [0, 4, 6]
+    },
+    "accounting": {
+      "branchesAtLevel1": 10,
+      "branchesPerLevel": 5,
+      "finePerBranchThb": 2000,
+      "loanRateDiscountPctByLevel": [0, 0.2, 0.4, 0.6, 0.8]
+    }
+  },
+  "purchasing": {
+    "bulkDiscountPct": 5,
+    "bulkDiscountPctByLevel": [5, 6, 7, 8, 9]
+  },
+  "hr": {
+    "hireStartMoraleByLevel": [50, 54, 58, 62, 66]
+  },
+  "marketing": {
+    "boostPctByLevel": [0, 3, 6, 9, 12]
+  },
+  "operations": {
+    "prepWasteReductionPctByLevel": [5, 10, 15, 20, 30],
+    "depreciationReductionPctByLevel": [3, 6, 9, 12, 15]
+  },
+  "research": {
+    "source": "AUM2-CHG-181 (company Phase 1): 25/40/55/70/85 branches per person by level, unlock discount 0/5/10/15/20%, SOP food bonus +0/+0/+1/+2/+3",
+    "branchesPerPerson": 25,
+    "branchesByLevel": [25, 40, 55, 70, 85],
+    "unlockDiscountPctByLevel": [0, 5, 10, 15, 20],
+    "sopFoodBonusByLevel": [0, 0, 1, 2, 3]
+  },
+  "logistics": {
+    "source": "AUM2-CHG-181 (company Phase 1): 1/1/2/2/3 regions per person, 50/60/70/80/90 branches per truck, 0/5/10/15/20% fuel discount by level; AUM2-CHG-224 (Aum 2026-12-13): 15/18/22/26/30 branches per truck, fuel 300 per truck + 25 per branch served, driver 18,000",
+    "warehouseRentPerMonthThb": 30000,
+    "warehouseDepositMonths": 3,
+    "truckRentPerDayThb": 1500,
+    "truckPriceThb": 600000,
+    "truckLifeYears": 5,
+    "truckFuelPerDayThb": 300,
+    "fuelPerBranchPerDayThb": 25,
+    "branchesPerTruck": 15,
+    "regionsByLevel": [1, 1, 2, 2, 3],
+    "branchesPerTruckByLevel": [15, 18, 22, 26, 30],
+    "fuelDiscountPctByLevel": [0, 5, 10, 15, 20],
+    "driverSalaryPerMonthThb": 18000,
+    "regions": [
+      { "id": "bangkok", "nameTh": "กรุงเทพฯ และปริมณฑล", "datasetRegion": "กรุงเทพมหานครและปริมณฑล" },
+      { "id": "central", "nameTh": "ภาคกลาง", "datasetRegion": "ภาคกลาง" },
+      { "id": "north", "nameTh": "ภาคเหนือ", "datasetRegion": "ภาคเหนือ" },
+      { "id": "northeast", "nameTh": "ภาคตะวันออกเฉียงเหนือ", "datasetRegion": "ภาคตะวันออกเฉียงเหนือ" },
+      { "id": "east", "nameTh": "ภาคตะวันออก", "datasetRegion": "ภาคตะวันออก" },
+      { "id": "west", "nameTh": "ภาคตะวันตก", "datasetRegion": "ภาคตะวันตก" },
+      { "id": "south", "nameTh": "ภาคใต้", "datasetRegion": "ภาคใต้" }
+    ]
+  },
+  "valuation": {
+    "profitDays": 90,
+    "privatePe": [
+      { "minBranches": 30, "pe": 6 },
+      { "minBranches": 15, "pe": 5 },
+      { "minBranches": 0, "pe": 4 }
+    ]
+  }
+}

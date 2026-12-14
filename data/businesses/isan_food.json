@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "isan_food",
+  "order": 5,
+  "text": {
+    "name": "ร้านอาหารอีสาน",
+    "cardBody": "ส้มตำ ลาบ ไก่ย่าง และข้าวเหนียว",
+    "sellUnit": "ที่",
+    "noEquipment": "ติดตั้งเตาหรือครกอย่างน้อย 1 ชิ้นก่อน"
+  },
+  "serviceStyle": "dine_in",
+  "productionFamilies": ["mortar", "grill", "stove"],
+  "shop": {
+    "counterExtraFamilies": ["mortar"]
+  },
+  "service": {
+    "fixedMin": 0.5,
+    "controllableMin": 1.0
+  },
+  "orderAddOnId": "sticky_rice_add_on",
+  "market": {
+    "source": "Temporary: copied from boxed_meal (AUM2_45_Menus.xlsx \"เทียบเคียงตลาด\", AUM2-CHG-156); menu preference from the 12-segment sheet",
+    "purchasePropensityPct": {
+      "school_student": 14,
+      "white_collar": 26,
+      "blue_collar": 24,
+      "lower_income_family": 21,
+      "middle_income_family": 22,
+      "food_enthusiast": 15,
+      "health_conscious": 14,
+      "tourist": 12,
+      "homemaker": 21,
+      "university_student": 20,
+      "wealthy_family": 10,
+      "senior_citizen": 16
+    },
+    "basketPct": {
+      "school_student": [[1, 98], [2, 2]],
+      "white_collar": [[1, 93], [2, 7]],
+      "blue_collar": [[1, 88], [2, 12]],
+      "lower_income_family": [[2, 60], [3, 30], [4, 10]],
+      "middle_income_family": [[2, 60], [3, 30], [4, 10]],
+      "food_enthusiast": [[1, 90], [2, 10]],
+      "health_conscious": [[1, 95], [2, 5]],
+      "tourist": [[1, 92], [2, 8]],
+      "homemaker": [[1, 60], [2, 32], [3, 8]],
+      "university_student": [[1, 94], [2, 6]],
+      "wealthy_family": [[2, 60], [3, 30], [4, 10]],
+      "senior_citizen": [[1, 94], [2, 6]]
+    },
+    "weatherDeltaHundredths": {
+      "sunny": 0,
+      "normal": 0,
+      "drizzle": -3,
+      "thunderstorm": -15,
+      "heavy_rain": -10,
+      "storm": -40,
+      "typhoon": -50,
+      "hail": -45,
+      "hot": -5,
+      "cold": 5,
+      "fog": -4,
+      "dust": -8,
+      "smog": -15
+    },
+    "productPreference": {
+      "isan_som_tam_thai": [12, 14, 10, 12, 14, 12, 14, 14, 12, 14, 12, 12],
+      "isan_som_tam_pla_ra": [12, 12, 14, 14, 12, 14, 10, 14, 14, 14, 10, 12],
+      "isan_tam_taeng_pla_ra": [10, 10, 14, 14, 12, 12, 12, 12, 14, 12, 10, 12],
+      "isan_larb_moo": [10, 12, 14, 12, 14, 14, 12, 14, 12, 14, 12, 12],
+      "isan_nam_tok_moo": [10, 14, 14, 10, 12, 14, 12, 14, 12, 14, 14, 10],
+      "isan_gai_yang_sticky_rice": [14, 14, 14, 14, 14, 12, 12, 14, 14, 14, 12, 14],
+      "isan_sup_no_mai": [10, 10, 12, 12, 12, 14, 14, 12, 14, 12, 12, 14],
+      "isan_tom_saep_pork_ribs": [10, 14, 14, 12, 14, 14, 12, 14, 14, 14, 14, 12],
+      "isan_gaeng_om_gai": [10, 12, 12, 12, 12, 14, 14, 14, 14, 12, 14, 14],
+      "isan_moo_dad_deaw_sticky_rice": [14, 14, 14, 14, 14, 12, 10, 12, 14, 14, 12, 12],
+      "isan_larb_grilled_puffball": [8, 12, 12, 12, 14, 16, 14, 14, 12, 12, 14, 10],
+      "isan_som_tam_corn_salted_egg": [14, 14, 12, 12, 14, 14, 10, 14, 14, 14, 12, 10],
+      "isan_khao_jee_nam_tok": [14, 14, 14, 14, 12, 14, 8, 16, 12, 16, 12, 8],
+      "isan_gaeng_om_beef": [8, 14, 14, 12, 14, 16, 10, 14, 14, 12, 14, 10],
+      "isan_tom_saep_mushroom": [8, 14, 12, 12, 14, 14, 14, 12, 14, 12, 14, 10]
+    }
+  }
+}

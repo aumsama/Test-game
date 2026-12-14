@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "businessTypeId": "northern_food",
+  "order": 6,
+  "text": {
+    "name": "ร้านอาหารเหนือ",
+    "cardBody": "ข้าวซอย น้ำเงี้ยว แกงฮังเล และน้ำพริก",
+    "sellUnit": "ที่",
+    "noEquipment": "ติดตั้งเตาอย่างน้อย 1 เครื่องก่อน"
+  },
+  "serviceStyle": "dine_in",
+  "productionFamilies": ["stove", "grill"],
+  "shop": {
+    "counterExtraFamilies": []
+  },
+  "service": {
+    "fixedMin": 0.5,
+    "controllableMin": 1.0
+  },
+  "orderAddOnId": "sticky_rice_add_on",
+  "market": {
+    "source": "Temporary: copied from boxed_meal (AUM2_45_Menus.xlsx \"เทียบเคียงตลาด\", AUM2-CHG-156); menu preference from the 12-segment sheet",
+    "purchasePropensityPct": {
+      "school_student": 14,
+      "white_collar": 26,
+      "blue_collar": 24,
+      "lower_income_family": 21,
+      "middle_income_family": 22,
+      "food_enthusiast": 15,
+      "health_conscious": 14,
+      "tourist": 12,
+      "homemaker": 21,
+      "university_student": 20,
+      "wealthy_family": 10,
+      "senior_citizen": 16
+    },
+    "basketPct": {
+      "school_student": [[1, 98], [2, 2]],
+      "white_collar": [[1, 93], [2, 7]],
+      "blue_collar": [[1, 88], [2, 12]],
+      "lower_income_family": [[2, 60], [3, 30], [4, 10]],
+      "middle_income_family": [[2, 60], [3, 30], [4, 10]],
+      "food_enthusiast": [[1, 90], [2, 10]],
+      "health_conscious": [[1, 95], [2, 5]],
+      "tourist": [[1, 92], [2, 8]],
+      "homemaker": [[1, 60], [2, 32], [3, 8]],
+      "university_student": [[1, 94], [2, 6]],
+      "wealthy_family": [[2, 60], [3, 30], [4, 10]],
+      "senior_citizen": [[1, 94], [2, 6]]
+    },
+    "weatherDeltaHundredths": {
+      "sunny": 0,
+      "normal": 0,
+      "drizzle": -3,
+      "thunderstorm": -15,
+      "heavy_rain": -10,
+      "storm": -40,
+      "typhoon": -50,
+      "hail": -45,
+      "hot": -5,
+      "cold": 5,
+      "fog": -4,
+      "dust": -8,
+      "smog": -15
+    },
+    "productPreference": {
+      "north_khao_soi_chicken": [10, 14, 12, 10, 14, 14, 10, 14, 12, 14, 14, 12],
+      "north_khanom_chin_nam_ngiao": [12, 14, 14, 12, 14, 14, 10, 14, 14, 14, 12, 14],
+      "north_gaeng_hang_lay_pork": [10, 12, 12, 10, 14, 14, 10, 14, 12, 12, 14, 12],
+      "north_sai_ua_sticky_rice": [12, 12, 14, 12, 14, 14, 10, 14, 12, 14, 14, 10],
+      "north_nam_prik_noom_veg": [10, 10, 12, 14, 12, 12, 14, 14, 14, 10, 10, 14],
+      "north_nam_prik_aong_veg": [12, 12, 12, 12, 14, 14, 14, 14, 14, 12, 12, 14],
+      "north_gaeng_khae_chicken": [10, 12, 12, 12, 14, 14, 14, 14, 14, 12, 12, 14],
+      "north_lap_moo_khua": [10, 12, 14, 12, 14, 14, 10, 14, 14, 14, 14, 12],
+      "north_gaeng_ho_pork": [10, 12, 14, 14, 12, 14, 10, 14, 14, 12, 12, 12],
+      "north_jor_phak_kad_ribs": [10, 10, 12, 14, 12, 14, 14, 12, 14, 12, 12, 14],
+      "north_khao_soi_beef": [10, 14, 12, 10, 14, 16, 8, 16, 12, 14, 16, 10],
+      "north_sai_ua_fried_rice": [10, 14, 14, 12, 14, 14, 8, 16, 14, 14, 14, 10],
+      "north_khanom_chin_nam_ngiao_crispy_pork": [10, 14, 14, 12, 14, 16, 8, 16, 14, 14, 14, 10],
+      "north_khao_jee_hang_lay": [12, 14, 12, 12, 14, 16, 8, 16, 12, 14, 14, 8],
+      "north_khua_ho_grilled_pork": [8, 12, 14, 14, 14, 14, 10, 14, 14, 12, 12, 12]
+    }
+  }
+}

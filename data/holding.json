@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-219 (Aum approved proposal v1 part 3 on 2026-12-12)",
+  "unlock": {
+    "listingBoard": "set",
+    "minBrands": 2
+  },
+  "restructure": {
+    "feePctOfCompanyValue": 2,
+    "minFeeThb": 5000000,
+    "days": 30
+  },
+  "monthly": {
+    "baseFeeThb": 300000,
+    "perBrandFeeThb": 50000
+  },
+  "synergy": {
+    "purchasingDiscountPerExtraBrandPct": 1,
+    "purchasingDiscountMaxPct": 5
+  }
+}

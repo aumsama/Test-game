@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "source": "AUM2-CHG-215 (Aum 2026-12-12, /mnt/project-files/aum2-global/holding-franchise-qc-proposal-v1.md part 2): Thai franchise per brand",
+  "unlock": {
+    "minBrandReputation": 350,
+    "minOwnBranches": 10,
+    "minOperationsLevel": 2
+  },
+  "entryFeeThb": 150000,
+  "royaltyPct": 5,
+  "monthlyNewMin": 1,
+  "monthlyNewMax": 5,
+  "maxMonthlyCap": 5,
+  "defaultMonthlyCap": 5,
+  "growthWeights": {
+    "reputationFrom": 350,
+    "reputationTo": 500,
+    "reputationWeight": 0.6,
+    "qcFrom": 70,
+    "qcTo": 100,
+    "qcWeight": 0.4
+  },
+  "sales": {
+    "shareOfOwnBranchPct": 70,
+    "lookbackDays": 14,
+    "fallbackDailySalesPerBranchThb": 5000
+  }
+}

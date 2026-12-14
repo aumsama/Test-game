@@ -1,0 +1,44 @@
+/* All game styles. Split from the old global.css by screen and shared part (2026-11-30, code-only).
+   shared/ = parts used by many screens, screens/ = one file per screen.
+   The import order matters: later files win over earlier ones when two rules have the same weight.
+   New screen: add screens/<screen>.css with its own class prefix and import it before full-screen.css. */
+@import './shared/base.css';
+@import './shared/buttons.css';
+@import './shared/cards.css';
+@import './shared/form.css';
+@import './shared/shell.css';
+@import './shared/game-menu.css';
+@import './screens/title.css';
+@import './screens/scene.css';
+@import './screens/character-create.css';
+@import './screens/survey.css';
+@import './screens/location.css';
+@import './screens/shop-overview.css';
+@import './screens/shop-scene.css';
+@import './screens/menu.css';
+@import './screens/market.css';
+@import './screens/phone-order.css';
+@import './screens/price-hours.css';
+@import './screens/selling-day.css';
+@import './screens/day-summary.css';
+@import './screens/storage.css';
+@import './screens/marketing.css';
+@import './screens/management.css';
+@import './screens/finance.css';
+@import './screens/policy.css';
+@import './screens/company-report.css';
+@import './screens/week-summary.css';
+@import './screens/game-over.css';
+@import './screens/events.css';
+@import './screens/branch-list.css';
+@import './screens/character.css';
+@import './screens/rivals-ma.css';
+@import './screens/certifications.css';
+@import './screens/international.css';
+@import './screens/incident.css';
+@import './screens/set-exit.css';
+@import './screens/period-report.css';
+@import './shared/full-screen.css';
+@import './shared/selection.css';
+
+@import './screens/corporate-ui.css';
